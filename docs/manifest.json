@@ -1,0 +1,4423 @@
+{
+  "repo_source": "/home/user/graphrag",
+  "repo_fingerprint": "fdb7e3835badc483f50605db476d8636aeea7156",
+  "generator_version": "1.0.0",
+  "file_count": 735,
+  "docs_count": 1395,
+  "bytes_written": 4725913,
+  "start_time": "2025-11-15T13:52:13.333590",
+  "end_time": "2025-11-15T13:52:16.311166",
+  "files": {
+    "LICENSE": {
+      "type": "text",
+      "size": 1141,
+      "docs_file": "LICENSE_docs.md",
+      "word_count": 219
+    },
+    "SECURITY.md": {
+      "type": "text",
+      "size": 2687,
+      "docs_file": "SECURITY.md_docs.md",
+      "word_count": 380
+    },
+    "CODE_OF_CONDUCT.md": {
+      "type": "text",
+      "size": 444,
+      "docs_file": "CODE_OF_CONDUCT.md_docs.md",
+      "word_count": 94
+    },
+    "CHANGELOG.md": {
+      "type": "text",
+      "size": 15469,
+      "docs_file": "CHANGELOG.md_docs.md",
+      "word_count": 2526
+    },
+    "dictionary.txt": {
+      "type": "text",
+      "size": 1697,
+      "docs_file": "dictionary.txt_docs.md",
+      "word_count": 277
+    },
+    "SUPPORT.md": {
+      "type": "text",
+      "size": 915,
+      "docs_file": "SUPPORT.md_docs.md",
+      "word_count": 246
+    },
+    "CODEOWNERS": {
+      "type": "text",
+      "size": 282,
+      "docs_file": "CODEOWNERS_docs.md",
+      "word_count": 90
+    },
+    "uv.lock": {
+      "type": "text",
+      "size": 675737,
+      "docs_file": "uv.lock_docs.md",
+      "word_count": 27821
+    },
+    "RAI_TRANSPARENCY.md": {
+      "type": "text",
+      "size": 5114,
+      "docs_file": "RAI_TRANSPARENCY.md_docs.md",
+      "word_count": 863
+    },
+    "CONTRIBUTING.md": {
+      "type": "text",
+      "size": 4723,
+      "docs_file": "CONTRIBUTING.md_docs.md",
+      "word_count": 843
+    },
+    "pyproject.toml": {
+      "type": "text",
+      "size": 7692,
+      "docs_file": "pyproject.toml_docs.md",
+      "word_count": 796
+    },
+    "breaking-changes.md": {
+      "type": "text",
+      "size": 6242,
+      "docs_file": "breaking-changes.md_docs.md",
+      "word_count": 990
+    },
+    "DEVELOPING.md": {
+      "type": "text",
+      "size": 5187,
+      "docs_file": "DEVELOPING.md_docs.md",
+      "word_count": 800
+    },
+    "cspell.config.yaml": {
+      "type": "text",
+      "size": 649,
+      "docs_file": "cspell.config.yaml_docs.md",
+      "word_count": 109
+    },
+    "mkdocs.yaml": {
+      "type": "text",
+      "size": 3530,
+      "docs_file": "mkdocs.yaml_docs.md",
+      "word_count": 313
+    },
+    "README.md": {
+      "type": "text",
+      "size": 4574,
+      "docs_file": "README.md_docs.md",
+      "word_count": 524
+    },
+    "repo_book_generator.py": {
+      "type": "text",
+      "size": 33229,
+      "docs_file": "repo_book_generator.py_docs.md",
+      "word_count": 2438
+    },
+    ".vscode/launch.json": {
+      "type": "text",
+      "size": 1664,
+      "docs_file": ".vscode/launch.json_docs.md",
+      "word_count": 211
+    },
+    ".vscode/settings.json": {
+      "type": "text",
+      "size": 578,
+      "docs_file": ".vscode/settings.json_docs.md",
+      "word_count": 93
+    },
+    ".vscode/extensions.json": {
+      "type": "text",
+      "size": 283,
+      "docs_file": ".vscode/extensions.json_docs.md",
+      "word_count": 62
+    },
+    "unified-search-app/Dockerfile": {
+      "type": "text",
+      "size": 572,
+      "docs_file": "unified-search-app/Dockerfile_docs.md",
+      "word_count": 105
+    },
+    "unified-search-app/uv.lock": {
+      "type": "text",
+      "size": 397693,
+      "docs_file": "unified-search-app/uv.lock_docs.md",
+      "word_count": 22428
+    },
+    "unified-search-app/pyproject.toml": {
+      "type": "text",
+      "size": 978,
+      "docs_file": "unified-search-app/pyproject.toml_docs.md",
+      "word_count": 133
+    },
+    "unified-search-app/README.md": {
+      "type": "text",
+      "size": 5542,
+      "docs_file": "unified-search-app/README.md_docs.md",
+      "word_count": 920
+    },
+    "unified-search-app/images/image-1.png": {
+      "type": "binary",
+      "size": 386661,
+      "docs_file": "unified-search-app/images/image-1.png_docs.md",
+      "word_count": 40
+    },
+    "unified-search-app/images/image-3.png": {
+      "type": "binary",
+      "size": 498008,
+      "docs_file": "unified-search-app/images/image-3.png_docs.md",
+      "word_count": 40
+    },
+    "unified-search-app/images/image-4.png": {
+      "type": "binary",
+      "size": 563201,
+      "docs_file": "unified-search-app/images/image-4.png_docs.md",
+      "word_count": 40
+    },
+    "unified-search-app/images/image-2.png": {
+      "type": "binary",
+      "size": 461961,
+      "docs_file": "unified-search-app/images/image-2.png_docs.md",
+      "word_count": 40
+    },
+    "unified-search-app/app/app_logic.py": {
+      "type": "text",
+      "size": 11743,
+      "docs_file": "unified-search-app/app/app_logic.py_docs.md",
+      "word_count": 893
+    },
+    "unified-search-app/app/data_config.py": {
+      "type": "text",
+      "size": 1363,
+      "docs_file": "unified-search-app/app/data_config.py_docs.md",
+      "word_count": 263
+    },
+    "unified-search-app/app/home_page.py": {
+      "type": "text",
+      "size": 9344,
+      "docs_file": "unified-search-app/app/home_page.py_docs.md",
+      "word_count": 699
+    },
+    "unified-search-app/app/__init__.py": {
+      "type": "text",
+      "size": 96,
+      "docs_file": "unified-search-app/app/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "unified-search-app/app/state/session_variable.py": {
+      "type": "text",
+      "size": 1713,
+      "docs_file": "unified-search-app/app/state/session_variable.py_docs.md",
+      "word_count": 272
+    },
+    "unified-search-app/app/state/session_variables.py": {
+      "type": "text",
+      "size": 1730,
+      "docs_file": "unified-search-app/app/state/session_variables.py_docs.md",
+      "word_count": 183
+    },
+    "unified-search-app/app/state/query_variable.py": {
+      "type": "text",
+      "size": 1349,
+      "docs_file": "unified-search-app/app/state/query_variable.py_docs.md",
+      "word_count": 224
+    },
+    "unified-search-app/app/state/__init__.py": {
+      "type": "text",
+      "size": 102,
+      "docs_file": "unified-search-app/app/state/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "unified-search-app/app/rag/typing.py": {
+      "type": "text",
+      "size": 553,
+      "docs_file": "unified-search-app/app/rag/typing.py_docs.md",
+      "word_count": 128
+    },
+    "unified-search-app/app/rag/__init__.py": {
+      "type": "text",
+      "size": 96,
+      "docs_file": "unified-search-app/app/rag/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "unified-search-app/app/knowledge_loader/model.py": {
+      "type": "text",
+      "size": 3155,
+      "docs_file": "unified-search-app/app/knowledge_loader/model.py_docs.md",
+      "word_count": 351
+    },
+    "unified-search-app/app/knowledge_loader/data_prep.py": {
+      "type": "text",
+      "size": 2841,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_prep.py_docs.md",
+      "word_count": 333
+    },
+    "unified-search-app/app/knowledge_loader/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "unified-search-app/app/knowledge_loader/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/default.py": {
+      "type": "text",
+      "size": 549,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/default.py_docs.md",
+      "word_count": 112
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/local_source.py": {
+      "type": "text",
+      "size": 2216,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/local_source.py_docs.md",
+      "word_count": 281
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/typing.py": {
+      "type": "text",
+      "size": 1928,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/typing.py_docs.md",
+      "word_count": 303
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/blob_source.py": {
+      "type": "text",
+      "size": 4195,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/blob_source.py_docs.md",
+      "word_count": 442
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/loader.py": {
+      "type": "text",
+      "size": 2588,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/loader.py_docs.md",
+      "word_count": 317
+    },
+    "unified-search-app/app/knowledge_loader/data_sources/__init__.py": {
+      "type": "text",
+      "size": 105,
+      "docs_file": "unified-search-app/app/knowledge_loader/data_sources/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "unified-search-app/app/ui/full_graph.py": {
+      "type": "text",
+      "size": 1672,
+      "docs_file": "unified-search-app/app/ui/full_graph.py_docs.md",
+      "word_count": 170
+    },
+    "unified-search-app/app/ui/report_details.py": {
+      "type": "text",
+      "size": 3809,
+      "docs_file": "unified-search-app/app/ui/report_details.py_docs.md",
+      "word_count": 299
+    },
+    "unified-search-app/app/ui/questions_list.py": {
+      "type": "text",
+      "size": 717,
+      "docs_file": "unified-search-app/app/ui/questions_list.py_docs.md",
+      "word_count": 114
+    },
+    "unified-search-app/app/ui/sidebar.py": {
+      "type": "text",
+      "size": 2797,
+      "docs_file": "unified-search-app/app/ui/sidebar.py_docs.md",
+      "word_count": 252
+    },
+    "unified-search-app/app/ui/search.py": {
+      "type": "text",
+      "size": 9683,
+      "docs_file": "unified-search-app/app/ui/search.py_docs.md",
+      "word_count": 804
+    },
+    "unified-search-app/app/ui/report_list.py": {
+      "type": "text",
+      "size": 735,
+      "docs_file": "unified-search-app/app/ui/report_list.py_docs.md",
+      "word_count": 118
+    },
+    "unified-search-app/app/ui/__init__.py": {
+      "type": "text",
+      "size": 99,
+      "docs_file": "unified-search-app/app/ui/__init__.py_docs.md",
+      "word_count": 66
+    },
+    ".semversioner/2.2.0.json": {
+      "type": "text",
+      "size": 1098,
+      "docs_file": ".semversioner/2.2.0.json_docs.md",
+      "word_count": 169
+    },
+    ".semversioner/0.9.0.json": {
+      "type": "text",
+      "size": 1091,
+      "docs_file": ".semversioner/0.9.0.json_docs.md",
+      "word_count": 168
+    },
+    ".semversioner/1.1.2.json": {
+      "type": "text",
+      "size": 167,
+      "docs_file": ".semversioner/1.1.2.json_docs.md",
+      "word_count": 67
+    },
+    ".semversioner/1.0.1.json": {
+      "type": "text",
+      "size": 526,
+      "docs_file": ".semversioner/1.0.1.json_docs.md",
+      "word_count": 105
+    },
+    ".semversioner/2.1.0.json": {
+      "type": "text",
+      "size": 594,
+      "docs_file": ".semversioner/2.1.0.json_docs.md",
+      "word_count": 119
+    },
+    ".semversioner/0.2.0.json": {
+      "type": "text",
+      "size": 2423,
+      "docs_file": ".semversioner/0.2.0.json_docs.md",
+      "word_count": 336
+    },
+    ".semversioner/1.0.0.json": {
+      "type": "text",
+      "size": 559,
+      "docs_file": ".semversioner/1.0.0.json_docs.md",
+      "word_count": 106
+    },
+    ".semversioner/0.3.6.json": {
+      "type": "text",
+      "size": 273,
+      "docs_file": ".semversioner/0.3.6.json_docs.md",
+      "word_count": 74
+    },
+    ".semversioner/2.5.0.json": {
+      "type": "text",
+      "size": 330,
+      "docs_file": ".semversioner/2.5.0.json_docs.md",
+      "word_count": 87
+    },
+    ".semversioner/1.1.1.json": {
+      "type": "text",
+      "size": 311,
+      "docs_file": ".semversioner/1.1.1.json_docs.md",
+      "word_count": 82
+    },
+    ".semversioner/2.7.0.json": {
+      "type": "text",
+      "size": 371,
+      "docs_file": ".semversioner/2.7.0.json_docs.md",
+      "word_count": 89
+    },
+    ".semversioner/0.1.0.json": {
+      "type": "text",
+      "size": 163,
+      "docs_file": ".semversioner/0.1.0.json_docs.md",
+      "word_count": 65
+    },
+    ".semversioner/0.3.0.json": {
+      "type": "text",
+      "size": 661,
+      "docs_file": ".semversioner/0.3.0.json_docs.md",
+      "word_count": 126
+    },
+    ".semversioner/2.3.0.json": {
+      "type": "text",
+      "size": 909,
+      "docs_file": ".semversioner/2.3.0.json_docs.md",
+      "word_count": 155
+    },
+    ".semversioner/2.0.0.json": {
+      "type": "text",
+      "size": 3772,
+      "docs_file": ".semversioner/2.0.0.json_docs.md",
+      "word_count": 459
+    },
+    ".semversioner/2.4.0.json": {
+      "type": "text",
+      "size": 602,
+      "docs_file": ".semversioner/2.4.0.json_docs.md",
+      "word_count": 114
+    },
+    ".semversioner/0.2.1.json": {
+      "type": "text",
+      "size": 2160,
+      "docs_file": ".semversioner/0.2.1.json_docs.md",
+      "word_count": 308
+    },
+    ".semversioner/0.3.3.json": {
+      "type": "text",
+      "size": 1621,
+      "docs_file": ".semversioner/0.3.3.json_docs.md",
+      "word_count": 223
+    },
+    ".semversioner/1.1.0.json": {
+      "type": "text",
+      "size": 1299,
+      "docs_file": ".semversioner/1.1.0.json_docs.md",
+      "word_count": 186
+    },
+    ".semversioner/0.3.2.json": {
+      "type": "text",
+      "size": 957,
+      "docs_file": ".semversioner/0.3.2.json_docs.md",
+      "word_count": 150
+    },
+    ".semversioner/0.3.5.json": {
+      "type": "text",
+      "size": 1087,
+      "docs_file": ".semversioner/0.3.5.json_docs.md",
+      "word_count": 159
+    },
+    ".semversioner/2.6.0.json": {
+      "type": "text",
+      "size": 1367,
+      "docs_file": ".semversioner/2.6.0.json_docs.md",
+      "word_count": 197
+    },
+    ".semversioner/0.2.2.json": {
+      "type": "text",
+      "size": 473,
+      "docs_file": ".semversioner/0.2.2.json_docs.md",
+      "word_count": 105
+    },
+    ".semversioner/0.5.0.json": {
+      "type": "text",
+      "size": 911,
+      "docs_file": ".semversioner/0.5.0.json_docs.md",
+      "word_count": 148
+    },
+    ".semversioner/0.4.0.json": {
+      "type": "text",
+      "size": 5425,
+      "docs_file": ".semversioner/0.4.0.json_docs.md",
+      "word_count": 598
+    },
+    ".semversioner/0.4.1.json": {
+      "type": "text",
+      "size": 821,
+      "docs_file": ".semversioner/0.4.1.json_docs.md",
+      "word_count": 146
+    },
+    ".semversioner/0.3.4.json": {
+      "type": "text",
+      "size": 314,
+      "docs_file": ".semversioner/0.3.4.json_docs.md",
+      "word_count": 84
+    },
+    ".semversioner/0.3.1.json": {
+      "type": "text",
+      "size": 821,
+      "docs_file": ".semversioner/0.3.1.json_docs.md",
+      "word_count": 142
+    },
+    ".semversioner/2.2.1.json": {
+      "type": "text",
+      "size": 370,
+      "docs_file": ".semversioner/2.2.1.json_docs.md",
+      "word_count": 88
+    },
+    ".semversioner/1.2.0.json": {
+      "type": "text",
+      "size": 535,
+      "docs_file": ".semversioner/1.2.0.json_docs.md",
+      "word_count": 105
+    },
+    "scripts/spellcheck.sh": {
+      "type": "text",
+      "size": 69,
+      "docs_file": "scripts/spellcheck.sh_docs.md",
+      "word_count": 60
+    },
+    "scripts/semver-check.sh": {
+      "type": "text",
+      "size": 363,
+      "docs_file": "scripts/semver-check.sh_docs.md",
+      "word_count": 95
+    },
+    "scripts/start-azurite.sh": {
+      "type": "text",
+      "size": 76,
+      "docs_file": "scripts/start-azurite.sh_docs.md",
+      "word_count": 60
+    },
+    ".github/dependabot.yml": {
+      "type": "text",
+      "size": 794,
+      "docs_file": ".github/dependabot.yml_docs.md",
+      "word_count": 138
+    },
+    ".github/pull_request_template.md": {
+      "type": "text",
+      "size": 1179,
+      "docs_file": ".github/pull_request_template.md_docs.md",
+      "word_count": 261
+    },
+    ".github/workflows/gh-pages.yml": {
+      "type": "text",
+      "size": 973,
+      "docs_file": ".github/workflows/gh-pages.yml_docs.md",
+      "word_count": 149
+    },
+    ".github/workflows/spellcheck.yml": {
+      "type": "text",
+      "size": 405,
+      "docs_file": ".github/workflows/spellcheck.yml_docs.md",
+      "word_count": 89
+    },
+    ".github/workflows/python-publish.yml": {
+      "type": "text",
+      "size": 1193,
+      "docs_file": ".github/workflows/python-publish.yml_docs.md",
+      "word_count": 170
+    },
+    ".github/workflows/semver.yml": {
+      "type": "text",
+      "size": 401,
+      "docs_file": ".github/workflows/semver.yml_docs.md",
+      "word_count": 90
+    },
+    ".github/workflows/python-integration-tests.yml": {
+      "type": "text",
+      "size": 2792,
+      "docs_file": ".github/workflows/python-integration-tests.yml_docs.md",
+      "word_count": 333
+    },
+    ".github/workflows/issues-autoresolve.yml": {
+      "type": "text",
+      "size": 992,
+      "docs_file": ".github/workflows/issues-autoresolve.yml_docs.md",
+      "word_count": 156
+    },
+    ".github/workflows/python-smoke-tests.yml": {
+      "type": "text",
+      "size": 2540,
+      "docs_file": ".github/workflows/python-smoke-tests.yml_docs.md",
+      "word_count": 295
+    },
+    ".github/workflows/python-notebook-tests.yml": {
+      "type": "text",
+      "size": 1766,
+      "docs_file": ".github/workflows/python-notebook-tests.yml_docs.md",
+      "word_count": 229
+    },
+    ".github/workflows/python-ci.yml": {
+      "type": "text",
+      "size": 2023,
+      "docs_file": ".github/workflows/python-ci.yml_docs.md",
+      "word_count": 262
+    },
+    ".github/ISSUE_TEMPLATE/bug_report.yml": {
+      "type": "text",
+      "size": 2368,
+      "docs_file": ".github/ISSUE_TEMPLATE/bug_report.yml_docs.md",
+      "word_count": 361
+    },
+    ".github/ISSUE_TEMPLATE/general_issue.yml": {
+      "type": "text",
+      "size": 2153,
+      "docs_file": ".github/ISSUE_TEMPLATE/general_issue.yml_docs.md",
+      "word_count": 335
+    },
+    ".github/ISSUE_TEMPLATE/config.yml": {
+      "type": "text",
+      "size": 27,
+      "docs_file": ".github/ISSUE_TEMPLATE/config.yml_docs.md",
+      "word_count": 51
+    },
+    ".github/ISSUE_TEMPLATE/feature_request.yml": {
+      "type": "text",
+      "size": 1473,
+      "docs_file": ".github/ISSUE_TEMPLATE/feature_request.yml_docs.md",
+      "word_count": 253
+    },
+    ".git/description": {
+      "type": "text",
+      "size": 73,
+      "docs_file": ".git/description_docs.md",
+      "word_count": 61
+    },
+    ".git/FETCH_HEAD": {
+      "type": "text",
+      "size": 165,
+      "docs_file": ".git/FETCH_HEAD_docs.md",
+      "word_count": 53
+    },
+    ".git/HEAD": {
+      "type": "text",
+      "size": 68,
+      "docs_file": ".git/HEAD_docs.md",
+      "word_count": 53
+    },
+    ".git/config": {
+      "type": "text",
+      "size": 243,
+      "docs_file": ".git/config_docs.md",
+      "word_count": 76
+    },
+    ".git/shallow": {
+      "type": "text",
+      "size": 41,
+      "docs_file": ".git/shallow_docs.md",
+      "word_count": 52
+    },
+    ".git/index": {
+      "type": "binary",
+      "size": 86311,
+      "docs_file": ".git/index_docs.md",
+      "word_count": 40
+    },
+    ".git/refs/heads/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A": {
+      "type": "text",
+      "size": 41,
+      "docs_file": ".git/refs/heads/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A_docs.md",
+      "word_count": 52
+    },
+    ".git/refs/heads/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y": {
+      "type": "text",
+      "size": 41,
+      "docs_file": ".git/refs/heads/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y_docs.md",
+      "word_count": 52
+    },
+    ".git/refs/remotes/origin/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A": {
+      "type": "text",
+      "size": 41,
+      "docs_file": ".git/refs/remotes/origin/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A_docs.md",
+      "word_count": 52
+    },
+    ".git/refs/remotes/origin/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y": {
+      "type": "text",
+      "size": 41,
+      "docs_file": ".git/refs/remotes/origin/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y_docs.md",
+      "word_count": 52
+    },
+    ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.idx": {
+      "type": "binary",
+      "size": 59872,
+      "docs_file": ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.idx_docs.md",
+      "word_count": 40
+    },
+    ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.pack": {
+      "type": "binary",
+      "size": 11851693,
+      "docs_file": ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.pack_docs.md",
+      "word_count": 40
+    },
+    ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.rev": {
+      "type": "binary",
+      "size": 8452,
+      "docs_file": ".git/objects/pack/pack-ac52474b39aef7bbea61754aa99a36e0a2533748.rev_docs.md",
+      "word_count": 40
+    },
+    ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.rev": {
+      "type": "binary",
+      "size": 7252,
+      "docs_file": ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.rev_docs.md",
+      "word_count": 40
+    },
+    ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.pack": {
+      "type": "binary",
+      "size": 6840383,
+      "docs_file": ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.pack_docs.md",
+      "word_count": 40
+    },
+    ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.idx": {
+      "type": "binary",
+      "size": 51472,
+      "docs_file": ".git/objects/pack/pack-06425974d06893e485bb36ebc40c9332a0b352af.idx_docs.md",
+      "word_count": 40
+    },
+    ".git/logs/HEAD": {
+      "type": "text",
+      "size": 887,
+      "docs_file": ".git/logs/HEAD_docs.md",
+      "word_count": 99
+    },
+    ".git/logs/refs/heads/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A": {
+      "type": "text",
+      "size": 156,
+      "docs_file": ".git/logs/refs/heads/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A_docs.md",
+      "word_count": 61
+    },
+    ".git/logs/refs/heads/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y": {
+      "type": "text",
+      "size": 156,
+      "docs_file": ".git/logs/refs/heads/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y_docs.md",
+      "word_count": 61
+    },
+    ".git/logs/refs/remotes/origin/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A": {
+      "type": "text",
+      "size": 130,
+      "docs_file": ".git/logs/refs/remotes/origin/claude/repo-book-generator-013td5hWi6TX9U8L1uNcCc6A_docs.md",
+      "word_count": 57
+    },
+    ".git/logs/refs/remotes/origin/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y": {
+      "type": "text",
+      "size": 130,
+      "docs_file": ".git/logs/refs/remotes/origin/claude/repo-book-generator-01RHBBmtBgKZmfsQEmFqHj2Y_docs.md",
+      "word_count": 57
+    },
+    ".git/info/exclude": {
+      "type": "text",
+      "size": 240,
+      "docs_file": ".git/info/exclude_docs.md",
+      "word_count": 94
+    },
+    ".git/hooks/fsmonitor-watchman.sample": {
+      "type": "text",
+      "size": 4726,
+      "docs_file": ".git/hooks/fsmonitor-watchman.sample_docs.md",
+      "word_count": 730
+    },
+    ".git/hooks/pre-applypatch.sample": {
+      "type": "text",
+      "size": 424,
+      "docs_file": ".git/hooks/pre-applypatch.sample_docs.md",
+      "word_count": 120
+    },
+    ".git/hooks/commit-msg.sample": {
+      "type": "text",
+      "size": 896,
+      "docs_file": ".git/hooks/commit-msg.sample_docs.md",
+      "word_count": 214
+    },
+    ".git/hooks/pre-push.sample": {
+      "type": "text",
+      "size": 1374,
+      "docs_file": ".git/hooks/pre-push.sample_docs.md",
+      "word_count": 285
+    },
+    ".git/hooks/applypatch-msg.sample": {
+      "type": "text",
+      "size": 478,
+      "docs_file": ".git/hooks/applypatch-msg.sample_docs.md",
+      "word_count": 130
+    },
+    ".git/hooks/post-update.sample": {
+      "type": "text",
+      "size": 189,
+      "docs_file": ".git/hooks/post-update.sample_docs.md",
+      "word_count": 83
+    },
+    ".git/hooks/pre-merge-commit.sample": {
+      "type": "text",
+      "size": 416,
+      "docs_file": ".git/hooks/pre-merge-commit.sample_docs.md",
+      "word_count": 118
+    },
+    ".git/hooks/pre-commit.sample": {
+      "type": "text",
+      "size": 1643,
+      "docs_file": ".git/hooks/pre-commit.sample_docs.md",
+      "word_count": 330
+    },
+    ".git/hooks/pre-rebase.sample": {
+      "type": "text",
+      "size": 4898,
+      "docs_file": ".git/hooks/pre-rebase.sample_docs.md",
+      "word_count": 849
+    },
+    ".git/hooks/pre-receive.sample": {
+      "type": "text",
+      "size": 544,
+      "docs_file": ".git/hooks/pre-receive.sample_docs.md",
+      "word_count": 134
+    },
+    ".git/hooks/prepare-commit-msg.sample": {
+      "type": "text",
+      "size": 1492,
+      "docs_file": ".git/hooks/prepare-commit-msg.sample_docs.md",
+      "word_count": 289
+    },
+    ".git/hooks/sendemail-validate.sample": {
+      "type": "text",
+      "size": 2308,
+      "docs_file": ".git/hooks/sendemail-validate.sample_docs.md",
+      "word_count": 374
+    },
+    ".git/hooks/push-to-checkout.sample": {
+      "type": "text",
+      "size": 2783,
+      "docs_file": ".git/hooks/push-to-checkout.sample_docs.md",
+      "word_count": 550
+    },
+    ".git/hooks/update.sample": {
+      "type": "text",
+      "size": 3650,
+      "docs_file": ".git/hooks/update.sample_docs.md",
+      "word_count": 597
+    },
+    "graphrag/py.typed": {
+      "type": "text",
+      "size": 112,
+      "docs_file": "graphrag/py.typed_docs.md",
+      "word_count": 60
+    },
+    "graphrag/__main__.py": {
+      "type": "text",
+      "size": 168,
+      "docs_file": "graphrag/__main__.py_docs.md",
+      "word_count": 75
+    },
+    "graphrag/__init__.py": {
+      "type": "text",
+      "size": 106,
+      "docs_file": "graphrag/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/cache/json_pipeline_cache.py": {
+      "type": "text",
+      "size": 2099,
+      "docs_file": "graphrag/cache/json_pipeline_cache.py_docs.md",
+      "word_count": 256
+    },
+    "graphrag/cache/pipeline_cache.py": {
+      "type": "text",
+      "size": 1713,
+      "docs_file": "graphrag/cache/pipeline_cache.py_docs.md",
+      "word_count": 307
+    },
+    "graphrag/cache/memory_pipeline_cache.py": {
+      "type": "text",
+      "size": 2172,
+      "docs_file": "graphrag/cache/memory_pipeline_cache.py_docs.md",
+      "word_count": 345
+    },
+    "graphrag/cache/noop_pipeline_cache.py": {
+      "type": "text",
+      "size": 1707,
+      "docs_file": "graphrag/cache/noop_pipeline_cache.py_docs.md",
+      "word_count": 310
+    },
+    "graphrag/cache/factory.py": {
+      "type": "text",
+      "size": 4046,
+      "docs_file": "graphrag/cache/factory.py_docs.md",
+      "word_count": 436
+    },
+    "graphrag/cache/__init__.py": {
+      "type": "text",
+      "size": 128,
+      "docs_file": "graphrag/cache/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/tokenizer/get_tokenizer.py": {
+      "type": "text",
+      "size": 1677,
+      "docs_file": "graphrag/tokenizer/get_tokenizer.py_docs.md",
+      "word_count": 238
+    },
+    "graphrag/tokenizer/tokenizer.py": {
+      "type": "text",
+      "size": 1387,
+      "docs_file": "graphrag/tokenizer/tokenizer.py_docs.md",
+      "word_count": 232
+    },
+    "graphrag/tokenizer/tiktoken_tokenizer.py": {
+      "type": "text",
+      "size": 1211,
+      "docs_file": "graphrag/tokenizer/tiktoken_tokenizer.py_docs.md",
+      "word_count": 195
+    },
+    "graphrag/tokenizer/litellm_tokenizer.py": {
+      "type": "text",
+      "size": 1238,
+      "docs_file": "graphrag/tokenizer/litellm_tokenizer.py_docs.md",
+      "word_count": 204
+    },
+    "graphrag/tokenizer/__init__.py": {
+      "type": "text",
+      "size": 104,
+      "docs_file": "graphrag/tokenizer/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/data_model/types.py": {
+      "type": "text",
+      "size": 214,
+      "docs_file": "graphrag/data_model/types.py_docs.md",
+      "word_count": 86
+    },
+    "graphrag/data_model/schemas.py": {
+      "type": "text",
+      "size": 3016,
+      "docs_file": "graphrag/data_model/schemas.py_docs.md",
+      "word_count": 370
+    },
+    "graphrag/data_model/text_unit.py": {
+      "type": "text",
+      "size": 2059,
+      "docs_file": "graphrag/data_model/text_unit.py_docs.md",
+      "word_count": 289
+    },
+    "graphrag/data_model/community.py": {
+      "type": "text",
+      "size": 2566,
+      "docs_file": "graphrag/data_model/community.py_docs.md",
+      "word_count": 335
+    },
+    "graphrag/data_model/entity.py": {
+      "type": "text",
+      "size": 2455,
+      "docs_file": "graphrag/data_model/entity.py_docs.md",
+      "word_count": 328
+    },
+    "graphrag/data_model/identified.py": {
+      "type": "text",
+      "size": 449,
+      "docs_file": "graphrag/data_model/identified.py_docs.md",
+      "word_count": 127
+    },
+    "graphrag/data_model/document.py": {
+      "type": "text",
+      "size": 1403,
+      "docs_file": "graphrag/data_model/document.py_docs.md",
+      "word_count": 215
+    },
+    "graphrag/data_model/covariate.py": {
+      "type": "text",
+      "size": 1579,
+      "docs_file": "graphrag/data_model/covariate.py_docs.md",
+      "word_count": 229
+    },
+    "graphrag/data_model/community_report.py": {
+      "type": "text",
+      "size": 2083,
+      "docs_file": "graphrag/data_model/community_report.py_docs.md",
+      "word_count": 289
+    },
+    "graphrag/data_model/relationship.py": {
+      "type": "text",
+      "size": 2226,
+      "docs_file": "graphrag/data_model/relationship.py_docs.md",
+      "word_count": 307
+    },
+    "graphrag/data_model/named.py": {
+      "type": "text",
+      "size": 361,
+      "docs_file": "graphrag/data_model/named.py_docs.md",
+      "word_count": 106
+    },
+    "graphrag/data_model/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "graphrag/data_model/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/logger/standard_logging.py": {
+      "type": "text",
+      "size": 2734,
+      "docs_file": "graphrag/logger/standard_logging.py_docs.md",
+      "word_count": 485
+    },
+    "graphrag/logger/progress.py": {
+      "type": "text",
+      "size": 2712,
+      "docs_file": "graphrag/logger/progress.py_docs.md",
+      "word_count": 339
+    },
+    "graphrag/logger/blob_workflow_logger.py": {
+      "type": "text",
+      "size": 4467,
+      "docs_file": "graphrag/logger/blob_workflow_logger.py_docs.md",
+      "word_count": 470
+    },
+    "graphrag/logger/factory.py": {
+      "type": "text",
+      "size": 3657,
+      "docs_file": "graphrag/logger/factory.py_docs.md",
+      "word_count": 416
+    },
+    "graphrag/logger/__init__.py": {
+      "type": "text",
+      "size": 122,
+      "docs_file": "graphrag/logger/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/language_model/manager.py": {
+      "type": "text",
+      "size": 5563,
+      "docs_file": "graphrag/language_model/manager.py_docs.md",
+      "word_count": 641
+    },
+    "graphrag/language_model/factory.py": {
+      "type": "text",
+      "size": 4301,
+      "docs_file": "graphrag/language_model/factory.py_docs.md",
+      "word_count": 425
+    },
+    "graphrag/language_model/__init__.py": {
+      "type": "text",
+      "size": 198,
+      "docs_file": "graphrag/language_model/__init__.py_docs.md",
+      "word_count": 86
+    },
+    "graphrag/language_model/cache/base.py": {
+      "type": "text",
+      "size": 858,
+      "docs_file": "graphrag/language_model/cache/base.py_docs.md",
+      "word_count": 183
+    },
+    "graphrag/language_model/cache/__init__.py": {
+      "type": "text",
+      "size": 132,
+      "docs_file": "graphrag/language_model/cache/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/language_model/protocol/base.py": {
+      "type": "text",
+      "size": 5013,
+      "docs_file": "graphrag/language_model/protocol/base.py_docs.md",
+      "word_count": 653
+    },
+    "graphrag/language_model/protocol/__init__.py": {
+      "type": "text",
+      "size": 120,
+      "docs_file": "graphrag/language_model/protocol/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/language_model/providers/__init__.py": {
+      "type": "text",
+      "size": 108,
+      "docs_file": "graphrag/language_model/providers/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/language_model/providers/litellm/chat_model.py": {
+      "type": "text",
+      "size": 14571,
+      "docs_file": "graphrag/language_model/providers/litellm/chat_model.py_docs.md",
+      "word_count": 1314
+    },
+    "graphrag/language_model/providers/litellm/types.py": {
+      "type": "text",
+      "size": 7622,
+      "docs_file": "graphrag/language_model/providers/litellm/types.py_docs.md",
+      "word_count": 953
+    },
+    "graphrag/language_model/providers/litellm/embedding_model.py": {
+      "type": "text",
+      "size": 8876,
+      "docs_file": "graphrag/language_model/providers/litellm/embedding_model.py_docs.md",
+      "word_count": 841
+    },
+    "graphrag/language_model/providers/litellm/get_cache_key.py": {
+      "type": "text",
+      "size": 4401,
+      "docs_file": "graphrag/language_model/providers/litellm/get_cache_key.py_docs.md",
+      "word_count": 490
+    },
+    "graphrag/language_model/providers/litellm/__init__.py": {
+      "type": "text",
+      "size": 178,
+      "docs_file": "graphrag/language_model/providers/litellm/__init__.py_docs.md",
+      "word_count": 82
+    },
+    "graphrag/language_model/providers/litellm/request_wrappers/with_retries.py": {
+      "type": "text",
+      "size": 1692,
+      "docs_file": "graphrag/language_model/providers/litellm/request_wrappers/with_retries.py_docs.md",
+      "word_count": 198
+    },
+    "graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py": {
+      "type": "text",
+      "size": 3335,
+      "docs_file": "graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py_docs.md",
+      "word_count": 350
+    },
+    "graphrag/language_model/providers/litellm/request_wrappers/with_cache.py": {
+      "type": "text",
+      "size": 4054,
+      "docs_file": "graphrag/language_model/providers/litellm/request_wrappers/with_cache.py_docs.md",
+      "word_count": 401
+    },
+    "graphrag/language_model/providers/litellm/request_wrappers/with_logging.py": {
+      "type": "text",
+      "size": 1610,
+      "docs_file": "graphrag/language_model/providers/litellm/request_wrappers/with_logging.py_docs.md",
+      "word_count": 209
+    },
+    "graphrag/language_model/providers/litellm/request_wrappers/__init__.py": {
+      "type": "text",
+      "size": 132,
+      "docs_file": "graphrag/language_model/providers/litellm/request_wrappers/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/language_model/providers/litellm/services/__init__.py": {
+      "type": "text",
+      "size": 102,
+      "docs_file": "graphrag/language_model/providers/litellm/services/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "graphrag/language_model/providers/litellm/services/retry/random_wait_retry.py": {
+      "type": "text",
+      "size": 2809,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/random_wait_retry.py_docs.md",
+      "word_count": 313
+    },
+    "graphrag/language_model/providers/litellm/services/retry/retry.py": {
+      "type": "text",
+      "size": 968,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/retry.py_docs.md",
+      "word_count": 171
+    },
+    "graphrag/language_model/providers/litellm/services/retry/exponential_retry.py": {
+      "type": "text",
+      "size": 2957,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/exponential_retry.py_docs.md",
+      "word_count": 337
+    },
+    "graphrag/language_model/providers/litellm/services/retry/retry_factory.py": {
+      "type": "text",
+      "size": 571,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/retry_factory.py_docs.md",
+      "word_count": 106
+    },
+    "graphrag/language_model/providers/litellm/services/retry/native_wait_retry.py": {
+      "type": "text",
+      "size": 2258,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/native_wait_retry.py_docs.md",
+      "word_count": 259
+    },
+    "graphrag/language_model/providers/litellm/services/retry/incremental_wait_retry.py": {
+      "type": "text",
+      "size": 2861,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/incremental_wait_retry.py_docs.md",
+      "word_count": 313
+    },
+    "graphrag/language_model/providers/litellm/services/retry/__init__.py": {
+      "type": "text",
+      "size": 108,
+      "docs_file": "graphrag/language_model/providers/litellm/services/retry/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py": {
+      "type": "text",
+      "size": 5135,
+      "docs_file": "graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py_docs.md",
+      "word_count": 645
+    },
+    "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py": {
+      "type": "text",
+      "size": 897,
+      "docs_file": "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py_docs.md",
+      "word_count": 169
+    },
+    "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter_factory.py": {
+      "type": "text",
+      "size": 674,
+      "docs_file": "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter_factory.py_docs.md",
+      "word_count": 112
+    },
+    "graphrag/language_model/providers/litellm/services/rate_limiter/__init__.py": {
+      "type": "text",
+      "size": 106,
+      "docs_file": "graphrag/language_model/providers/litellm/services/rate_limiter/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/language_model/providers/fnllm/utils.py": {
+      "type": "text",
+      "size": 5654,
+      "docs_file": "graphrag/language_model/providers/fnllm/utils.py_docs.md",
+      "word_count": 492
+    },
+    "graphrag/language_model/providers/fnllm/models.py": {
+      "type": "text",
+      "size": 14028,
+      "docs_file": "graphrag/language_model/providers/fnllm/models.py_docs.md",
+      "word_count": 1407
+    },
+    "graphrag/language_model/providers/fnllm/cache.py": {
+      "type": "text",
+      "size": 1277,
+      "docs_file": "graphrag/language_model/providers/fnllm/cache.py_docs.md",
+      "word_count": 216
+    },
+    "graphrag/language_model/providers/fnllm/events.py": {
+      "type": "text",
+      "size": 680,
+      "docs_file": "graphrag/language_model/providers/fnllm/events.py_docs.md",
+      "word_count": 141
+    },
+    "graphrag/language_model/providers/fnllm/__init__.py": {
+      "type": "text",
+      "size": 107,
+      "docs_file": "graphrag/language_model/providers/fnllm/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/language_model/events/base.py": {
+      "type": "text",
+      "size": 455,
+      "docs_file": "graphrag/language_model/events/base.py_docs.md",
+      "word_count": 118
+    },
+    "graphrag/language_model/events/__init__.py": {
+      "type": "text",
+      "size": 113,
+      "docs_file": "graphrag/language_model/events/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/language_model/response/base.py": {
+      "type": "text",
+      "size": 2023,
+      "docs_file": "graphrag/language_model/response/base.py_docs.md",
+      "word_count": 305
+    },
+    "graphrag/language_model/response/base.pyi": {
+      "type": "text",
+      "size": 1347,
+      "docs_file": "graphrag/language_model/response/base.pyi_docs.md",
+      "word_count": 210
+    },
+    "graphrag/language_model/response/__init__.py": {
+      "type": "text",
+      "size": 132,
+      "docs_file": "graphrag/language_model/response/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/prompts/__init__.py": {
+      "type": "text",
+      "size": 121,
+      "docs_file": "graphrag/prompts/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/prompts/query/global_search_knowledge_system_prompt.py": {
+      "type": "text",
+      "size": 403,
+      "docs_file": "graphrag/prompts/query/global_search_knowledge_system_prompt.py_docs.md",
+      "word_count": 108
+    },
+    "graphrag/prompts/query/global_search_reduce_system_prompt.py": {
+      "type": "text",
+      "size": 3956,
+      "docs_file": "graphrag/prompts/query/global_search_reduce_system_prompt.py_docs.md",
+      "word_count": 694
+    },
+    "graphrag/prompts/query/local_search_system_prompt.py": {
+      "type": "text",
+      "size": 2701,
+      "docs_file": "graphrag/prompts/query/local_search_system_prompt.py_docs.md",
+      "word_count": 487
+    },
+    "graphrag/prompts/query/global_search_map_system_prompt.py": {
+      "type": "text",
+      "size": 4116,
+      "docs_file": "graphrag/prompts/query/global_search_map_system_prompt.py_docs.md",
+      "word_count": 722
+    },
+    "graphrag/prompts/query/question_gen_system_prompt.py": {
+      "type": "text",
+      "size": 939,
+      "docs_file": "graphrag/prompts/query/question_gen_system_prompt.py_docs.md",
+      "word_count": 185
+    },
+    "graphrag/prompts/query/basic_search_system_prompt.py": {
+      "type": "text",
+      "size": 2907,
+      "docs_file": "graphrag/prompts/query/basic_search_system_prompt.py_docs.md",
+      "word_count": 533
+    },
+    "graphrag/prompts/query/drift_search_system_prompt.py": {
+      "type": "text",
+      "size": 8163,
+      "docs_file": "graphrag/prompts/query/drift_search_system_prompt.py_docs.md",
+      "word_count": 1360
+    },
+    "graphrag/prompts/query/__init__.py": {
+      "type": "text",
+      "size": 118,
+      "docs_file": "graphrag/prompts/query/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/prompts/index/extract_claims.py": {
+      "type": "text",
+      "size": 5531,
+      "docs_file": "graphrag/prompts/index/extract_claims.py_docs.md",
+      "word_count": 798
+    },
+    "graphrag/prompts/index/community_report_text_units.py": {
+      "type": "text",
+      "size": 7971,
+      "docs_file": "graphrag/prompts/index/community_report_text_units.py_docs.md",
+      "word_count": 1165
+    },
+    "graphrag/prompts/index/summarize_descriptions.py": {
+      "type": "text",
+      "size": 882,
+      "docs_file": "graphrag/prompts/index/summarize_descriptions.py_docs.md",
+      "word_count": 185
+    },
+    "graphrag/prompts/index/extract_graph.py": {
+      "type": "text",
+      "size": 8938,
+      "docs_file": "graphrag/prompts/index/extract_graph.py_docs.md",
+      "word_count": 929
+    },
+    "graphrag/prompts/index/community_report.py": {
+      "type": "text",
+      "size": 8982,
+      "docs_file": "graphrag/prompts/index/community_report.py_docs.md",
+      "word_count": 1292
+    },
+    "graphrag/prompts/index/__init__.py": {
+      "type": "text",
+      "size": 121,
+      "docs_file": "graphrag/prompts/index/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/prompt_tune/types.py": {
+      "type": "text",
+      "size": 407,
+      "docs_file": "graphrag/prompt_tune/types.py_docs.md",
+      "word_count": 112
+    },
+    "graphrag/prompt_tune/defaults.py": {
+      "type": "text",
+      "size": 598,
+      "docs_file": "graphrag/prompt_tune/defaults.py_docs.md",
+      "word_count": 184
+    },
+    "graphrag/prompt_tune/__init__.py": {
+      "type": "text",
+      "size": 116,
+      "docs_file": "graphrag/prompt_tune/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/prompt_tune/prompt/entity_types.py": {
+      "type": "text",
+      "size": 5378,
+      "docs_file": "graphrag/prompt_tune/prompt/entity_types.py_docs.md",
+      "word_count": 810
+    },
+    "graphrag/prompt_tune/prompt/language.py": {
+      "type": "text",
+      "size": 501,
+      "docs_file": "graphrag/prompt_tune/prompt/language.py_docs.md",
+      "word_count": 124
+    },
+    "graphrag/prompt_tune/prompt/community_report_rating.py": {
+      "type": "text",
+      "size": 6473,
+      "docs_file": "graphrag/prompt_tune/prompt/community_report_rating.py_docs.md",
+      "word_count": 1054
+    },
+    "graphrag/prompt_tune/prompt/entity_relationship.py": {
+      "type": "text",
+      "size": 25170,
+      "docs_file": "graphrag/prompt_tune/prompt/entity_relationship.py_docs.md",
+      "word_count": 2633
+    },
+    "graphrag/prompt_tune/prompt/community_reporter_role.py": {
+      "type": "text",
+      "size": 1001,
+      "docs_file": "graphrag/prompt_tune/prompt/community_reporter_role.py_docs.md",
+      "word_count": 202
+    },
+    "graphrag/prompt_tune/prompt/domain.py": {
+      "type": "text",
+      "size": 492,
+      "docs_file": "graphrag/prompt_tune/prompt/domain.py_docs.md",
+      "word_count": 123
+    },
+    "graphrag/prompt_tune/prompt/persona.py": {
+      "type": "text",
+      "size": 618,
+      "docs_file": "graphrag/prompt_tune/prompt/persona.py_docs.md",
+      "word_count": 150
+    },
+    "graphrag/prompt_tune/prompt/__init__.py": {
+      "type": "text",
+      "size": 158,
+      "docs_file": "graphrag/prompt_tune/prompt/__init__.py_docs.md",
+      "word_count": 78
+    },
+    "graphrag/prompt_tune/generator/entity_types.py": {
+      "type": "text",
+      "size": 1742,
+      "docs_file": "graphrag/prompt_tune/generator/entity_types.py_docs.md",
+      "word_count": 219
+    },
+    "graphrag/prompt_tune/generator/language.py": {
+      "type": "text",
+      "size": 842,
+      "docs_file": "graphrag/prompt_tune/generator/language.py_docs.md",
+      "word_count": 154
+    },
+    "graphrag/prompt_tune/generator/community_report_rating.py": {
+      "type": "text",
+      "size": 1155,
+      "docs_file": "graphrag/prompt_tune/generator/community_report_rating.py_docs.md",
+      "word_count": 195
+    },
+    "graphrag/prompt_tune/generator/entity_summarization_prompt.py": {
+      "type": "text",
+      "size": 1176,
+      "docs_file": "graphrag/prompt_tune/generator/entity_summarization_prompt.py_docs.md",
+      "word_count": 182
+    },
+    "graphrag/prompt_tune/generator/entity_relationship.py": {
+      "type": "text",
+      "size": 1980,
+      "docs_file": "graphrag/prompt_tune/generator/entity_relationship.py_docs.md",
+      "word_count": 234
+    },
+    "graphrag/prompt_tune/generator/community_reporter_role.py": {
+      "type": "text",
+      "size": 1149,
+      "docs_file": "graphrag/prompt_tune/generator/community_reporter_role.py_docs.md",
+      "word_count": 194
+    },
+    "graphrag/prompt_tune/generator/domain.py": {
+      "type": "text",
+      "size": 856,
+      "docs_file": "graphrag/prompt_tune/generator/domain.py_docs.md",
+      "word_count": 157
+    },
+    "graphrag/prompt_tune/generator/extract_graph_prompt.py": {
+      "type": "text",
+      "size": 3552,
+      "docs_file": "graphrag/prompt_tune/generator/extract_graph_prompt.py_docs.md",
+      "word_count": 424
+    },
+    "graphrag/prompt_tune/generator/persona.py": {
+      "type": "text",
+      "size": 942,
+      "docs_file": "graphrag/prompt_tune/generator/persona.py_docs.md",
+      "word_count": 167
+    },
+    "graphrag/prompt_tune/generator/community_report_summarization.py": {
+      "type": "text",
+      "size": 1655,
+      "docs_file": "graphrag/prompt_tune/generator/community_report_summarization.py_docs.md",
+      "word_count": 238
+    },
+    "graphrag/prompt_tune/generator/__init__.py": {
+      "type": "text",
+      "size": 110,
+      "docs_file": "graphrag/prompt_tune/generator/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/prompt_tune/loader/input.py": {
+      "type": "text",
+      "size": 3889,
+      "docs_file": "graphrag/prompt_tune/loader/input.py_docs.md",
+      "word_count": 384
+    },
+    "graphrag/prompt_tune/loader/__init__.py": {
+      "type": "text",
+      "size": 127,
+      "docs_file": "graphrag/prompt_tune/loader/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/prompt_tune/template/entity_summarization.py": {
+      "type": "text",
+      "size": 1070,
+      "docs_file": "graphrag/prompt_tune/template/entity_summarization.py_docs.md",
+      "word_count": 216
+    },
+    "graphrag/prompt_tune/template/extract_graph.py": {
+      "type": "text",
+      "size": 6366,
+      "docs_file": "graphrag/prompt_tune/template/extract_graph.py_docs.md",
+      "word_count": 849
+    },
+    "graphrag/prompt_tune/template/community_report_summarization.py": {
+      "type": "text",
+      "size": 6201,
+      "docs_file": "graphrag/prompt_tune/template/community_report_summarization.py_docs.md",
+      "word_count": 908
+    },
+    "graphrag/prompt_tune/template/__init__.py": {
+      "type": "text",
+      "size": 185,
+      "docs_file": "graphrag/prompt_tune/template/__init__.py_docs.md",
+      "word_count": 82
+    },
+    "graphrag/cli/main.py": {
+      "type": "text",
+      "size": 15469,
+      "docs_file": "graphrag/cli/main.py_docs.md",
+      "word_count": 1319
+    },
+    "graphrag/cli/prompt_tune.py": {
+      "type": "text",
+      "size": 4156,
+      "docs_file": "graphrag/cli/prompt_tune.py_docs.md",
+      "word_count": 443
+    },
+    "graphrag/cli/query.py": {
+      "type": "text",
+      "size": 18129,
+      "docs_file": "graphrag/cli/query.py_docs.md",
+      "word_count": 1220
+    },
+    "graphrag/cli/initialize.py": {
+      "type": "text",
+      "size": 3610,
+      "docs_file": "graphrag/cli/initialize.py_docs.md",
+      "word_count": 329
+    },
+    "graphrag/cli/index.py": {
+      "type": "text",
+      "size": 4280,
+      "docs_file": "graphrag/cli/index.py_docs.md",
+      "word_count": 416
+    },
+    "graphrag/cli/__init__.py": {
+      "type": "text",
+      "size": 102,
+      "docs_file": "graphrag/cli/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/vector_stores/azure_ai_search.py": {
+      "type": "text",
+      "size": 8106,
+      "docs_file": "graphrag/vector_stores/azure_ai_search.py_docs.md",
+      "word_count": 614
+    },
+    "graphrag/vector_stores/lancedb.py": {
+      "type": "binary",
+      "size": 6799,
+      "docs_file": "graphrag/vector_stores/lancedb.py_docs.md",
+      "word_count": 40
+    },
+    "graphrag/vector_stores/base.py": {
+      "type": "text",
+      "size": 2856,
+      "docs_file": "graphrag/vector_stores/base.py_docs.md",
+      "word_count": 352
+    },
+    "graphrag/vector_stores/factory.py": {
+      "type": "text",
+      "size": 3195,
+      "docs_file": "graphrag/vector_stores/factory.py_docs.md",
+      "word_count": 359
+    },
+    "graphrag/vector_stores/cosmosdb.py": {
+      "type": "text",
+      "size": 11301,
+      "docs_file": "graphrag/vector_stores/cosmosdb.py_docs.md",
+      "word_count": 946
+    },
+    "graphrag/vector_stores/__init__.py": {
+      "type": "text",
+      "size": 135,
+      "docs_file": "graphrag/vector_stores/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/utils/storage.py": {
+      "type": "text",
+      "size": 1400,
+      "docs_file": "graphrag/utils/storage.py_docs.md",
+      "word_count": 213
+    },
+    "graphrag/utils/api.py": {
+      "type": "text",
+      "size": 10321,
+      "docs_file": "graphrag/utils/api.py_docs.md",
+      "word_count": 916
+    },
+    "graphrag/utils/cli.py": {
+      "type": "text",
+      "size": 1493,
+      "docs_file": "graphrag/utils/cli.py_docs.md",
+      "word_count": 216
+    },
+    "graphrag/utils/__init__.py": {
+      "type": "text",
+      "size": 125,
+      "docs_file": "graphrag/utils/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "graphrag/config/create_graphrag_config.py": {
+      "type": "text",
+      "size": 1248,
+      "docs_file": "graphrag/config/create_graphrag_config.py_docs.md",
+      "word_count": 219
+    },
+    "graphrag/config/get_embedding_settings.py": {
+      "type": "text",
+      "size": 1389,
+      "docs_file": "graphrag/config/get_embedding_settings.py_docs.md",
+      "word_count": 198
+    },
+    "graphrag/config/errors.py": {
+      "type": "text",
+      "size": 1733,
+      "docs_file": "graphrag/config/errors.py_docs.md",
+      "word_count": 247
+    },
+    "graphrag/config/init_content.py": {
+      "type": "text",
+      "size": 6615,
+      "docs_file": "graphrag/config/init_content.py_docs.md",
+      "word_count": 499
+    },
+    "graphrag/config/read_dotenv.py": {
+      "type": "text",
+      "size": 696,
+      "docs_file": "graphrag/config/read_dotenv.py_docs.md",
+      "word_count": 149
+    },
+    "graphrag/config/embeddings.py": {
+      "type": "text",
+      "size": 1776,
+      "docs_file": "graphrag/config/embeddings.py_docs.md",
+      "word_count": 229
+    },
+    "graphrag/config/load_config.py": {
+      "type": "text",
+      "size": 5594,
+      "docs_file": "graphrag/config/load_config.py_docs.md",
+      "word_count": 676
+    },
+    "graphrag/config/enums.py": {
+      "type": "text",
+      "size": 4388,
+      "docs_file": "graphrag/config/enums.py_docs.md",
+      "word_count": 556
+    },
+    "graphrag/config/environment_reader.py": {
+      "type": "text",
+      "size": 4355,
+      "docs_file": "graphrag/config/environment_reader.py_docs.md",
+      "word_count": 556
+    },
+    "graphrag/config/defaults.py": {
+      "type": "text",
+      "size": 14314,
+      "docs_file": "graphrag/config/defaults.py_docs.md",
+      "word_count": 1412
+    },
+    "graphrag/config/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "graphrag/config/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/config/models/local_search_config.py": {
+      "type": "text",
+      "size": 1854,
+      "docs_file": "graphrag/config/models/local_search_config.py_docs.md",
+      "word_count": 204
+    },
+    "graphrag/config/models/prune_graph_config.py": {
+      "type": "text",
+      "size": 1600,
+      "docs_file": "graphrag/config/models/prune_graph_config.py_docs.md",
+      "word_count": 192
+    },
+    "graphrag/config/models/reporting_config.py": {
+      "type": "text",
+      "size": 1238,
+      "docs_file": "graphrag/config/models/reporting_config.py_docs.md",
+      "word_count": 170
+    },
+    "graphrag/config/models/snapshots_config.py": {
+      "type": "text",
+      "size": 916,
+      "docs_file": "graphrag/config/models/snapshots_config.py_docs.md",
+      "word_count": 148
+    },
+    "graphrag/config/models/vector_store_schema_config.py": {
+      "type": "text",
+      "size": 1759,
+      "docs_file": "graphrag/config/models/vector_store_schema_config.py_docs.md",
+      "word_count": 227
+    },
+    "graphrag/config/models/cache_config.py": {
+      "type": "text",
+      "size": 1367,
+      "docs_file": "graphrag/config/models/cache_config.py_docs.md",
+      "word_count": 185
+    },
+    "graphrag/config/models/drift_search_config.py": {
+      "type": "text",
+      "size": 4888,
+      "docs_file": "graphrag/config/models/drift_search_config.py_docs.md",
+      "word_count": 449
+    },
+    "graphrag/config/models/umap_config.py": {
+      "type": "text",
+      "size": 470,
+      "docs_file": "graphrag/config/models/umap_config.py_docs.md",
+      "word_count": 108
+    },
+    "graphrag/config/models/summarize_descriptions_config.py": {
+      "type": "text",
+      "size": 2102,
+      "docs_file": "graphrag/config/models/summarize_descriptions_config.py_docs.md",
+      "word_count": 228
+    },
+    "graphrag/config/models/language_model_config.py": {
+      "type": "text",
+      "size": 15465,
+      "docs_file": "graphrag/config/models/language_model_config.py_docs.md",
+      "word_count": 1621
+    },
+    "graphrag/config/models/community_reports_config.py": {
+      "type": "text",
+      "size": 2527,
+      "docs_file": "graphrag/config/models/community_reports_config.py_docs.md",
+      "word_count": 265
+    },
+    "graphrag/config/models/extract_claims_config.py": {
+      "type": "text",
+      "size": 1949,
+      "docs_file": "graphrag/config/models/extract_claims_config.py_docs.md",
+      "word_count": 225
+    },
+    "graphrag/config/models/cluster_graph_config.py": {
+      "type": "text",
+      "size": 825,
+      "docs_file": "graphrag/config/models/cluster_graph_config.py_docs.md",
+      "word_count": 134
+    },
+    "graphrag/config/models/global_search_config.py": {
+      "type": "text",
+      "size": 2891,
+      "docs_file": "graphrag/config/models/global_search_config.py_docs.md",
+      "word_count": 295
+    },
+    "graphrag/config/models/basic_search_config.py": {
+      "type": "text",
+      "size": 1162,
+      "docs_file": "graphrag/config/models/basic_search_config.py_docs.md",
+      "word_count": 168
+    },
+    "graphrag/config/models/input_config.py": {
+      "type": "text",
+      "size": 1833,
+      "docs_file": "graphrag/config/models/input_config.py_docs.md",
+      "word_count": 223
+    },
+    "graphrag/config/models/chunking_config.py": {
+      "type": "text",
+      "size": 1470,
+      "docs_file": "graphrag/config/models/chunking_config.py_docs.md",
+      "word_count": 183
+    },
+    "graphrag/config/models/text_embedding_config.py": {
+      "type": "text",
+      "size": 1919,
+      "docs_file": "graphrag/config/models/text_embedding_config.py_docs.md",
+      "word_count": 219
+    },
+    "graphrag/config/models/storage_config.py": {
+      "type": "text",
+      "size": 1910,
+      "docs_file": "graphrag/config/models/storage_config.py_docs.md",
+      "word_count": 248
+    },
+    "graphrag/config/models/extract_graph_config.py": {
+      "type": "text",
+      "size": 1958,
+      "docs_file": "graphrag/config/models/extract_graph_config.py_docs.md",
+      "word_count": 224
+    },
+    "graphrag/config/models/embed_graph_config.py": {
+      "type": "text",
+      "size": 1576,
+      "docs_file": "graphrag/config/models/embed_graph_config.py_docs.md",
+      "word_count": 183
+    },
+    "graphrag/config/models/graph_rag_config.py": {
+      "type": "text",
+      "size": 17183,
+      "docs_file": "graphrag/config/models/graph_rag_config.py_docs.md",
+      "word_count": 1461
+    },
+    "graphrag/config/models/extract_graph_nlp_config.py": {
+      "type": "text",
+      "size": 3320,
+      "docs_file": "graphrag/config/models/extract_graph_nlp_config.py_docs.md",
+      "word_count": 316
+    },
+    "graphrag/config/models/__init__.py": {
+      "type": "text",
+      "size": 132,
+      "docs_file": "graphrag/config/models/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/config/models/vector_store_config.py": {
+      "type": "text",
+      "size": 4423,
+      "docs_file": "graphrag/config/models/vector_store_config.py_docs.md",
+      "word_count": 507
+    },
+    "graphrag/api/prompt_tune.py": {
+      "type": "text",
+      "size": 7575,
+      "docs_file": "graphrag/api/prompt_tune.py_docs.md",
+      "word_count": 726
+    },
+    "graphrag/api/query.py": {
+      "type": "text",
+      "size": 48043,
+      "docs_file": "graphrag/api/query.py_docs.md",
+      "word_count": 4255
+    },
+    "graphrag/api/index.py": {
+      "type": "text",
+      "size": 3707,
+      "docs_file": "graphrag/api/index.py_docs.md",
+      "word_count": 450
+    },
+    "graphrag/api/__init__.py": {
+      "type": "text",
+      "size": 1242,
+      "docs_file": "graphrag/api/__init__.py_docs.md",
+      "word_count": 179
+    },
+    "graphrag/storage/memory_pipeline_storage.py": {
+      "type": "text",
+      "size": 2167,
+      "docs_file": "graphrag/storage/memory_pipeline_storage.py_docs.md",
+      "word_count": 340
+    },
+    "graphrag/storage/file_pipeline_storage.py": {
+      "type": "text",
+      "size": 5820,
+      "docs_file": "graphrag/storage/file_pipeline_storage.py_docs.md",
+      "word_count": 647
+    },
+    "graphrag/storage/blob_pipeline_storage.py": {
+      "type": "text",
+      "size": 13518,
+      "docs_file": "graphrag/storage/blob_pipeline_storage.py_docs.md",
+      "word_count": 1210
+    },
+    "graphrag/storage/cosmosdb_pipeline_storage.py": {
+      "type": "text",
+      "size": 14817,
+      "docs_file": "graphrag/storage/cosmosdb_pipeline_storage.py_docs.md",
+      "word_count": 1341
+    },
+    "graphrag/storage/factory.py": {
+      "type": "text",
+      "size": 2818,
+      "docs_file": "graphrag/storage/factory.py_docs.md",
+      "word_count": 321
+    },
+    "graphrag/storage/pipeline_storage.py": {
+      "type": "text",
+      "size": 2811,
+      "docs_file": "graphrag/storage/pipeline_storage.py_docs.md",
+      "word_count": 443
+    },
+    "graphrag/storage/__init__.py": {
+      "type": "text",
+      "size": 110,
+      "docs_file": "graphrag/storage/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/query/factory.py": {
+      "type": "text",
+      "size": 11510,
+      "docs_file": "graphrag/query/factory.py_docs.md",
+      "word_count": 723
+    },
+    "graphrag/query/indexer_adapters.py": {
+      "type": "text",
+      "size": 8374,
+      "docs_file": "graphrag/query/indexer_adapters.py_docs.md",
+      "word_count": 737
+    },
+    "graphrag/query/__init__.py": {
+      "type": "text",
+      "size": 115,
+      "docs_file": "graphrag/query/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/query/context_builder/rate_prompt.py": {
+      "type": "text",
+      "size": 868,
+      "docs_file": "graphrag/query/context_builder/rate_prompt.py_docs.md",
+      "word_count": 187
+    },
+    "graphrag/query/context_builder/local_context.py": {
+      "type": "text",
+      "size": 13296,
+      "docs_file": "graphrag/query/context_builder/local_context.py_docs.md",
+      "word_count": 1094
+    },
+    "graphrag/query/context_builder/rate_relevancy.py": {
+      "type": "text",
+      "size": 2872,
+      "docs_file": "graphrag/query/context_builder/rate_relevancy.py_docs.md",
+      "word_count": 379
+    },
+    "graphrag/query/context_builder/builders.py": {
+      "type": "text",
+      "size": 1915,
+      "docs_file": "graphrag/query/context_builder/builders.py_docs.md",
+      "word_count": 273
+    },
+    "graphrag/query/context_builder/community_context.py": {
+      "type": "text",
+      "size": 9391,
+      "docs_file": "graphrag/query/context_builder/community_context.py_docs.md",
+      "word_count": 903
+    },
+    "graphrag/query/context_builder/conversation_history.py": {
+      "type": "text",
+      "size": 7057,
+      "docs_file": "graphrag/query/context_builder/conversation_history.py_docs.md",
+      "word_count": 730
+    },
+    "graphrag/query/context_builder/entity_extraction.py": {
+      "type": "text",
+      "size": 4336,
+      "docs_file": "graphrag/query/context_builder/entity_extraction.py_docs.md",
+      "word_count": 455
+    },
+    "graphrag/query/context_builder/dynamic_community_selection.py": {
+      "type": "text",
+      "size": 6657,
+      "docs_file": "graphrag/query/context_builder/dynamic_community_selection.py_docs.md",
+      "word_count": 618
+    },
+    "graphrag/query/context_builder/__init__.py": {
+      "type": "text",
+      "size": 169,
+      "docs_file": "graphrag/query/context_builder/__init__.py_docs.md",
+      "word_count": 88
+    },
+    "graphrag/query/context_builder/source_context.py": {
+      "type": "text",
+      "size": 3298,
+      "docs_file": "graphrag/query/context_builder/source_context.py_docs.md",
+      "word_count": 398
+    },
+    "graphrag/query/question_gen/local_gen.py": {
+      "type": "text",
+      "size": 7635,
+      "docs_file": "graphrag/query/question_gen/local_gen.py_docs.md",
+      "word_count": 593
+    },
+    "graphrag/query/question_gen/base.py": {
+      "type": "text",
+      "size": 1881,
+      "docs_file": "graphrag/query/question_gen/base.py_docs.md",
+      "word_count": 262
+    },
+    "graphrag/query/question_gen/__init__.py": {
+      "type": "text",
+      "size": 112,
+      "docs_file": "graphrag/query/question_gen/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/llm/text_utils.py": {
+      "type": "text",
+      "size": 3221,
+      "docs_file": "graphrag/query/llm/text_utils.py_docs.md",
+      "word_count": 411
+    },
+    "graphrag/query/llm/__init__.py": {
+      "type": "text",
+      "size": 113,
+      "docs_file": "graphrag/query/llm/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/structured_search/base.py": {
+      "type": "text",
+      "size": 2806,
+      "docs_file": "graphrag/query/structured_search/base.py_docs.md",
+      "word_count": 367
+    },
+    "graphrag/query/structured_search/__init__.py": {
+      "type": "text",
+      "size": 111,
+      "docs_file": "graphrag/query/structured_search/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/structured_search/drift_search/action.py": {
+      "type": "text",
+      "size": 7786,
+      "docs_file": "graphrag/query/structured_search/drift_search/action.py_docs.md",
+      "word_count": 857
+    },
+    "graphrag/query/structured_search/drift_search/drift_context.py": {
+      "type": "text",
+      "size": 8125,
+      "docs_file": "graphrag/query/structured_search/drift_search/drift_context.py_docs.md",
+      "word_count": 714
+    },
+    "graphrag/query/structured_search/drift_search/state.py": {
+      "type": "text",
+      "size": 5320,
+      "docs_file": "graphrag/query/structured_search/drift_search/state.py_docs.md",
+      "word_count": 563
+    },
+    "graphrag/query/structured_search/drift_search/search.py": {
+      "type": "text",
+      "size": 17016,
+      "docs_file": "graphrag/query/structured_search/drift_search/search.py_docs.md",
+      "word_count": 1261
+    },
+    "graphrag/query/structured_search/drift_search/primer.py": {
+      "type": "text",
+      "size": 7134,
+      "docs_file": "graphrag/query/structured_search/drift_search/primer.py_docs.md",
+      "word_count": 724
+    },
+    "graphrag/query/structured_search/drift_search/__init__.py": {
+      "type": "text",
+      "size": 104,
+      "docs_file": "graphrag/query/structured_search/drift_search/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "graphrag/query/structured_search/local_search/mixed_context.py": {
+      "type": "text",
+      "size": 21556,
+      "docs_file": "graphrag/query/structured_search/local_search/mixed_context.py_docs.md",
+      "word_count": 1457
+    },
+    "graphrag/query/structured_search/local_search/search.py": {
+      "type": "text",
+      "size": 6218,
+      "docs_file": "graphrag/query/structured_search/local_search/search.py_docs.md",
+      "word_count": 458
+    },
+    "graphrag/query/structured_search/local_search/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "graphrag/query/structured_search/local_search/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/structured_search/basic_search/search.py": {
+      "type": "text",
+      "size": 6074,
+      "docs_file": "graphrag/query/structured_search/basic_search/search.py_docs.md",
+      "word_count": 459
+    },
+    "graphrag/query/structured_search/basic_search/basic_context.py": {
+      "type": "text",
+      "size": 3954,
+      "docs_file": "graphrag/query/structured_search/basic_search/basic_context.py_docs.md",
+      "word_count": 398
+    },
+    "graphrag/query/structured_search/basic_search/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "graphrag/query/structured_search/basic_search/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/structured_search/global_search/community_context.py": {
+      "type": "text",
+      "size": 5901,
+      "docs_file": "graphrag/query/structured_search/global_search/community_context.py_docs.md",
+      "word_count": 443
+    },
+    "graphrag/query/structured_search/global_search/search.py": {
+      "type": "text",
+      "size": 19518,
+      "docs_file": "graphrag/query/structured_search/global_search/search.py_docs.md",
+      "word_count": 1452
+    },
+    "graphrag/query/structured_search/global_search/__init__.py": {
+      "type": "text",
+      "size": 105,
+      "docs_file": "graphrag/query/structured_search/global_search/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "graphrag/query/input/__init__.py": {
+      "type": "text",
+      "size": 115,
+      "docs_file": "graphrag/query/input/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/query/input/loaders/utils.py": {
+      "type": "text",
+      "size": 6165,
+      "docs_file": "graphrag/query/input/loaders/utils.py_docs.md",
+      "word_count": 847
+    },
+    "graphrag/query/input/loaders/dfs.py": {
+      "type": "text",
+      "size": 9374,
+      "docs_file": "graphrag/query/input/loaders/dfs.py_docs.md",
+      "word_count": 860
+    },
+    "graphrag/query/input/loaders/__init__.py": {
+      "type": "text",
+      "size": 122,
+      "docs_file": "graphrag/query/input/loaders/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/query/input/retrieval/entities.py": {
+      "type": "text",
+      "size": 3083,
+      "docs_file": "graphrag/query/input/retrieval/entities.py_docs.md",
+      "word_count": 380
+    },
+    "graphrag/query/input/retrieval/covariates.py": {
+      "type": "text",
+      "size": 1747,
+      "docs_file": "graphrag/query/input/retrieval/covariates.py_docs.md",
+      "word_count": 242
+    },
+    "graphrag/query/input/retrieval/community_reports.py": {
+      "type": "text",
+      "size": 2504,
+      "docs_file": "graphrag/query/input/retrieval/community_reports.py_docs.md",
+      "word_count": 289
+    },
+    "graphrag/query/input/retrieval/text_units.py": {
+      "type": "text",
+      "size": 1727,
+      "docs_file": "graphrag/query/input/retrieval/text_units.py_docs.md",
+      "word_count": 245
+    },
+    "graphrag/query/input/retrieval/relationships.py": {
+      "type": "text",
+      "size": 5125,
+      "docs_file": "graphrag/query/input/retrieval/relationships.py_docs.md",
+      "word_count": 525
+    },
+    "graphrag/query/input/retrieval/__init__.py": {
+      "type": "text",
+      "size": 124,
+      "docs_file": "graphrag/query/input/retrieval/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/callbacks/workflow_callbacks_manager.py": {
+      "type": "text",
+      "size": 2055,
+      "docs_file": "graphrag/callbacks/workflow_callbacks_manager.py_docs.md",
+      "word_count": 244
+    },
+    "graphrag/callbacks/llm_callbacks.py": {
+      "type": "text",
+      "size": 312,
+      "docs_file": "graphrag/callbacks/llm_callbacks.py_docs.md",
+      "word_count": 100
+    },
+    "graphrag/callbacks/noop_workflow_callbacks.py": {
+      "type": "text",
+      "size": 1094,
+      "docs_file": "graphrag/callbacks/noop_workflow_callbacks.py_docs.md",
+      "word_count": 185
+    },
+    "graphrag/callbacks/console_workflow_callbacks.py": {
+      "type": "text",
+      "size": 1759,
+      "docs_file": "graphrag/callbacks/console_workflow_callbacks.py_docs.md",
+      "word_count": 261
+    },
+    "graphrag/callbacks/query_callbacks.py": {
+      "type": "text",
+      "size": 1094,
+      "docs_file": "graphrag/callbacks/query_callbacks.py_docs.md",
+      "word_count": 182
+    },
+    "graphrag/callbacks/noop_query_callbacks.py": {
+      "type": "text",
+      "size": 1099,
+      "docs_file": "graphrag/callbacks/noop_query_callbacks.py_docs.md",
+      "word_count": 182
+    },
+    "graphrag/callbacks/workflow_callbacks.py": {
+      "type": "text",
+      "size": 1243,
+      "docs_file": "graphrag/callbacks/workflow_callbacks.py_docs.md",
+      "word_count": 224
+    },
+    "graphrag/callbacks/__init__.py": {
+      "type": "text",
+      "size": 131,
+      "docs_file": "graphrag/callbacks/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/factory/factory.py": {
+      "type": "text",
+      "size": 2063,
+      "docs_file": "graphrag/factory/factory.py_docs.md",
+      "word_count": 289
+    },
+    "graphrag/factory/__init__.py": {
+      "type": "text",
+      "size": 100,
+      "docs_file": "graphrag/factory/__init__.py_docs.md",
+      "word_count": 64
+    },
+    "graphrag/index/validate_config.py": {
+      "type": "text",
+      "size": 2229,
+      "docs_file": "graphrag/index/validate_config.py_docs.md",
+      "word_count": 242
+    },
+    "graphrag/index/__init__.py": {
+      "type": "text",
+      "size": 118,
+      "docs_file": "graphrag/index/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/index/operations/prune_graph.py": {
+      "type": "text",
+      "size": 2986,
+      "docs_file": "graphrag/index/operations/prune_graph.py_docs.md",
+      "word_count": 379
+    },
+    "graphrag/index/operations/snapshot_graphml.py": {
+      "type": "text",
+      "size": 550,
+      "docs_file": "graphrag/index/operations/snapshot_graphml.py_docs.md",
+      "word_count": 126
+    },
+    "graphrag/index/operations/compute_edge_combined_degree.py": {
+      "type": "text",
+      "size": 1326,
+      "docs_file": "graphrag/index/operations/compute_edge_combined_degree.py_docs.md",
+      "word_count": 168
+    },
+    "graphrag/index/operations/finalize_entities.py": {
+      "type": "text",
+      "size": 1962,
+      "docs_file": "graphrag/index/operations/finalize_entities.py_docs.md",
+      "word_count": 227
+    },
+    "graphrag/index/operations/graph_to_dataframes.py": {
+      "type": "text",
+      "size": 1313,
+      "docs_file": "graphrag/index/operations/graph_to_dataframes.py_docs.md",
+      "word_count": 209
+    },
+    "graphrag/index/operations/finalize_relationships.py": {
+      "type": "text",
+      "size": 1412,
+      "docs_file": "graphrag/index/operations/finalize_relationships.py_docs.md",
+      "word_count": 166
+    },
+    "graphrag/index/operations/create_graph.py": {
+      "type": "text",
+      "size": 640,
+      "docs_file": "graphrag/index/operations/create_graph.py_docs.md",
+      "word_count": 140
+    },
+    "graphrag/index/operations/compute_degree.py": {
+      "type": "text",
+      "size": 440,
+      "docs_file": "graphrag/index/operations/compute_degree.py_docs.md",
+      "word_count": 118
+    },
+    "graphrag/index/operations/cluster_graph.py": {
+      "type": "text",
+      "size": 2509,
+      "docs_file": "graphrag/index/operations/cluster_graph.py_docs.md",
+      "word_count": 298
+    },
+    "graphrag/index/operations/__init__.py": {
+      "type": "text",
+      "size": 116,
+      "docs_file": "graphrag/index/operations/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/index/operations/finalize_community_reports.py": {
+      "type": "text",
+      "size": 993,
+      "docs_file": "graphrag/index/operations/finalize_community_reports.py_docs.md",
+      "word_count": 152
+    },
+    "graphrag/index/operations/extract_covariates/typing.py": {
+      "type": "text",
+      "size": 1235,
+      "docs_file": "graphrag/index/operations/extract_covariates/typing.py_docs.md",
+      "word_count": 214
+    },
+    "graphrag/index/operations/extract_covariates/claim_extractor.py": {
+      "type": "text",
+      "size": 8892,
+      "docs_file": "graphrag/index/operations/extract_covariates/claim_extractor.py_docs.md",
+      "word_count": 745
+    },
+    "graphrag/index/operations/extract_covariates/extract_covariates.py": {
+      "type": "text",
+      "size": 5095,
+      "docs_file": "graphrag/index/operations/extract_covariates/extract_covariates.py_docs.md",
+      "word_count": 451
+    },
+    "graphrag/index/operations/extract_covariates/__init__.py": {
+      "type": "text",
+      "size": 138,
+      "docs_file": "graphrag/index/operations/extract_covariates/__init__.py_docs.md",
+      "word_count": 76
+    },
+    "graphrag/index/operations/summarize_communities/strategies.py": {
+      "type": "text",
+      "size": 2752,
+      "docs_file": "graphrag/index/operations/summarize_communities/strategies.py_docs.md",
+      "word_count": 271
+    },
+    "graphrag/index/operations/summarize_communities/utils.py": {
+      "type": "text",
+      "size": 499,
+      "docs_file": "graphrag/index/operations/summarize_communities/utils.py_docs.md",
+      "word_count": 123
+    },
+    "graphrag/index/operations/summarize_communities/explode_communities.py": {
+      "type": "text",
+      "size": 665,
+      "docs_file": "graphrag/index/operations/summarize_communities/explode_communities.py_docs.md",
+      "word_count": 134
+    },
+    "graphrag/index/operations/summarize_communities/typing.py": {
+      "type": "text",
+      "size": 1401,
+      "docs_file": "graphrag/index/operations/summarize_communities/typing.py_docs.md",
+      "word_count": 203
+    },
+    "graphrag/index/operations/summarize_communities/community_reports_extractor.py": {
+      "type": "text",
+      "size": 3503,
+      "docs_file": "graphrag/index/operations/summarize_communities/community_reports_extractor.py_docs.md",
+      "word_count": 391
+    },
+    "graphrag/index/operations/summarize_communities/build_mixed_context.py": {
+      "type": "text",
+      "size": 2972,
+      "docs_file": "graphrag/index/operations/summarize_communities/build_mixed_context.py_docs.md",
+      "word_count": 288
+    },
+    "graphrag/index/operations/summarize_communities/summarize_communities.py": {
+      "type": "text",
+      "size": 4135,
+      "docs_file": "graphrag/index/operations/summarize_communities/summarize_communities.py_docs.md",
+      "word_count": 359
+    },
+    "graphrag/index/operations/summarize_communities/__init__.py": {
+      "type": "text",
+      "size": 117,
+      "docs_file": "graphrag/index/operations/summarize_communities/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py": {
+      "type": "text",
+      "size": 8592,
+      "docs_file": "graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py_docs.md",
+      "word_count": 714
+    },
+    "graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py": {
+      "type": "text",
+      "size": 2810,
+      "docs_file": "graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py_docs.md",
+      "word_count": 305
+    },
+    "graphrag/index/operations/summarize_communities/text_unit_context/prep_text_units.py": {
+      "type": "text",
+      "size": 1406,
+      "docs_file": "graphrag/index/operations/summarize_communities/text_unit_context/prep_text_units.py_docs.md",
+      "word_count": 171
+    },
+    "graphrag/index/operations/summarize_communities/text_unit_context/__init__.py": {
+      "type": "text",
+      "size": 141,
+      "docs_file": "graphrag/index/operations/summarize_communities/text_unit_context/__init__.py_docs.md",
+      "word_count": 76
+    },
+    "graphrag/index/operations/summarize_communities/graph_context/context_builder.py": {
+      "type": "text",
+      "size": 12008,
+      "docs_file": "graphrag/index/operations/summarize_communities/graph_context/context_builder.py_docs.md",
+      "word_count": 1033
+    },
+    "graphrag/index/operations/summarize_communities/graph_context/sort_context.py": {
+      "type": "text",
+      "size": 5829,
+      "docs_file": "graphrag/index/operations/summarize_communities/graph_context/sort_context.py_docs.md",
+      "word_count": 527
+    },
+    "graphrag/index/operations/summarize_communities/graph_context/__init__.py": {
+      "type": "text",
+      "size": 137,
+      "docs_file": "graphrag/index/operations/summarize_communities/graph_context/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/embed_text/embed_text.py": {
+      "type": "text",
+      "size": 8233,
+      "docs_file": "graphrag/index/operations/embed_text/embed_text.py_docs.md",
+      "word_count": 735
+    },
+    "graphrag/index/operations/embed_text/__init__.py": {
+      "type": "text",
+      "size": 129,
+      "docs_file": "graphrag/index/operations/embed_text/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/embed_text/strategies/mock.py": {
+      "type": "text",
+      "size": 1254,
+      "docs_file": "graphrag/index/operations/embed_text/strategies/mock.py_docs.md",
+      "word_count": 197
+    },
+    "graphrag/index/operations/embed_text/strategies/typing.py": {
+      "type": "text",
+      "size": 650,
+      "docs_file": "graphrag/index/operations/embed_text/strategies/typing.py_docs.md",
+      "word_count": 124
+    },
+    "graphrag/index/operations/embed_text/strategies/openai.py": {
+      "type": "text",
+      "size": 5678,
+      "docs_file": "graphrag/index/operations/embed_text/strategies/openai.py_docs.md",
+      "word_count": 574
+    },
+    "graphrag/index/operations/embed_text/strategies/__init__.py": {
+      "type": "text",
+      "size": 135,
+      "docs_file": "graphrag/index/operations/embed_text/strategies/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/extract_graph/graph_intelligence_strategy.py": {
+      "type": "text",
+      "size": 3302,
+      "docs_file": "graphrag/index/operations/extract_graph/graph_intelligence_strategy.py_docs.md",
+      "word_count": 347
+    },
+    "graphrag/index/operations/extract_graph/graph_extractor.py": {
+      "type": "text",
+      "size": 11536,
+      "docs_file": "graphrag/index/operations/extract_graph/graph_extractor.py_docs.md",
+      "word_count": 869
+    },
+    "graphrag/index/operations/extract_graph/typing.py": {
+      "type": "text",
+      "size": 1237,
+      "docs_file": "graphrag/index/operations/extract_graph/typing.py_docs.md",
+      "word_count": 187
+    },
+    "graphrag/index/operations/extract_graph/extract_graph.py": {
+      "type": "text",
+      "size": 3657,
+      "docs_file": "graphrag/index/operations/extract_graph/extract_graph.py_docs.md",
+      "word_count": 340
+    },
+    "graphrag/index/operations/extract_graph/__init__.py": {
+      "type": "text",
+      "size": 138,
+      "docs_file": "graphrag/index/operations/extract_graph/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/layout_graph/umap.py": {
+      "type": "text",
+      "size": 4311,
+      "docs_file": "graphrag/index/operations/layout_graph/umap.py_docs.md",
+      "word_count": 455
+    },
+    "graphrag/index/operations/layout_graph/layout_graph.py": {
+      "type": "text",
+      "size": 2351,
+      "docs_file": "graphrag/index/operations/layout_graph/layout_graph.py_docs.md",
+      "word_count": 343
+    },
+    "graphrag/index/operations/layout_graph/typing.py": {
+      "type": "text",
+      "size": 590,
+      "docs_file": "graphrag/index/operations/layout_graph/typing.py_docs.md",
+      "word_count": 136
+    },
+    "graphrag/index/operations/layout_graph/zero.py": {
+      "type": "text",
+      "size": 3060,
+      "docs_file": "graphrag/index/operations/layout_graph/zero.py_docs.md",
+      "word_count": 352
+    },
+    "graphrag/index/operations/layout_graph/__init__.py": {
+      "type": "text",
+      "size": 131,
+      "docs_file": "graphrag/index/operations/layout_graph/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/build_noun_graph/build_noun_graph.py": {
+      "type": "text",
+      "size": 5198,
+      "docs_file": "graphrag/index/operations/build_noun_graph/build_noun_graph.py_docs.md",
+      "word_count": 507
+    },
+    "graphrag/index/operations/build_noun_graph/__init__.py": {
+      "type": "text",
+      "size": 129,
+      "docs_file": "graphrag/index/operations/build_noun_graph/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py": {
+      "type": "text",
+      "size": 853,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py_docs.md",
+      "word_count": 175
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py": {
+      "type": "text",
+      "size": 969,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py_docs.md",
+      "word_count": 156
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/stop_words.py": {
+      "type": "text",
+      "size": 349,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/stop_words.py_docs.md",
+      "word_count": 102
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py": {
+      "type": "text",
+      "size": 6245,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py_docs.md",
+      "word_count": 579
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py": {
+      "type": "text",
+      "size": 7240,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py_docs.md",
+      "word_count": 646
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/base.py": {
+      "type": "text",
+      "size": 1730,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/base.py_docs.md",
+      "word_count": 243
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/factory.py": {
+      "type": "text",
+      "size": 3488,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/factory.py_docs.md",
+      "word_count": 260
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py": {
+      "type": "text",
+      "size": 4527,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py_docs.md",
+      "word_count": 477
+    },
+    "graphrag/index/operations/build_noun_graph/np_extractors/__init__.py": {
+      "type": "text",
+      "size": 112,
+      "docs_file": "graphrag/index/operations/build_noun_graph/np_extractors/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/index/operations/chunk_text/strategies.py": {
+      "type": "text",
+      "size": 1899,
+      "docs_file": "graphrag/index/operations/chunk_text/strategies.py_docs.md",
+      "word_count": 232
+    },
+    "graphrag/index/operations/chunk_text/chunk_text.py": {
+      "type": "text",
+      "size": 4443,
+      "docs_file": "graphrag/index/operations/chunk_text/chunk_text.py_docs.md",
+      "word_count": 535
+    },
+    "graphrag/index/operations/chunk_text/bootstrap.py": {
+      "type": "text",
+      "size": 890,
+      "docs_file": "graphrag/index/operations/chunk_text/bootstrap.py_docs.md",
+      "word_count": 123
+    },
+    "graphrag/index/operations/chunk_text/typing.py": {
+      "type": "text",
+      "size": 740,
+      "docs_file": "graphrag/index/operations/chunk_text/typing.py_docs.md",
+      "word_count": 157
+    },
+    "graphrag/index/operations/chunk_text/__init__.py": {
+      "type": "text",
+      "size": 129,
+      "docs_file": "graphrag/index/operations/chunk_text/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/embed_graph/embed_graph.py": {
+      "type": "text",
+      "size": 1911,
+      "docs_file": "graphrag/index/operations/embed_graph/embed_graph.py_docs.md",
+      "word_count": 276
+    },
+    "graphrag/index/operations/embed_graph/embed_node2vec.py": {
+      "type": "text",
+      "size": 1116,
+      "docs_file": "graphrag/index/operations/embed_graph/embed_node2vec.py_docs.md",
+      "word_count": 186
+    },
+    "graphrag/index/operations/embed_graph/typing.py": {
+      "type": "text",
+      "size": 315,
+      "docs_file": "graphrag/index/operations/embed_graph/typing.py_docs.md",
+      "word_count": 104
+    },
+    "graphrag/index/operations/embed_graph/__init__.py": {
+      "type": "text",
+      "size": 130,
+      "docs_file": "graphrag/index/operations/embed_graph/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py": {
+      "type": "text",
+      "size": 2272,
+      "docs_file": "graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py_docs.md",
+      "word_count": 244
+    },
+    "graphrag/index/operations/summarize_descriptions/typing.py": {
+      "type": "text",
+      "size": 1072,
+      "docs_file": "graphrag/index/operations/summarize_descriptions/typing.py_docs.md",
+      "word_count": 165
+    },
+    "graphrag/index/operations/summarize_descriptions/description_summary_extractor.py": {
+      "type": "text",
+      "size": 4621,
+      "docs_file": "graphrag/index/operations/summarize_descriptions/description_summary_extractor.py_docs.md",
+      "word_count": 470
+    },
+    "graphrag/index/operations/summarize_descriptions/summarize_descriptions.py": {
+      "type": "text",
+      "size": 3891,
+      "docs_file": "graphrag/index/operations/summarize_descriptions/summarize_descriptions.py_docs.md",
+      "word_count": 361
+    },
+    "graphrag/index/operations/summarize_descriptions/__init__.py": {
+      "type": "text",
+      "size": 128,
+      "docs_file": "graphrag/index/operations/summarize_descriptions/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/index/workflows/prune_graph.py": {
+      "type": "text",
+      "size": 3027,
+      "docs_file": "graphrag/index/workflows/prune_graph.py_docs.md",
+      "word_count": 284
+    },
+    "graphrag/index/workflows/create_base_text_units.py": {
+      "type": "text",
+      "size": 5553,
+      "docs_file": "graphrag/index/workflows/create_base_text_units.py_docs.md",
+      "word_count": 499
+    },
+    "graphrag/index/workflows/create_final_documents.py": {
+      "type": "text",
+      "size": 2325,
+      "docs_file": "graphrag/index/workflows/create_final_documents.py_docs.md",
+      "word_count": 237
+    },
+    "graphrag/index/workflows/create_communities.py": {
+      "type": "text",
+      "size": 5571,
+      "docs_file": "graphrag/index/workflows/create_communities.py_docs.md",
+      "word_count": 501
+    },
+    "graphrag/index/workflows/update_entities_relationships.py": {
+      "type": "text",
+      "size": 3957,
+      "docs_file": "graphrag/index/workflows/update_entities_relationships.py_docs.md",
+      "word_count": 310
+    },
+    "graphrag/index/workflows/finalize_graph.py": {
+      "type": "text",
+      "size": 2671,
+      "docs_file": "graphrag/index/workflows/finalize_graph.py_docs.md",
+      "word_count": 268
+    },
+    "graphrag/index/workflows/create_community_reports_text.py": {
+      "type": "text",
+      "size": 3990,
+      "docs_file": "graphrag/index/workflows/create_community_reports_text.py_docs.md",
+      "word_count": 321
+    },
+    "graphrag/index/workflows/update_covariates.py": {
+      "type": "text",
+      "size": 2697,
+      "docs_file": "graphrag/index/workflows/update_covariates.py_docs.md",
+      "word_count": 286
+    },
+    "graphrag/index/workflows/load_update_documents.py": {
+      "type": "text",
+      "size": 1947,
+      "docs_file": "graphrag/index/workflows/load_update_documents.py_docs.md",
+      "word_count": 241
+    },
+    "graphrag/index/workflows/load_input_documents.py": {
+      "type": "text",
+      "size": 1371,
+      "docs_file": "graphrag/index/workflows/load_input_documents.py_docs.md",
+      "word_count": 190
+    },
+    "graphrag/index/workflows/create_community_reports.py": {
+      "type": "text",
+      "size": 6195,
+      "docs_file": "graphrag/index/workflows/create_community_reports.py_docs.md",
+      "word_count": 478
+    },
+    "graphrag/index/workflows/extract_graph.py": {
+      "type": "text",
+      "size": 6050,
+      "docs_file": "graphrag/index/workflows/extract_graph.py_docs.md",
+      "word_count": 470
+    },
+    "graphrag/index/workflows/update_text_embeddings.py": {
+      "type": "text",
+      "size": 2275,
+      "docs_file": "graphrag/index/workflows/update_text_embeddings.py_docs.md",
+      "word_count": 205
+    },
+    "graphrag/index/workflows/generate_text_embeddings.py": {
+      "type": "text",
+      "size": 6727,
+      "docs_file": "graphrag/index/workflows/generate_text_embeddings.py_docs.md",
+      "word_count": 575
+    },
+    "graphrag/index/workflows/update_community_reports.py": {
+      "type": "text",
+      "size": 2292,
+      "docs_file": "graphrag/index/workflows/update_community_reports.py_docs.md",
+      "word_count": 225
+    },
+    "graphrag/index/workflows/factory.py": {
+      "type": "text",
+      "size": 3014,
+      "docs_file": "graphrag/index/workflows/factory.py_docs.md",
+      "word_count": 293
+    },
+    "graphrag/index/workflows/update_clean_state.py": {
+      "type": "text",
+      "size": 935,
+      "docs_file": "graphrag/index/workflows/update_clean_state.py_docs.md",
+      "word_count": 145
+    },
+    "graphrag/index/workflows/update_text_units.py": {
+      "type": "text",
+      "size": 3107,
+      "docs_file": "graphrag/index/workflows/update_text_units.py_docs.md",
+      "word_count": 326
+    },
+    "graphrag/index/workflows/create_final_text_units.py": {
+      "type": "text",
+      "size": 3917,
+      "docs_file": "graphrag/index/workflows/create_final_text_units.py_docs.md",
+      "word_count": 354
+    },
+    "graphrag/index/workflows/update_final_documents.py": {
+      "type": "text",
+      "size": 1188,
+      "docs_file": "graphrag/index/workflows/update_final_documents.py_docs.md",
+      "word_count": 158
+    },
+    "graphrag/index/workflows/extract_graph_nlp.py": {
+      "type": "text",
+      "size": 2599,
+      "docs_file": "graphrag/index/workflows/extract_graph_nlp.py_docs.md",
+      "word_count": 251
+    },
+    "graphrag/index/workflows/extract_covariates.py": {
+      "type": "text",
+      "size": 3344,
+      "docs_file": "graphrag/index/workflows/extract_covariates.py_docs.md",
+      "word_count": 321
+    },
+    "graphrag/index/workflows/update_communities.py": {
+      "type": "text",
+      "size": 1948,
+      "docs_file": "graphrag/index/workflows/update_communities.py_docs.md",
+      "word_count": 205
+    },
+    "graphrag/index/workflows/__init__.py": {
+      "type": "text",
+      "size": 3336,
+      "docs_file": "graphrag/index/workflows/__init__.py_docs.md",
+      "word_count": 313
+    },
+    "graphrag/index/update/entities.py": {
+      "type": "text",
+      "size": 2410,
+      "docs_file": "graphrag/index/update/entities.py_docs.md",
+      "word_count": 308
+    },
+    "graphrag/index/update/relationships.py": {
+      "type": "text",
+      "size": 2709,
+      "docs_file": "graphrag/index/update/relationships.py_docs.md",
+      "word_count": 293
+    },
+    "graphrag/index/update/incremental_index.py": {
+      "type": "text",
+      "size": 2385,
+      "docs_file": "graphrag/index/update/incremental_index.py_docs.md",
+      "word_count": 297
+    },
+    "graphrag/index/update/communities.py": {
+      "type": "text",
+      "size": 4887,
+      "docs_file": "graphrag/index/update/communities.py_docs.md",
+      "word_count": 477
+    },
+    "graphrag/index/update/__init__.py": {
+      "type": "text",
+      "size": 129,
+      "docs_file": "graphrag/index/update/__init__.py_docs.md",
+      "word_count": 70
+    },
+    "graphrag/index/utils/dataframes.py": {
+      "type": "text",
+      "size": 1661,
+      "docs_file": "graphrag/index/utils/dataframes.py_docs.md",
+      "word_count": 259
+    },
+    "graphrag/index/utils/dicts.py": {
+      "type": "text",
+      "size": 708,
+      "docs_file": "graphrag/index/utils/dicts.py_docs.md",
+      "word_count": 144
+    },
+    "graphrag/index/utils/uuid.py": {
+      "type": "text",
+      "size": 346,
+      "docs_file": "graphrag/index/utils/uuid.py_docs.md",
+      "word_count": 103
+    },
+    "graphrag/index/utils/stable_lcc.py": {
+      "type": "text",
+      "size": 2562,
+      "docs_file": "graphrag/index/utils/stable_lcc.py_docs.md",
+      "word_count": 405
+    },
+    "graphrag/index/utils/hashing.py": {
+      "type": "text",
+      "size": 442,
+      "docs_file": "graphrag/index/utils/hashing.py_docs.md",
+      "word_count": 107
+    },
+    "graphrag/index/utils/graphs.py": {
+      "type": "text",
+      "size": 8503,
+      "docs_file": "graphrag/index/utils/graphs.py_docs.md",
+      "word_count": 737
+    },
+    "graphrag/index/utils/derive_from_rows.py": {
+      "type": "text",
+      "size": 5355,
+      "docs_file": "graphrag/index/utils/derive_from_rows.py_docs.md",
+      "word_count": 596
+    },
+    "graphrag/index/utils/is_null.py": {
+      "type": "text",
+      "size": 408,
+      "docs_file": "graphrag/index/utils/is_null.py_docs.md",
+      "word_count": 118
+    },
+    "graphrag/index/utils/string.py": {
+      "type": "text",
+      "size": 601,
+      "docs_file": "graphrag/index/utils/string.py_docs.md",
+      "word_count": 125
+    },
+    "graphrag/index/utils/__init__.py": {
+      "type": "text",
+      "size": 110,
+      "docs_file": "graphrag/index/utils/__init__.py_docs.md",
+      "word_count": 66
+    },
+    "graphrag/index/run/utils.py": {
+      "type": "text",
+      "size": 2610,
+      "docs_file": "graphrag/index/run/utils.py_docs.md",
+      "word_count": 284
+    },
+    "graphrag/index/run/run_pipeline.py": {
+      "type": "text",
+      "size": 6196,
+      "docs_file": "graphrag/index/run/run_pipeline.py_docs.md",
+      "word_count": 567
+    },
+    "graphrag/index/run/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "graphrag/index/run/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/index/text_splitting/check_token_limit.py": {
+      "type": "text",
+      "size": 433,
+      "docs_file": "graphrag/index/text_splitting/check_token_limit.py_docs.md",
+      "word_count": 104
+    },
+    "graphrag/index/text_splitting/text_splitting.py": {
+      "type": "text",
+      "size": 5968,
+      "docs_file": "graphrag/index/text_splitting/text_splitting.py_docs.md",
+      "word_count": 636
+    },
+    "graphrag/index/text_splitting/__init__.py": {
+      "type": "text",
+      "size": 133,
+      "docs_file": "graphrag/index/text_splitting/__init__.py_docs.md",
+      "word_count": 74
+    },
+    "graphrag/index/typing/workflow.py": {
+      "type": "text",
+      "size": 990,
+      "docs_file": "graphrag/index/typing/workflow.py_docs.md",
+      "word_count": 183
+    },
+    "graphrag/index/typing/error_handler.py": {
+      "type": "text",
+      "size": 232,
+      "docs_file": "graphrag/index/typing/error_handler.py_docs.md",
+      "word_count": 88
+    },
+    "graphrag/index/typing/stats.py": {
+      "type": "text",
+      "size": 677,
+      "docs_file": "graphrag/index/typing/stats.py_docs.md",
+      "word_count": 127
+    },
+    "graphrag/index/typing/pipeline.py": {
+      "type": "text",
+      "size": 824,
+      "docs_file": "graphrag/index/typing/pipeline.py_docs.md",
+      "word_count": 166
+    },
+    "graphrag/index/typing/pipeline_run_result.py": {
+      "type": "text",
+      "size": 735,
+      "docs_file": "graphrag/index/typing/pipeline_run_result.py_docs.md",
+      "word_count": 158
+    },
+    "graphrag/index/typing/state.py": {
+      "type": "text",
+      "size": 162,
+      "docs_file": "graphrag/index/typing/state.py_docs.md",
+      "word_count": 78
+    },
+    "graphrag/index/typing/context.py": {
+      "type": "text",
+      "size": 1235,
+      "docs_file": "graphrag/index/typing/context.py_docs.md",
+      "word_count": 195
+    },
+    "graphrag/index/typing/__init__.py": {
+      "type": "text",
+      "size": 111,
+      "docs_file": "graphrag/index/typing/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "graphrag/index/input/text.py": {
+      "type": "text",
+      "size": 1124,
+      "docs_file": "graphrag/index/input/text.py_docs.md",
+      "word_count": 180
+    },
+    "graphrag/index/input/csv.py": {
+      "type": "text",
+      "size": 1381,
+      "docs_file": "graphrag/index/input/csv.py_docs.md",
+      "word_count": 203
+    },
+    "graphrag/index/input/util.py": {
+      "type": "text",
+      "size": 2722,
+      "docs_file": "graphrag/index/input/util.py_docs.md",
+      "word_count": 328
+    },
+    "graphrag/index/input/json.py": {
+      "type": "text",
+      "size": 1523,
+      "docs_file": "graphrag/index/input/json.py_docs.md",
+      "word_count": 225
+    },
+    "graphrag/index/input/factory.py": {
+      "type": "text",
+      "size": 1974,
+      "docs_file": "graphrag/index/input/factory.py_docs.md",
+      "word_count": 252
+    },
+    "graphrag/index/input/__init__.py": {
+      "type": "text",
+      "size": 124,
+      "docs_file": "graphrag/index/input/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "tests/mock_provider.py": {
+      "type": "text",
+      "size": 3799,
+      "docs_file": "tests/mock_provider.py_docs.md",
+      "word_count": 458
+    },
+    "tests/conftest.py": {
+      "type": "text",
+      "size": 217,
+      "docs_file": "tests/conftest.py_docs.md",
+      "word_count": 71
+    },
+    "tests/__init__.py": {
+      "type": "text",
+      "size": 506,
+      "docs_file": "tests/__init__.py_docs.md",
+      "word_count": 107
+    },
+    "tests/verbs/test_pipeline_state.py": {
+      "type": "text",
+      "size": 1867,
+      "docs_file": "tests/verbs/test_pipeline_state.py_docs.md",
+      "word_count": 221
+    },
+    "tests/verbs/test_create_base_text_units.py": {
+      "type": "text",
+      "size": 2426,
+      "docs_file": "tests/verbs/test_create_base_text_units.py_docs.md",
+      "word_count": 261
+    },
+    "tests/verbs/test_create_community_reports.py": {
+      "type": "text",
+      "size": 2522,
+      "docs_file": "tests/verbs/test_create_community_reports.py_docs.md",
+      "word_count": 243
+    },
+    "tests/verbs/test_extract_covariates.py": {
+      "type": "text",
+      "size": 3347,
+      "docs_file": "tests/verbs/test_extract_covariates.py_docs.md",
+      "word_count": 400
+    },
+    "tests/verbs/test_create_final_text_units.py": {
+      "type": "text",
+      "size": 1105,
+      "docs_file": "tests/verbs/test_create_final_text_units.py_docs.md",
+      "word_count": 139
+    },
+    "tests/verbs/test_extract_graph.py": {
+      "type": "text",
+      "size": 3019,
+      "docs_file": "tests/verbs/test_extract_graph.py_docs.md",
+      "word_count": 334
+    },
+    "tests/verbs/util.py": {
+      "type": "text",
+      "size": 3573,
+      "docs_file": "tests/verbs/util.py_docs.md",
+      "word_count": 389
+    },
+    "tests/verbs/test_extract_graph_nlp.py": {
+      "type": "text",
+      "size": 1082,
+      "docs_file": "tests/verbs/test_extract_graph_nlp.py_docs.md",
+      "word_count": 160
+    },
+    "tests/verbs/test_create_communities.py": {
+      "type": "text",
+      "size": 1229,
+      "docs_file": "tests/verbs/test_create_communities.py_docs.md",
+      "word_count": 157
+    },
+    "tests/verbs/test_finalize_graph.py": {
+      "type": "text",
+      "size": 2620,
+      "docs_file": "tests/verbs/test_finalize_graph.py_docs.md",
+      "word_count": 282
+    },
+    "tests/verbs/test_prune_graph.py": {
+      "type": "text",
+      "size": 902,
+      "docs_file": "tests/verbs/test_prune_graph.py_docs.md",
+      "word_count": 128
+    },
+    "tests/verbs/test_generate_text_embeddings.py": {
+      "type": "text",
+      "size": 2216,
+      "docs_file": "tests/verbs/test_generate_text_embeddings.py_docs.md",
+      "word_count": 229
+    },
+    "tests/verbs/test_create_final_documents.py": {
+      "type": "text",
+      "size": 1704,
+      "docs_file": "tests/verbs/test_create_final_documents.py_docs.md",
+      "word_count": 184
+    },
+    "tests/verbs/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/verbs/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/verbs/data/communities.parquet": {
+      "type": "binary",
+      "size": 25391,
+      "docs_file": "tests/verbs/data/communities.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/community_reports.parquet": {
+      "type": "binary",
+      "size": 156921,
+      "docs_file": "tests/verbs/data/community_reports.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/text_units_metadata_included_chunk.parquet": {
+      "type": "binary",
+      "size": 128513,
+      "docs_file": "tests/verbs/data/text_units_metadata_included_chunk.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/text_units_metadata.parquet": {
+      "type": "binary",
+      "size": 128451,
+      "docs_file": "tests/verbs/data/text_units_metadata.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/documents.parquet": {
+      "type": "binary",
+      "size": 126826,
+      "docs_file": "tests/verbs/data/documents.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/covariates.parquet": {
+      "type": "binary",
+      "size": 59240,
+      "docs_file": "tests/verbs/data/covariates.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/entities.parquet": {
+      "type": "binary",
+      "size": 41136,
+      "docs_file": "tests/verbs/data/entities.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/relationships.parquet": {
+      "type": "binary",
+      "size": 37492,
+      "docs_file": "tests/verbs/data/relationships.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/verbs/data/text_units.parquet": {
+      "type": "binary",
+      "size": 148830,
+      "docs_file": "tests/verbs/data/text_units.parquet_docs.md",
+      "word_count": 40
+    },
+    "tests/smoke/test_fixtures.py": {
+      "type": "text",
+      "size": 9574,
+      "docs_file": "tests/smoke/test_fixtures.py_docs.md",
+      "word_count": 840
+    },
+    "tests/smoke/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/smoke/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/notebook/test_notebooks.py": {
+      "type": "text",
+      "size": 1157,
+      "docs_file": "tests/notebook/test_notebooks.py_docs.md",
+      "word_count": 164
+    },
+    "tests/notebook/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/notebook/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/integration/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/integration/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/integration/cache/test_factory.py": {
+      "type": "text",
+      "size": 5886,
+      "docs_file": "tests/integration/cache/test_factory.py_docs.md",
+      "word_count": 572
+    },
+    "tests/integration/cache/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/integration/cache/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/integration/logging/test_factory.py": {
+      "type": "text",
+      "size": 2583,
+      "docs_file": "tests/integration/logging/test_factory.py_docs.md",
+      "word_count": 287
+    },
+    "tests/integration/logging/test_standard_logging.py": {
+      "type": "text",
+      "size": 3714,
+      "docs_file": "tests/integration/logging/test_standard_logging.py_docs.md",
+      "word_count": 396
+    },
+    "tests/integration/logging/__init__.py": {
+      "type": "text",
+      "size": 109,
+      "docs_file": "tests/integration/logging/__init__.py_docs.md",
+      "word_count": 68
+    },
+    "tests/integration/language_model/test_factory.py": {
+      "type": "text",
+      "size": 3028,
+      "docs_file": "tests/integration/language_model/test_factory.py_docs.md",
+      "word_count": 361
+    },
+    "tests/integration/language_model/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/integration/language_model/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/integration/vector_stores/test_cosmosdb.py": {
+      "type": "text",
+      "size": 5497,
+      "docs_file": "tests/integration/vector_stores/test_cosmosdb.py_docs.md",
+      "word_count": 491
+    },
+    "tests/integration/vector_stores/test_lancedb.py": {
+      "type": "binary",
+      "size": 9971,
+      "docs_file": "tests/integration/vector_stores/test_lancedb.py_docs.md",
+      "word_count": 40
+    },
+    "tests/integration/vector_stores/test_azure_ai_search.py": {
+      "type": "text",
+      "size": 9076,
+      "docs_file": "tests/integration/vector_stores/test_azure_ai_search.py_docs.md",
+      "word_count": 750
+    },
+    "tests/integration/vector_stores/test_factory.py": {
+      "type": "text",
+      "size": 5968,
+      "docs_file": "tests/integration/vector_stores/test_factory.py_docs.md",
+      "word_count": 505
+    },
+    "tests/integration/vector_stores/__init__.py": {
+      "type": "text",
+      "size": 136,
+      "docs_file": "tests/integration/vector_stores/__init__.py_docs.md",
+      "word_count": 72
+    },
+    "tests/integration/storage/test_cosmosdb_storage.py": {
+      "type": "text",
+      "size": 4457,
+      "docs_file": "tests/integration/storage/test_cosmosdb_storage.py_docs.md",
+      "word_count": 388
+    },
+    "tests/integration/storage/test_blob_pipeline_storage.py": {
+      "type": "text",
+      "size": 4257,
+      "docs_file": "tests/integration/storage/test_blob_pipeline_storage.py_docs.md",
+      "word_count": 361
+    },
+    "tests/integration/storage/test_file_pipeline_storage.py": {
+      "type": "text",
+      "size": 1914,
+      "docs_file": "tests/integration/storage/test_file_pipeline_storage.py_docs.md",
+      "word_count": 226
+    },
+    "tests/integration/storage/test_factory.py": {
+      "type": "text",
+      "size": 6009,
+      "docs_file": "tests/integration/storage/test_factory.py_docs.md",
+      "word_count": 611
+    },
+    "tests/integration/storage/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/integration/storage/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/fixtures/min-csv/settings.yml": {
+      "type": "text",
+      "size": 1086,
+      "docs_file": "tests/fixtures/min-csv/settings.yml_docs.md",
+      "word_count": 126
+    },
+    "tests/fixtures/min-csv/config.json": {
+      "type": "text",
+      "size": 2910,
+      "docs_file": "tests/fixtures/min-csv/config.json_docs.md",
+      "word_count": 224
+    },
+    "tests/fixtures/min-csv/input/dulce.csv": {
+      "type": "text",
+      "size": 123997,
+      "docs_file": "tests/fixtures/min-csv/input/dulce.csv_docs.md",
+      "word_count": 19274
+    },
+    "tests/fixtures/min-csv/input/ABOUT.md": {
+      "type": "text",
+      "size": 139,
+      "docs_file": "tests/fixtures/min-csv/input/ABOUT.md_docs.md",
+      "word_count": 70
+    },
+    "tests/fixtures/text/settings.yml": {
+      "type": "text",
+      "size": 1225,
+      "docs_file": "tests/fixtures/text/settings.yml_docs.md",
+      "word_count": 133
+    },
+    "tests/fixtures/text/config.json": {
+      "type": "text",
+      "size": 3379,
+      "docs_file": "tests/fixtures/text/config.json_docs.md",
+      "word_count": 250
+    },
+    "tests/fixtures/text/prompts/community_report.txt": {
+      "type": "text",
+      "size": 6514,
+      "docs_file": "tests/fixtures/text/prompts/community_report.txt_docs.md",
+      "word_count": 967
+    },
+    "tests/fixtures/text/input/dulce.txt": {
+      "type": "text",
+      "size": 23600,
+      "docs_file": "tests/fixtures/text/input/dulce.txt_docs.md",
+      "word_count": 3802
+    },
+    "tests/fixtures/text/input/ABOUT.md": {
+      "type": "text",
+      "size": 139,
+      "docs_file": "tests/fixtures/text/input/ABOUT.md_docs.md",
+      "word_count": 70
+    },
+    "tests/fixtures/azure/settings.yml": {
+      "type": "text",
+      "size": 781,
+      "docs_file": "tests/fixtures/azure/settings.yml_docs.md",
+      "word_count": 105
+    },
+    "tests/fixtures/azure/config.json": {
+      "type": "text",
+      "size": 295,
+      "docs_file": "tests/fixtures/azure/config.json_docs.md",
+      "word_count": 71
+    },
+    "tests/fixtures/azure/input/dulce.txt": {
+      "type": "text",
+      "size": 23600,
+      "docs_file": "tests/fixtures/azure/input/dulce.txt_docs.md",
+      "word_count": 3802
+    },
+    "tests/fixtures/azure/input/ABOUT.md": {
+      "type": "text",
+      "size": 139,
+      "docs_file": "tests/fixtures/azure/input/ABOUT.md_docs.md",
+      "word_count": 70
+    },
+    "tests/unit/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/utils/test_embeddings.py": {
+      "type": "text",
+      "size": 627,
+      "docs_file": "tests/unit/utils/test_embeddings.py_docs.md",
+      "word_count": 101
+    },
+    "tests/unit/utils/test_encoding.py": {
+      "type": "text",
+      "size": 492,
+      "docs_file": "tests/unit/utils/test_encoding.py_docs.md",
+      "word_count": 114
+    },
+    "tests/unit/utils/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/utils/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/config/prompt-a.txt": {
+      "type": "text",
+      "size": 15,
+      "docs_file": "tests/unit/config/prompt-a.txt_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/config/utils.py": {
+      "type": "text",
+      "size": 19021,
+      "docs_file": "tests/unit/config/utils.py_docs.md",
+      "word_count": 1366
+    },
+    "tests/unit/config/prompt-c.txt": {
+      "type": "text",
+      "size": 15,
+      "docs_file": "tests/unit/config/prompt-c.txt_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/config/test_config.py": {
+      "type": "text",
+      "size": 5866,
+      "docs_file": "tests/unit/config/test_config.py_docs.md",
+      "word_count": 422
+    },
+    "tests/unit/config/prompt-b.txt": {
+      "type": "text",
+      "size": 15,
+      "docs_file": "tests/unit/config/prompt-b.txt_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/config/prompt-d.txt": {
+      "type": "text",
+      "size": 15,
+      "docs_file": "tests/unit/config/prompt-d.txt_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/config/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/config/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/config/fixtures/timestamp_dirs/20240812-120000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/config/fixtures/timestamp_dirs/20240812-120000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml": {
+      "type": "text",
+      "size": 294,
+      "docs_file": "tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml_docs.md",
+      "word_count": 72
+    },
+    "tests/unit/config/fixtures/minimal_config/settings.yaml": {
+      "type": "text",
+      "size": 272,
+      "docs_file": "tests/unit/config/fixtures/minimal_config/settings.yaml_docs.md",
+      "word_count": 72
+    },
+    "tests/unit/query/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/query/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/query/context_builder/test_entity_extraction.py": {
+      "type": "text",
+      "size": 5916,
+      "docs_file": "tests/unit/query/context_builder/test_entity_extraction.py_docs.md",
+      "word_count": 423
+    },
+    "tests/unit/query/context_builder/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/query/context_builder/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/query/data/empty/something-else/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/empty/something-else/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/non-numeric/output/20240812-121000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/non-numeric/output/20240812-121000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/non-numeric/output/something-else/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/non-numeric/output/something-else/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/non-numeric/output/20240812-120000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/non-numeric/output/20240812-120000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/defaults/output/20240812-121000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/defaults/output/20240812-121000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/defaults/output/20240812-120000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/defaults/output/20240812-120000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/hidden/output/20240812-121000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/hidden/output/20240812-121000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/hidden/output/.another/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/hidden/output/.another/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/data/hidden/output/20240812-120000/empty.txt": {
+      "type": "text",
+      "size": 0,
+      "docs_file": "tests/unit/query/data/hidden/output/20240812-120000/empty.txt_docs.md",
+      "word_count": 51
+    },
+    "tests/unit/query/input/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/query/input/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/query/input/retrieval/test_entities.py": {
+      "type": "text",
+      "size": 5096,
+      "docs_file": "tests/unit/query/input/retrieval/test_entities.py_docs.md",
+      "word_count": 314
+    },
+    "tests/unit/query/input/retrieval/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/query/input/retrieval/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/litellm_services/test_rate_limiter.py": {
+      "type": "text",
+      "size": 11847,
+      "docs_file": "tests/unit/litellm_services/test_rate_limiter.py_docs.md",
+      "word_count": 1259
+    },
+    "tests/unit/litellm_services/utils.py": {
+      "type": "text",
+      "size": 1076,
+      "docs_file": "tests/unit/litellm_services/utils.py_docs.md",
+      "word_count": 164
+    },
+    "tests/unit/litellm_services/test_retries.py": {
+      "type": "text",
+      "size": 4725,
+      "docs_file": "tests/unit/litellm_services/test_retries.py_docs.md",
+      "word_count": 642
+    },
+    "tests/unit/litellm_services/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/litellm_services/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/test_init_content.py": {
+      "type": "text",
+      "size": 1035,
+      "docs_file": "tests/unit/indexing/test_init_content.py_docs.md",
+      "word_count": 156
+    },
+    "tests/unit/indexing/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/cache/test_file_pipeline_cache.py": {
+      "type": "text",
+      "size": 2306,
+      "docs_file": "tests/unit/indexing/cache/test_file_pipeline_cache.py_docs.md",
+      "word_count": 257
+    },
+    "tests/unit/indexing/cache/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/cache/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/helpers/mock_llm.py": {
+      "type": "text",
+      "size": 484,
+      "docs_file": "tests/unit/indexing/verbs/helpers/mock_llm.py_docs.md",
+      "word_count": 107
+    },
+    "tests/unit/indexing/verbs/helpers/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/helpers/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/entities/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/entities/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/entities/extraction/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/entities/extraction/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/entities/extraction/strategies/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/entities/extraction/strategies/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/test_gi_entity_extraction.py": {
+      "type": "text",
+      "size": 10471,
+      "docs_file": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/test_gi_entity_extraction.py_docs.md",
+      "word_count": 794
+    },
+    "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/graph/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/graph/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/graph/utils/test_stable_lcc.py": {
+      "type": "text",
+      "size": 2873,
+      "docs_file": "tests/unit/indexing/graph/utils/test_stable_lcc.py_docs.md",
+      "word_count": 267
+    },
+    "tests/unit/indexing/graph/utils/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/graph/utils/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/graph/extractors/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/graph/extractors/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py": {
+      "type": "text",
+      "size": 8761,
+      "docs_file": "tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py_docs.md",
+      "word_count": 960
+    },
+    "tests/unit/indexing/graph/extractors/community_reports/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/graph/extractors/community_reports/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/operations/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/operations/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/operations/chunk_text/test_chunk_text.py": {
+      "type": "text",
+      "size": 4819,
+      "docs_file": "tests/unit/indexing/operations/chunk_text/test_chunk_text.py_docs.md",
+      "word_count": 509
+    },
+    "tests/unit/indexing/operations/chunk_text/test_strategies.py": {
+      "type": "text",
+      "size": 4922,
+      "docs_file": "tests/unit/indexing/operations/chunk_text/test_strategies.py_docs.md",
+      "word_count": 546
+    },
+    "tests/unit/indexing/operations/chunk_text/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/operations/chunk_text/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/text_splitting/test_text_splitting.py": {
+      "type": "text",
+      "size": 4870,
+      "docs_file": "tests/unit/indexing/text_splitting/test_text_splitting.py_docs.md",
+      "word_count": 501
+    },
+    "tests/unit/indexing/text_splitting/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/text_splitting/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/input/test_txt_loader.py": {
+      "type": "text",
+      "size": 1839,
+      "docs_file": "tests/unit/indexing/input/test_txt_loader.py_docs.md",
+      "word_count": 194
+    },
+    "tests/unit/indexing/input/test_csv_loader.py": {
+      "type": "text",
+      "size": 2283,
+      "docs_file": "tests/unit/indexing/input/test_csv_loader.py_docs.md",
+      "word_count": 212
+    },
+    "tests/unit/indexing/input/test_json_loader.py": {
+      "type": "text",
+      "size": 2866,
+      "docs_file": "tests/unit/indexing/input/test_json_loader.py_docs.md",
+      "word_count": 243
+    },
+    "tests/unit/indexing/input/__init__.py": {
+      "type": "text",
+      "size": 77,
+      "docs_file": "tests/unit/indexing/input/__init__.py_docs.md",
+      "word_count": 61
+    },
+    "tests/unit/indexing/input/data/one-json-multiple-objects/input.json": {
+      "type": "text",
+      "size": 177,
+      "docs_file": "tests/unit/indexing/input/data/one-json-multiple-objects/input.json_docs.md",
+      "word_count": 75
+    },
+    "tests/unit/indexing/input/data/multiple-jsons/input1.json": {
+      "type": "text",
+      "size": 177,
+      "docs_file": "tests/unit/indexing/input/data/multiple-jsons/input1.json_docs.md",
+      "word_count": 75
+    },
+    "tests/unit/indexing/input/data/multiple-jsons/input2.json": {
+      "type": "text",
+      "size": 45,
+      "docs_file": "tests/unit/indexing/input/data/multiple-jsons/input2.json_docs.md",
+      "word_count": 56
+    },
+    "tests/unit/indexing/input/data/multiple-txts/input2.txt": {
+      "type": "text",
+      "size": 14,
+      "docs_file": "tests/unit/indexing/input/data/multiple-txts/input2.txt_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/indexing/input/data/multiple-txts/input1.txt": {
+      "type": "text",
+      "size": 21,
+      "docs_file": "tests/unit/indexing/input/data/multiple-txts/input1.txt_docs.md",
+      "word_count": 56
+    },
+    "tests/unit/indexing/input/data/one-txt/input.txt": {
+      "type": "text",
+      "size": 21,
+      "docs_file": "tests/unit/indexing/input/data/one-txt/input.txt_docs.md",
+      "word_count": 56
+    },
+    "tests/unit/indexing/input/data/one-csv/input.csv": {
+      "type": "text",
+      "size": 61,
+      "docs_file": "tests/unit/indexing/input/data/one-csv/input.csv_docs.md",
+      "word_count": 60
+    },
+    "tests/unit/indexing/input/data/one-json-one-object/input.json": {
+      "type": "text",
+      "size": 61,
+      "docs_file": "tests/unit/indexing/input/data/one-json-one-object/input.json_docs.md",
+      "word_count": 59
+    },
+    "tests/unit/indexing/input/data/multiple-csvs/input3.csv": {
+      "type": "text",
+      "size": 22,
+      "docs_file": "tests/unit/indexing/input/data/multiple-csvs/input3.csv_docs.md",
+      "word_count": 54
+    },
+    "tests/unit/indexing/input/data/multiple-csvs/input1.csv": {
+      "type": "text",
+      "size": 61,
+      "docs_file": "tests/unit/indexing/input/data/multiple-csvs/input1.csv_docs.md",
+      "word_count": 60
+    },
+    "tests/unit/indexing/input/data/multiple-csvs/input2.csv": {
+      "type": "text",
+      "size": 30,
+      "docs_file": "tests/unit/indexing/input/data/multiple-csvs/input2.csv_docs.md",
+      "word_count": 55
+    },
+    "docs/blog_posts.md": {
+      "type": "text",
+      "size": 4823,
+      "docs_file": "docs/blog_posts.md_docs.md",
+      "word_count": 339
+    },
+    "docs/developing.md": {
+      "type": "text",
+      "size": 2821,
+      "docs_file": "docs/developing.md_docs.md",
+      "word_count": 463
+    },
+    "docs/cli.md": {
+      "type": "text",
+      "size": 195,
+      "docs_file": "docs/cli.md_docs.md",
+      "word_count": 74
+    },
+    "docs/index.md": {
+      "type": "text",
+      "size": 5673,
+      "docs_file": "docs/index.md_docs.md",
+      "word_count": 828
+    },
+    "docs/get_started.md": {
+      "type": "text",
+      "size": 4720,
+      "docs_file": "docs/get_started.md_docs.md",
+      "word_count": 778
+    },
+    "docs/visualization_guide.md": {
+      "type": "text",
+      "size": 4165,
+      "docs_file": "docs/visualization_guide.md_docs.md",
+      "word_count": 719
+    },
+    "docs/scripts/create_cookie_banner.js": {
+      "type": "text",
+      "size": 581,
+      "docs_file": "docs/scripts/create_cookie_banner.js_docs.md",
+      "word_count": 99
+    },
+    "docs/prompt_tuning/auto_prompt_tuning.md": {
+      "type": "text",
+      "size": 5021,
+      "docs_file": "docs/prompt_tuning/auto_prompt_tuning.md_docs.md",
+      "word_count": 788
+    },
+    "docs/prompt_tuning/overview.md": {
+      "type": "text",
+      "size": 1035,
+      "docs_file": "docs/prompt_tuning/overview.md_docs.md",
+      "word_count": 218
+    },
+    "docs/prompt_tuning/manual_prompt_tuning.md": {
+      "type": "text",
+      "size": 4242,
+      "docs_file": "docs/prompt_tuning/manual_prompt_tuning.md_docs.md",
+      "word_count": 597
+    },
+    "docs/config/yaml.md": {
+      "type": "text",
+      "size": 21521,
+      "docs_file": "docs/config/yaml.md_docs.md",
+      "word_count": 3275
+    },
+    "docs/config/overview.md": {
+      "type": "text",
+      "size": 616,
+      "docs_file": "docs/config/overview.md_docs.md",
+      "word_count": 141
+    },
+    "docs/config/models.md": {
+      "type": "text",
+      "size": 8888,
+      "docs_file": "docs/config/models.md_docs.md",
+      "word_count": 1276
+    },
+    "docs/config/init.md": {
+      "type": "text",
+      "size": 1594,
+      "docs_file": "docs/config/init.md_docs.md",
+      "word_count": 291
+    },
+    "docs/config/env_vars.md": {
+      "type": "text",
+      "size": 31635,
+      "docs_file": "docs/config/env_vars.md_docs.md",
+      "word_count": 3013
+    },
+    "docs/img/pipeline-running.png": {
+      "type": "binary",
+      "size": 96578,
+      "docs_file": "docs/img/pipeline-running.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/GraphRag-Figure1.jpg": {
+      "type": "binary",
+      "size": 62215,
+      "docs_file": "docs/img/GraphRag-Figure1.jpg_docs.md",
+      "word_count": 40
+    },
+    "docs/img/drift-search-diagram.png": {
+      "type": "binary",
+      "size": 139892,
+      "docs_file": "docs/img/drift-search-diagram.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/auto-tune-diagram.png": {
+      "type": "binary",
+      "size": 2683906,
+      "docs_file": "docs/img/auto-tune-diagram.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/viz_guide/gephi-network-overview-settings.png": {
+      "type": "binary",
+      "size": 154366,
+      "docs_file": "docs/img/viz_guide/gephi-network-overview-settings.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/viz_guide/gephi-initial-graph-example.png": {
+      "type": "binary",
+      "size": 1327031,
+      "docs_file": "docs/img/viz_guide/gephi-initial-graph-example.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/viz_guide/gephi-appearance-pane.png": {
+      "type": "binary",
+      "size": 70968,
+      "docs_file": "docs/img/viz_guide/gephi-appearance-pane.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/viz_guide/gephi-layout-forceatlas2-pane.png": {
+      "type": "binary",
+      "size": 238077,
+      "docs_file": "docs/img/viz_guide/gephi-layout-forceatlas2-pane.png_docs.md",
+      "word_count": 40
+    },
+    "docs/img/viz_guide/gephi-layout-pane.png": {
+      "type": "binary",
+      "size": 99094,
+      "docs_file": "docs/img/viz_guide/gephi-layout-pane.png_docs.md",
+      "word_count": 40
+    },
+    "docs/data/operation_dulce/Operation Dulce v2 1 1.md": {
+      "type": "text",
+      "size": 123461,
+      "docs_file": "docs/data/operation_dulce/Operation Dulce v2 1 1.md_docs.md",
+      "word_count": 19329
+    },
+    "docs/data/operation_dulce/ABOUT.md": {
+      "type": "text",
+      "size": 139,
+      "docs_file": "docs/data/operation_dulce/ABOUT.md_docs.md",
+      "word_count": 70
+    },
+    "docs/data/operation_dulce/dataset.zip": {
+      "type": "binary",
+      "size": 1659606,
+      "docs_file": "docs/data/operation_dulce/dataset.zip_docs.md",
+      "word_count": 40
+    },
+    "docs/query/multi_index_search.md": {
+      "type": "text",
+      "size": 2681,
+      "docs_file": "docs/query/multi_index_search.md_docs.md",
+      "word_count": 462
+    },
+    "docs/query/overview.md": {
+      "type": "text",
+      "size": 2581,
+      "docs_file": "docs/query/overview.md_docs.md",
+      "word_count": 445
+    },
+    "docs/query/local_search.md": {
+      "type": "text",
+      "size": 4420,
+      "docs_file": "docs/query/local_search.md_docs.md",
+      "word_count": 484
+    },
+    "docs/query/drift_search.md": {
+      "type": "text",
+      "size": 4205,
+      "docs_file": "docs/query/drift_search.md_docs.md",
+      "word_count": 566
+    },
+    "docs/query/question_generation.md": {
+      "type": "text",
+      "size": 2284,
+      "docs_file": "docs/query/question_generation.md_docs.md",
+      "word_count": 315
+    },
+    "docs/query/global_search.md": {
+      "type": "text",
+      "size": 5884,
+      "docs_file": "docs/query/global_search.md_docs.md",
+      "word_count": 725
+    },
+    "docs/query/notebooks/overview.md": {
+      "type": "text",
+      "size": 609,
+      "docs_file": "docs/query/notebooks/overview.md_docs.md",
+      "word_count": 104
+    },
+    "docs/stylesheets/extra.css": {
+      "type": "text",
+      "size": 755,
+      "docs_file": "docs/stylesheets/extra.css_docs.md",
+      "word_count": 98
+    },
+    "docs/examples_notebooks/custom_vector_store.ipynb": {
+      "type": "text",
+      "size": 25668,
+      "docs_file": "docs/examples_notebooks/custom_vector_store.ipynb_docs.md",
+      "word_count": 2587
+    },
+    "docs/examples_notebooks/drift_search.ipynb": {
+      "type": "text",
+      "size": 7372,
+      "docs_file": "docs/examples_notebooks/drift_search.ipynb_docs.md",
+      "word_count": 587
+    },
+    "docs/examples_notebooks/global_search_with_dynamic_community_selection.ipynb": {
+      "type": "text",
+      "size": 10833,
+      "docs_file": "docs/examples_notebooks/global_search_with_dynamic_community_selection.ipynb_docs.md",
+      "word_count": 1190
+    },
+    "docs/examples_notebooks/local_search.ipynb": {
+      "type": "text",
+      "size": 14611,
+      "docs_file": "docs/examples_notebooks/local_search.ipynb_docs.md",
+      "word_count": 1432
+    },
+    "docs/examples_notebooks/input_documents.ipynb": {
+      "type": "text",
+      "size": 5422,
+      "docs_file": "docs/examples_notebooks/input_documents.ipynb_docs.md",
+      "word_count": 633
+    },
+    "docs/examples_notebooks/multi_index_search.ipynb": {
+      "type": "text",
+      "size": 17783,
+      "docs_file": "docs/examples_notebooks/multi_index_search.ipynb_docs.md",
+      "word_count": 1665
+    },
+    "docs/examples_notebooks/global_search.ipynb": {
+      "type": "text",
+      "size": 8810,
+      "docs_file": "docs/examples_notebooks/global_search.ipynb_docs.md",
+      "word_count": 973
+    },
+    "docs/examples_notebooks/index_migration_to_v1.ipynb": {
+      "type": "text",
+      "size": 11041,
+      "docs_file": "docs/examples_notebooks/index_migration_to_v1.ipynb_docs.md",
+      "word_count": 1043
+    },
+    "docs/examples_notebooks/index_migration_to_v2.ipynb": {
+      "type": "text",
+      "size": 6827,
+      "docs_file": "docs/examples_notebooks/index_migration_to_v2.ipynb_docs.md",
+      "word_count": 651
+    },
+    "docs/examples_notebooks/api_overview.ipynb": {
+      "type": "text",
+      "size": 5461,
+      "docs_file": "docs/examples_notebooks/api_overview.ipynb_docs.md",
+      "word_count": 665
+    },
+    "docs/examples_notebooks/inputs/operation dulce/communities.parquet": {
+      "type": "binary",
+      "size": 13291,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/communities.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/Operation Dulce v2 1 1.md": {
+      "type": "text",
+      "size": 123461,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/Operation Dulce v2 1 1.md_docs.md",
+      "word_count": 19331
+    },
+    "docs/examples_notebooks/inputs/operation dulce/community_reports.parquet": {
+      "type": "binary",
+      "size": 51718,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/community_reports.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/ABOUT.md": {
+      "type": "text",
+      "size": 176,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/ABOUT.md_docs.md",
+      "word_count": 77
+    },
+    "docs/examples_notebooks/inputs/operation dulce/documents.parquet": {
+      "type": "binary",
+      "size": 23064,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/documents.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/covariates.parquet": {
+      "type": "binary",
+      "size": 21453,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/covariates.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/entities.parquet": {
+      "type": "binary",
+      "size": 12361,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/entities.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/relationships.parquet": {
+      "type": "binary",
+      "size": 13354,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/relationships.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/text_units.parquet": {
+      "type": "binary",
+      "size": 28854,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/text_units.parquet_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/2.manifest": {
+      "type": "binary",
+      "size": 367,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/2.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/3.manifest": {
+      "type": "binary",
+      "size": 302,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/3.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/1.manifest": {
+      "type": "binary",
+      "size": 303,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/1.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/4.manifest": {
+      "type": "binary",
+      "size": 366,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/4.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1ed9f301-ce30-46a8-8c0b-9c2a60a3cf43.lance": {
+      "type": "binary",
+      "size": 28592,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1ed9f301-ce30-46a8-8c0b-9c2a60a3cf43.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1e7b2d94-ed06-4aa0-b22e-86a71d416bc6.lance": {
+      "type": "binary",
+      "size": 38577,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1e7b2d94-ed06-4aa0-b22e-86a71d416bc6.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/3-0d2dc9a1-094f-4220-83c7-6ad6f26fac2b.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/3-0d2dc9a1-094f-4220-83c7-6ad6f26fac2b.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/1-61dbb7c2-aec3-4796-b223-941fc7cc93cc.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/1-61dbb7c2-aec3-4796-b223-941fc7cc93cc.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/2-60012692-a153-48f9-8f4e-c479b44cbf3f.txn": {
+      "type": "binary",
+      "size": 236,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/2-60012692-a153-48f9-8f4e-c479b44cbf3f.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/0-2fed1d8b-daac-41b0-a93a-e115cda75be3.txn": {
+      "type": "binary",
+      "size": 234,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/0-2fed1d8b-daac-41b0-a93a-e115cda75be3.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/2.manifest": {
+      "type": "binary",
+      "size": 366,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/2.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/3.manifest": {
+      "type": "binary",
+      "size": 302,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/3.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/1.manifest": {
+      "type": "binary",
+      "size": 302,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/1.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/4.manifest": {
+      "type": "binary",
+      "size": 366,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/4.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2794bf5b-de3d-4202-ab16-e76bc27c8e6a.lance": {
+      "type": "binary",
+      "size": 80120,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2794bf5b-de3d-4202-ab16-e76bc27c8e6a.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2f74c8e8-3f35-4209-889c-a13cf0780eb3.lance": {
+      "type": "binary",
+      "size": 80120,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2f74c8e8-3f35-4209-889c-a13cf0780eb3.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/1-14bb4b1d-cc00-420b-9b14-3626f0bd8c0b.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/1-14bb4b1d-cc00-420b-9b14-3626f0bd8c0b.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/2-8e74264c-f72d-44f5-a6f4-b3b61ae6a43b.txn": {
+      "type": "binary",
+      "size": 236,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/2-8e74264c-f72d-44f5-a6f4-b3b61ae6a43b.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/0-fd0434ac-e5cd-4ddd-9dd5-e5048d4edb59.txn": {
+      "type": "binary",
+      "size": 234,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/0-fd0434ac-e5cd-4ddd-9dd5-e5048d4edb59.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/3-7516fb71-9db3-4666-bdef-ea04c1eb9697.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/3-7516fb71-9db3-4666-bdef-ea04c1eb9697.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/2.manifest": {
+      "type": "binary",
+      "size": 367,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/2.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/3.manifest": {
+      "type": "binary",
+      "size": 303,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/3.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/1.manifest": {
+      "type": "binary",
+      "size": 303,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/1.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/4.manifest": {
+      "type": "binary",
+      "size": 367,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/4.manifest_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/eabd7580-86f5-4022-8aa7-fe0aff816d98.lance": {
+      "type": "binary",
+      "size": 119927,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/eabd7580-86f5-4022-8aa7-fe0aff816d98.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/a34575c4-5260-457f-bebe-3f40bc0e2ee3.lance": {
+      "type": "binary",
+      "size": 120119,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/a34575c4-5260-457f-bebe-3f40bc0e2ee3.lance_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/0-92c031e5-7558-451e-9d0f-f5514db9616d.txn": {
+      "type": "binary",
+      "size": 234,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/0-92c031e5-7558-451e-9d0f-f5514db9616d.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/2-7de627d2-4c57-49e9-bf73-c17a9582ead4.txn": {
+      "type": "binary",
+      "size": 236,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/2-7de627d2-4c57-49e9-bf73-c17a9582ead4.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/1-7b3cb8d8-3512-4584-a003-91838fed8911.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/1-7b3cb8d8-3512-4584-a003-91838fed8911.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/3-9ad29d69-9a69-43a8-8b26-252ea267958d.txn": {
+      "type": "binary",
+      "size": 107,
+      "docs_file": "docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/3-9ad29d69-9a69-43a8-8b26-252ea267958d.txn_docs.md",
+      "word_count": 41
+    },
+    "docs/index/outputs.md": {
+      "type": "text",
+      "size": 7680,
+      "docs_file": "docs/index/outputs.md_docs.md",
+      "word_count": 1366
+    },
+    "docs/index/default_dataflow.md": {
+      "type": "text",
+      "size": 11548,
+      "docs_file": "docs/index/default_dataflow.md_docs.md",
+      "word_count": 1760
+    },
+    "docs/index/overview.md": {
+      "type": "text",
+      "size": 1793,
+      "docs_file": "docs/index/overview.md_docs.md",
+      "word_count": 308
+    },
+    "docs/index/inputs.md": {
+      "type": "text",
+      "size": 32023,
+      "docs_file": "docs/index/inputs.md_docs.md",
+      "word_count": 5173
+    },
+    "docs/index/byog.md": {
+      "type": "text",
+      "size": 3701,
+      "docs_file": "docs/index/byog.md_docs.md",
+      "word_count": 608
+    },
+    "docs/index/methods.md": {
+      "type": "text",
+      "size": 4096,
+      "docs_file": "docs/index/methods.md_docs.md",
+      "word_count": 668
+    },
+    "docs/index/architecture.md": {
+      "type": "text",
+      "size": 3736,
+      "docs_file": "docs/index/architecture.md_docs.md",
+      "word_count": 563
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_latest.manifest": {
+      "type": "binary",
+      "size": 305,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_latest.manifest_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/2.manifest": {
+      "type": "binary",
+      "size": 305,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/2.manifest_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/1.manifest": {
+      "type": "binary",
+      "size": 249,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/1.manifest_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data/fe64774f-5412-4c9c-8dea-f6ed55c81119.lance": {
+      "type": "binary",
+      "size": 1394345,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data/fe64774f-5412-4c9c-8dea-f6ed55c81119.lance_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/0-498c6e24-dd0a-42b9-8f7e-5e3d2ab258b0.txn": {
+      "type": "binary",
+      "size": 193,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/0-498c6e24-dd0a-42b9-8f7e-5e3d2ab258b0.txn_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/1-bf5aa024-a229-461f-8d78-699841a302fe.txn": {
+      "type": "binary",
+      "size": 100,
+      "docs_file": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/1-bf5aa024-a229-461f-8d78-699841a302fe.txn_docs.md",
+      "word_count": 41
+    },
+    "examples_notebooks/community_contrib/README.md": {
+      "type": "text",
+      "size": 498,
+      "docs_file": "examples_notebooks/community_contrib/README.md_docs.md",
+      "word_count": 118
+    },
+    "examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb": {
+      "type": "text",
+      "size": 38621,
+      "docs_file": "examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb_docs.md",
+      "word_count": 3693
+    },
+    "examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb": {
+      "type": "text",
+      "size": 18321,
+      "docs_file": "examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb_docs.md",
+      "word_count": 1840
+    }
+  },
+  "checksums": {}
+}

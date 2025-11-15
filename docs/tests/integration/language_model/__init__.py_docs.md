@@ -1,0 +1,34 @@
+# Documentation: tests/integration/language_model/__init__.py
+**File Type**: text
+**Last Modified**: 2025-11-15T12:43:20
+**Size**: 77 bytes
+
+## Metadata
+
+- **Path**: `tests/integration/language_model/__init__.py`
+- **Extension**: `.py`
+- **Lines**: 2
+- **Characters**: 77
+
+## Original Source
+
+```py
+# Copyright (c) 2025 Microsoft Corporation.
+# Licensed under the MIT License
+
+```
+
+## Overview
+
+Python source file.
+
+## Notes
+
+### Performance
+
+*Analysis pending*
+
+### Security
+
+No obvious security concerns detected.
+

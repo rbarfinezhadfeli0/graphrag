@@ -1,0 +1,32 @@
+# Documentation: tests/unit/query/data/hidden/output/.another/empty.txt
+**File Type**: text
+**Last Modified**: 2025-11-15T12:43:20
+**Size**: 0 bytes
+
+## Metadata
+
+- **Path**: `tests/unit/query/data/hidden/output/.another/empty.txt`
+- **Extension**: `.txt`
+- **Lines**: 0
+- **Characters**: 0
+
+## Original Source
+
+```txt
+
+```
+
+## Overview
+
+This is a .txt file.
+
+## Notes
+
+### Performance
+
+*Analysis pending*
+
+### Security
+
+No obvious security concerns detected.
+

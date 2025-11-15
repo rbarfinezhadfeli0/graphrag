@@ -1,0 +1,174 @@
+# Verification Report
+
+**Generated**: 2025-11-15T13:52:16.310423
+
+## Summary
+
+- **Files Scanned**: 735
+- **Docs Created**: 1395
+- **Errors**: 0
+- **Warnings**: 155
+
+## Warnings
+
+- Potential secrets in CHANGELOG.md
+- Potential secrets in dictionary.txt
+- Potential secrets in uv.lock
+- Potential secrets in pyproject.toml
+- Potential secrets in repo_book_generator.py
+- Potential secrets in unified-search-app/uv.lock
+- Potential secrets in unified-search-app/app/data_config.py
+- Potential secrets in unified-search-app/app/knowledge_loader/data_sources/blob_source.py
+- Potential secrets in unified-search-app/app/ui/search.py
+- Potential secrets in .semversioner/0.3.0.json
+- Potential secrets in .github/workflows/gh-pages.yml
+- Potential secrets in .github/workflows/python-publish.yml
+- Potential secrets in .github/workflows/issues-autoresolve.yml
+- Potential secrets in .github/workflows/python-smoke-tests.yml
+- Potential secrets in .github/workflows/python-notebook-tests.yml
+- Potential secrets in .git/hooks/fsmonitor-watchman.sample
+- Potential secrets in graphrag/tokenizer/get_tokenizer.py
+- Potential secrets in graphrag/tokenizer/tokenizer.py
+- Potential secrets in graphrag/tokenizer/tiktoken_tokenizer.py
+- Potential secrets in graphrag/tokenizer/litellm_tokenizer.py
+- Potential secrets in graphrag/tokenizer/__init__.py
+- Potential secrets in graphrag/data_model/schemas.py
+- Potential secrets in graphrag/data_model/text_unit.py
+- Potential secrets in graphrag/logger/blob_workflow_logger.py
+- Potential secrets in graphrag/language_model/providers/litellm/chat_model.py
+- Potential secrets in graphrag/language_model/providers/litellm/types.py
+- Potential secrets in graphrag/language_model/providers/litellm/embedding_model.py
+- Potential secrets in graphrag/language_model/providers/litellm/get_cache_key.py
+- Potential secrets in graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py
+- Potential secrets in graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py
+- Potential secrets in graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py
+- Potential secrets in graphrag/language_model/providers/fnllm/utils.py
+- Potential secrets in graphrag/prompt_tune/defaults.py
+- Potential secrets in graphrag/prompt_tune/generator/extract_graph_prompt.py
+- Potential secrets in graphrag/prompt_tune/loader/input.py
+- Potential secrets in graphrag/cli/main.py
+- Potential secrets in graphrag/cli/prompt_tune.py
+- Potential secrets in graphrag/vector_stores/azure_ai_search.py
+- Potential secrets in graphrag/vector_stores/cosmosdb.py
+- Potential secrets in graphrag/utils/cli.py
+- Potential secrets in graphrag/config/errors.py
+- Potential secrets in graphrag/config/init_content.py
+- Potential secrets in graphrag/config/enums.py
+- Potential secrets in graphrag/config/defaults.py
+- Potential secrets in graphrag/config/models/local_search_config.py
+- Potential secrets in graphrag/config/models/drift_search_config.py
+- Potential secrets in graphrag/config/models/summarize_descriptions_config.py
+- Potential secrets in graphrag/config/models/language_model_config.py
+- Potential secrets in graphrag/config/models/community_reports_config.py
+- Potential secrets in graphrag/config/models/global_search_config.py
+- Potential secrets in graphrag/config/models/basic_search_config.py
+- Potential secrets in graphrag/config/models/chunking_config.py
+- Potential secrets in graphrag/config/models/text_embedding_config.py
+- Potential secrets in graphrag/config/models/graph_rag_config.py
+- Potential secrets in graphrag/config/models/vector_store_config.py
+- Potential secrets in graphrag/api/prompt_tune.py
+- Potential secrets in graphrag/storage/blob_pipeline_storage.py
+- Potential secrets in graphrag/storage/cosmosdb_pipeline_storage.py
+- Potential secrets in graphrag/query/factory.py
+- Potential secrets in graphrag/query/context_builder/local_context.py
+- Potential secrets in graphrag/query/context_builder/rate_relevancy.py
+- Potential secrets in graphrag/query/context_builder/builders.py
+- Potential secrets in graphrag/query/context_builder/community_context.py
+- Potential secrets in graphrag/query/context_builder/conversation_history.py
+- Potential secrets in graphrag/query/context_builder/dynamic_community_selection.py
+- Potential secrets in graphrag/query/context_builder/source_context.py
+- Potential secrets in graphrag/query/question_gen/local_gen.py
+- Potential secrets in graphrag/query/question_gen/base.py
+- Potential secrets in graphrag/query/llm/text_utils.py
+- Potential secrets in graphrag/query/structured_search/base.py
+- Potential secrets in graphrag/query/structured_search/drift_search/action.py
+- Potential secrets in graphrag/query/structured_search/drift_search/drift_context.py
+- Potential secrets in graphrag/query/structured_search/drift_search/state.py
+- Potential secrets in graphrag/query/structured_search/drift_search/search.py
+- Potential secrets in graphrag/query/structured_search/drift_search/primer.py
+- Potential secrets in graphrag/query/structured_search/local_search/mixed_context.py
+- Potential secrets in graphrag/query/structured_search/local_search/search.py
+- Potential secrets in graphrag/query/structured_search/basic_search/search.py
+- Potential secrets in graphrag/query/structured_search/basic_search/basic_context.py
+- Potential secrets in graphrag/query/structured_search/global_search/community_context.py
+- Potential secrets in graphrag/query/structured_search/global_search/search.py
+- Potential secrets in graphrag/query/input/loaders/dfs.py
+- Potential secrets in graphrag/callbacks/llm_callbacks.py
+- Potential secrets in graphrag/callbacks/query_callbacks.py
+- Potential secrets in graphrag/callbacks/noop_query_callbacks.py
+- Potential secrets in graphrag/index/operations/summarize_communities/community_reports_extractor.py
+- Potential secrets in graphrag/index/operations/summarize_communities/build_mixed_context.py
+- Potential secrets in graphrag/index/operations/summarize_communities/summarize_communities.py
+- Potential secrets in graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py
+- Potential secrets in graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py
+- Potential secrets in graphrag/index/operations/summarize_communities/graph_context/context_builder.py
+- Potential secrets in graphrag/index/operations/summarize_communities/graph_context/sort_context.py
+- Potential secrets in graphrag/index/operations/embed_text/strategies/openai.py
+- Potential secrets in graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py
+- Potential secrets in graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py
+- Potential secrets in graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py
+- Potential secrets in graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py
+- Potential secrets in graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py
+- Potential secrets in graphrag/index/operations/chunk_text/strategies.py
+- Potential secrets in graphrag/index/operations/chunk_text/chunk_text.py
+- Potential secrets in graphrag/index/operations/chunk_text/typing.py
+- Potential secrets in graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py
+- Potential secrets in graphrag/index/operations/summarize_descriptions/description_summary_extractor.py
+- Potential secrets in graphrag/index/workflows/create_base_text_units.py
+- Potential secrets in graphrag/index/workflows/create_community_reports_text.py
+- Potential secrets in graphrag/index/workflows/create_community_reports.py
+- Potential secrets in graphrag/index/workflows/create_final_text_units.py
+- Potential secrets in graphrag/index/text_splitting/check_token_limit.py
+- Potential secrets in graphrag/index/text_splitting/text_splitting.py
+- Potential secrets in tests/mock_provider.py
+- Potential secrets in tests/verbs/test_create_base_text_units.py
+- Potential secrets in tests/verbs/test_extract_graph.py
+- Potential secrets in tests/verbs/util.py
+- Potential secrets in tests/smoke/test_fixtures.py
+- Potential secrets in tests/integration/vector_stores/test_azure_ai_search.py
+- Potential secrets in tests/integration/vector_stores/test_factory.py
+- Potential secrets in tests/fixtures/min-csv/settings.yml
+- Potential secrets in tests/fixtures/min-csv/input/dulce.csv
+- Potential secrets in tests/fixtures/text/settings.yml
+- Potential secrets in tests/fixtures/text/input/dulce.txt
+- Potential secrets in tests/fixtures/azure/settings.yml
+- Potential secrets in tests/fixtures/azure/input/dulce.txt
+- Potential secrets in tests/unit/utils/test_encoding.py
+- Potential secrets in tests/unit/config/utils.py
+- Potential secrets in tests/unit/config/test_config.py
+- Potential secrets in tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml
+- Potential secrets in tests/unit/config/fixtures/minimal_config/settings.yaml
+- Potential secrets in tests/unit/litellm_services/test_rate_limiter.py
+- Potential secrets in tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py
+- Potential secrets in tests/unit/indexing/operations/chunk_text/test_chunk_text.py
+- Potential secrets in tests/unit/indexing/operations/chunk_text/test_strategies.py
+- Potential secrets in tests/unit/indexing/text_splitting/test_text_splitting.py
+- Potential secrets in docs/get_started.md
+- Potential secrets in docs/prompt_tuning/auto_prompt_tuning.md
+- Potential secrets in docs/prompt_tuning/manual_prompt_tuning.md
+- Potential secrets in docs/config/yaml.md
+- Potential secrets in docs/config/models.md
+- Potential secrets in docs/config/env_vars.md
+- Potential secrets in docs/data/operation_dulce/Operation Dulce v2 1 1.md
+- Potential secrets in docs/query/local_search.md
+- Potential secrets in docs/query/drift_search.md
+- Potential secrets in docs/query/question_generation.md
+- Potential secrets in docs/query/global_search.md
+- Potential secrets in docs/examples_notebooks/drift_search.ipynb
+- Potential secrets in docs/examples_notebooks/global_search_with_dynamic_community_selection.ipynb
+- Potential secrets in docs/examples_notebooks/local_search.ipynb
+- Potential secrets in docs/examples_notebooks/multi_index_search.ipynb
+- Potential secrets in docs/examples_notebooks/global_search.ipynb
+- Potential secrets in docs/examples_notebooks/inputs/operation dulce/Operation Dulce v2 1 1.md
+- Potential secrets in docs/index/outputs.md
+- Potential secrets in docs/index/default_dataflow.md
+- Potential secrets in docs/index/inputs.md
+- Potential secrets in docs/index/methods.md
+- Potential secrets in examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb
+- Potential secrets in examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb
+
+## File Type Distribution
+
+- **binary**: 75 files
+- **text**: 660 files
+

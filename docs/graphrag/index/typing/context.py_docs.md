@@ -1,0 +1,68 @@
+# Documentation: graphrag/index/typing/context.py
+**File Type**: text
+**Last Modified**: 2025-11-15T12:43:20
+**Size**: 1235 bytes
+
+## Metadata
+
+- **Path**: `graphrag/index/typing/context.py`
+- **Extension**: `.py`
+- **Lines**: 32
+- **Characters**: 1235
+
+## Original Source
+
+```py
+# Copyright (c) 2024 Microsoft Corporation.
+# Licensed under the MIT License
+
+# isort: skip_file
+"""A module containing the 'PipelineRunContext' models."""
+
+from dataclasses import dataclass
+
+from graphrag.cache.pipeline_cache import PipelineCache
+from graphrag.callbacks.workflow_callbacks import WorkflowCallbacks
+from graphrag.index.typing.state import PipelineState
+from graphrag.index.typing.stats import PipelineRunStats
+from graphrag.storage.pipeline_storage import PipelineStorage
+
+
+@dataclass
+class PipelineRunContext:
+    """Provides the context for the current pipeline run."""
+
+    stats: PipelineRunStats
+    input_storage: PipelineStorage
+    "Storage for input documents."
+    output_storage: PipelineStorage
+    "Long-term storage for pipeline verbs to use. Items written here will be written to the storage provider."
+    previous_storage: PipelineStorage
+    "Storage for previous pipeline run when running in update mode."
+    cache: PipelineCache
+    "Cache instance for reading previous LLM responses."
+    callbacks: WorkflowCallbacks
+    "Callbacks to be called during the pipeline run."
+    state: PipelineState
+    "Arbitrary property bag for runtime state, persistent pre-computes, or experimental features."
+
+```
+
+## Overview
+
+**Module Description**: A module containing the 'PipelineRunContext' models.
+
+**Classes**: PipelineRunContext
+
+**Key Imports**: graphrag.cache.pipeline_cache, graphrag.index.typing.stats, dataclass, dataclasses, PipelineCache, WorkflowCallbacks, graphrag.storage.pipeline_storage, PipelineRunStats, graphrag.callbacks.workflow_callbacks, PipelineState
+
+## Notes
+
+### Performance
+
+*Analysis pending*
+
+### Security
+
+No obvious security concerns detected.
+

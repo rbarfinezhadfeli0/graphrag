@@ -1,0 +1,74 @@
+# Keywords: mkdocs.yaml
+
+## Extracted Keywords
+
+### Config Key
+
+- **About**: Configuration key in mkdocs.yaml
+- **Architecture**: Configuration key in mkdocs.yaml
+- **Blog**: Configuration key in mkdocs.yaml
+- **CLI**: Configuration key in mkdocs.yaml
+- **Command**: Configuration key in mkdocs.yaml
+- **Configuration**: Configuration key in mkdocs.yaml
+- **Dataflow**: Configuration key in mkdocs.yaml
+- **Document**: Configuration key in mkdocs.yaml
+- **Dulce**: Configuration key in mkdocs.yaml
+- **Extras**: Configuration key in mkdocs.yaml
+- **Generation**: Configuration key in mkdocs.yaml
+- **Graphs**: Configuration key in mkdocs.yaml
+- **Guide**: Configuration key in mkdocs.yaml
+- **Home**: Configuration key in mkdocs.yaml
+- **Indexing**: Configuration key in mkdocs.yaml
+- **Inputs**: Configuration key in mkdocs.yaml
+- **Methods**: Configuration key in mkdocs.yaml
+- **Notebooks**: Configuration key in mkdocs.yaml
+- **Outputs**: Configuration key in mkdocs.yaml
+- **Overview**: Configuration key in mkdocs.yaml
+- **Query**: Configuration key in mkdocs.yaml
+- **Search**: Configuration key in mkdocs.yaml
+- **Selection**: Configuration key in mkdocs.yaml
+- **Started**: Configuration key in mkdocs.yaml
+- **Tuning**: Configuration key in mkdocs.yaml
+- **Welcome**: Configuration key in mkdocs.yaml
+- **alternate_style**: Configuration key in mkdocs.yaml
+- **anchor_linenums**: Configuration key in mkdocs.yaml
+- **apply**: Configuration key in mkdocs.yaml
+- **case**: Configuration key in mkdocs.yaml
+- **class**: Configuration key in mkdocs.yaml
+- **combine_header_slug**: Configuration key in mkdocs.yaml
+- **copyright**: Configuration key in mkdocs.yaml
+- **custom_fences**: Configuration key in mkdocs.yaml
+- **emoji**: Configuration key in mkdocs.yaml
+- **emoji_generator**: Configuration key in mkdocs.yaml
+- **emoji_index**: Configuration key in mkdocs.yaml
+- **exclude**: Configuration key in mkdocs.yaml
+- **exclude_unreferenced**: Configuration key in mkdocs.yaml
+- **execute**: Configuration key in mkdocs.yaml
+- **extra**: Configuration key in mkdocs.yaml
+- **extra_css**: Configuration key in mkdocs.yaml
+- **extra_javascript**: Configuration key in mkdocs.yaml
+- **features**: Configuration key in mkdocs.yaml
+- **format**: Configuration key in mkdocs.yaml
+- **highlight**: Configuration key in mkdocs.yaml
+- **https**: Configuration key in mkdocs.yaml
+- **icon**: Configuration key in mkdocs.yaml
+- **jupyter**: Configuration key in mkdocs.yaml
+- **kwds**: Configuration key in mkdocs.yaml
+- **logo**: Configuration key in mkdocs.yaml
+- **markdown_extensions**: Configuration key in mkdocs.yaml
+- **name**: Configuration key in mkdocs.yaml
+- **nav**: Configuration key in mkdocs.yaml
+- **palette**: Configuration key in mkdocs.yaml
+- **plugins**: Configuration key in mkdocs.yaml
+- **polyfills**: Configuration key in mkdocs.yaml
+- **repo_name**: Configuration key in mkdocs.yaml
+- **repo_url**: Configuration key in mkdocs.yaml
+- **scheme**: Configuration key in mkdocs.yaml
+- **search**: Configuration key in mkdocs.yaml
+- **site_name**: Configuration key in mkdocs.yaml
+- **slugify**: Configuration key in mkdocs.yaml
+- **superfences**: Configuration key in mkdocs.yaml
+- **tabbed**: Configuration key in mkdocs.yaml
+- **theme**: Configuration key in mkdocs.yaml
+- **toggle**: Configuration key in mkdocs.yaml
+

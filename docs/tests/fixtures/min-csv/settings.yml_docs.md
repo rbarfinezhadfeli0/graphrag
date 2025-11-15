@@ -1,0 +1,74 @@
+# Documentation: tests/fixtures/min-csv/settings.yml
+**File Type**: text
+**Last Modified**: 2025-11-15T12:43:20
+**Size**: 1086 bytes
+
+## Metadata
+
+- **Path**: `tests/fixtures/min-csv/settings.yml`
+- **Extension**: `.yml`
+- **Lines**: 43
+- **Characters**: 1086
+
+## Original Source
+
+```yml
+models:
+  default_chat_model:
+    azure_auth_type: api_key
+    type: chat
+    model_provider: azure
+    api_key: ${GRAPHRAG_API_KEY}
+    api_base: ${GRAPHRAG_API_BASE}
+    api_version: "2025-04-01-preview"
+    deployment_name: gpt-4.1
+    model: gpt-4.1
+    retry_strategy: exponential_backoff
+    tokens_per_minute: null
+    requests_per_minute: null
+    model_supports_json: true
+    concurrent_requests: 25
+    async_mode: threaded
+  default_embedding_model:
+    azure_auth_type: api_key
+    type: embedding
+    model_provider: azure
+    api_key: ${GRAPHRAG_API_KEY}
+    api_base: ${GRAPHRAG_API_BASE}
+    api_version: "2025-04-01-preview"
+    deployment_name: text-embedding-ada-002
+    model: text-embedding-ada-002
+    retry_strategy: exponential_backoff
+    tokens_per_minute: null
+    requests_per_minute: null
+    concurrent_requests: 25
+    async_mode: threaded
+
+vector_store:
+  default_vector_store:
+    type: "lancedb"
+    db_uri: "./tests/fixtures/min-csv/lancedb"
+    container_name: "lancedb_ci"
+    overwrite: True
+
+input:
+  file_type: csv
+
+snapshots:
+  embeddings: true
+```
+
+## Overview
+
+YAML configuration file.
+
+## Notes
+
+### Performance
+
+*Analysis pending*
+
+### Security
+
+**WARNING**: This file may contain sensitive information. Review carefully.
+

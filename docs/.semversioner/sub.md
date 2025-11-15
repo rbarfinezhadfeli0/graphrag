@@ -1,0 +1,223 @@
+# Keywords Index: .semversioner
+
+This index contains keywords from all files in this directory and subdirectories.
+
+### T00
+
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+
+### T02
+
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+
+### T15
+
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+
+### T19
+
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+
+### T20
+
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
+### T21
+
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+
+### T22
+
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+
+### T23
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+
+### changes
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
+### created_at
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
+### description
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
+### type
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
+### version
+
+- Configuration key in 2.2.0.json ([.semversioner/2.2.0.json](.semversioner/2.2.0.json_docs.md))
+- Configuration key in 0.9.0.json ([.semversioner/0.9.0.json](.semversioner/0.9.0.json_docs.md))
+- Configuration key in 1.1.2.json ([.semversioner/1.1.2.json](.semversioner/1.1.2.json_docs.md))
+- Configuration key in 1.0.1.json ([.semversioner/1.0.1.json](.semversioner/1.0.1.json_docs.md))
+- Configuration key in 2.1.0.json ([.semversioner/2.1.0.json](.semversioner/2.1.0.json_docs.md))
+- Configuration key in 0.2.0.json ([.semversioner/0.2.0.json](.semversioner/0.2.0.json_docs.md))
+- Configuration key in 1.0.0.json ([.semversioner/1.0.0.json](.semversioner/1.0.0.json_docs.md))
+- Configuration key in 0.3.6.json ([.semversioner/0.3.6.json](.semversioner/0.3.6.json_docs.md))
+- Configuration key in 2.5.0.json ([.semversioner/2.5.0.json](.semversioner/2.5.0.json_docs.md))
+- Configuration key in 1.1.1.json ([.semversioner/1.1.1.json](.semversioner/1.1.1.json_docs.md))
+- Configuration key in 2.7.0.json ([.semversioner/2.7.0.json](.semversioner/2.7.0.json_docs.md))
+- Configuration key in 0.1.0.json ([.semversioner/0.1.0.json](.semversioner/0.1.0.json_docs.md))
+- Configuration key in 0.3.0.json ([.semversioner/0.3.0.json](.semversioner/0.3.0.json_docs.md))
+- Configuration key in 2.3.0.json ([.semversioner/2.3.0.json](.semversioner/2.3.0.json_docs.md))
+- Configuration key in 2.0.0.json ([.semversioner/2.0.0.json](.semversioner/2.0.0.json_docs.md))
+- Configuration key in 2.4.0.json ([.semversioner/2.4.0.json](.semversioner/2.4.0.json_docs.md))
+- Configuration key in 0.2.1.json ([.semversioner/0.2.1.json](.semversioner/0.2.1.json_docs.md))
+- Configuration key in 0.3.3.json ([.semversioner/0.3.3.json](.semversioner/0.3.3.json_docs.md))
+- Configuration key in 1.1.0.json ([.semversioner/1.1.0.json](.semversioner/1.1.0.json_docs.md))
+- Configuration key in 0.3.2.json ([.semversioner/0.3.2.json](.semversioner/0.3.2.json_docs.md))
+- Configuration key in 0.3.5.json ([.semversioner/0.3.5.json](.semversioner/0.3.5.json_docs.md))
+- Configuration key in 2.6.0.json ([.semversioner/2.6.0.json](.semversioner/2.6.0.json_docs.md))
+- Configuration key in 0.2.2.json ([.semversioner/0.2.2.json](.semversioner/0.2.2.json_docs.md))
+- Configuration key in 0.5.0.json ([.semversioner/0.5.0.json](.semversioner/0.5.0.json_docs.md))
+- Configuration key in 0.4.0.json ([.semversioner/0.4.0.json](.semversioner/0.4.0.json_docs.md))
+- Configuration key in 0.4.1.json ([.semversioner/0.4.1.json](.semversioner/0.4.1.json_docs.md))
+- Configuration key in 0.3.4.json ([.semversioner/0.3.4.json](.semversioner/0.3.4.json_docs.md))
+- Configuration key in 0.3.1.json ([.semversioner/0.3.1.json](.semversioner/0.3.1.json_docs.md))
+- Configuration key in 2.2.1.json ([.semversioner/2.2.1.json](.semversioner/2.2.1.json_docs.md))
+- Configuration key in 1.2.0.json ([.semversioner/1.2.0.json](.semversioner/1.2.0.json_docs.md))
+
