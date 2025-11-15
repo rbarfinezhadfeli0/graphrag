@@ -1,0 +1,146 @@
+# File Documentation: factory.py
+
+## File Metadata
+- **Path**: `graphrag/index/operations/build_noun_graph/np_extractors/factory.py`
+- **Type**: Python
+- **Size**: 3,488 characters (185 words, 83 lines)
+- **Extension**: `.py`
+
+## Original Source
+
+```py
+# Copyright (c) 2024 Microsoft Corporation.
+# Licensed under the MIT License
+
+"""Create a noun phrase extractor from a configuration."""
+
+from typing import ClassVar
+
+from graphrag.config.enums import NounPhraseExtractorType
+from graphrag.config.models.extract_graph_nlp_config import TextAnalyzerConfig
+from graphrag.index.operations.build_noun_graph.np_extractors.base import (
+    BaseNounPhraseExtractor,
+)
+from graphrag.index.operations.build_noun_graph.np_extractors.cfg_extractor import (
+    CFGNounPhraseExtractor,
+)
+from graphrag.index.operations.build_noun_graph.np_extractors.regex_extractor import (
+    RegexENNounPhraseExtractor,
+)
+from graphrag.index.operations.build_noun_graph.np_extractors.stop_words import (
+    EN_STOP_WORDS,
+)
+from graphrag.index.operations.build_noun_graph.np_extractors.syntactic_parsing_extractor import (
+    SyntacticNounPhraseExtractor,
+)
+
+
+class NounPhraseExtractorFactory:
+    """A factory class for creating noun phrase extractor."""
+
+    np_extractor_types: ClassVar[dict[str, type]] = {}
+
+    @classmethod
+    def register(cls, np_extractor_type: str, np_extractor: type):
+        """Register a vector store type."""
+        cls.np_extractor_types[np_extractor_type] = np_extractor
+
+    @classmethod
+    def get_np_extractor(cls, config: TextAnalyzerConfig) -> BaseNounPhraseExtractor:
+        """Get the noun phrase extractor type from a string."""
+        np_extractor_type = config.extractor_type
+        exclude_nouns = config.exclude_nouns
+        if exclude_nouns is None:
+            exclude_nouns = EN_STOP_WORDS
+        match np_extractor_type:
+            case NounPhraseExtractorType.Syntactic:
+                return SyntacticNounPhraseExtractor(
+                    model_name=config.model_name,
+                    max_word_length=config.max_word_length,
+                    include_named_entities=config.include_named_entities,
+                    exclude_entity_tags=config.exclude_entity_tags,
+                    exclude_pos_tags=config.exclude_pos_tags,
+                    exclude_nouns=exclude_nouns,
+                    word_delimiter=config.word_delimiter,
+                )
+            case NounPhraseExtractorType.CFG:
+                grammars = {}
+                for key, value in config.noun_phrase_grammars.items():
+                    grammars[tuple(key.split(","))] = value
+                return CFGNounPhraseExtractor(
+                    model_name=config.model_name,
+                    max_word_length=config.max_word_length,
+                    include_named_entities=config.include_named_entities,
+                    exclude_entity_tags=config.exclude_entity_tags,
+                    exclude_pos_tags=config.exclude_pos_tags,
+                    exclude_nouns=exclude_nouns,
+                    word_delimiter=config.word_delimiter,
+                    noun_phrase_grammars=grammars,
+                    noun_phrase_tags=config.noun_phrase_tags,
+                )
+            case NounPhraseExtractorType.RegexEnglish:
+                return RegexENNounPhraseExtractor(
+                    exclude_nouns=exclude_nouns,
+                    max_word_length=config.max_word_length,
+                    word_delimiter=config.word_delimiter,
+                )
+
+
+def create_noun_phrase_extractor(
+    analyzer_config: TextAnalyzerConfig,
+) -> BaseNounPhraseExtractor:
+    """Create a noun phrase extractor from a configuration."""
+    return NounPhraseExtractorFactory.get_np_extractor(analyzer_config)
+
+```
+
+## High-Level Overview
+
+This is a Python file with 83 lines. The file includes documentation at the top. 
+
+## Detailed Walkthrough
+
+### Classes (1)
+- `NounPhraseExtractorFactory`
+
+### Functions (3)
+- `register()`
+- `get_np_extractor()`
+- `create_noun_phrase_extractor()`
+
+
+## Usage Examples
+
+```python
+# Import and use this module
+import factory
+```
+
+## Performance & Security Notes
+
+No specific performance or security concerns detected by automated analysis.
+
+## Related Files
+
+### Imported Modules
+- `graphrag.config.models.extract_graph_nlp_config`
+- `NounPhraseExtractorType`
+- `graphrag.config.enums`
+- `graphrag.index.operations.build_noun_graph.np_extractors.cfg_extractor`
+- `graphrag.index.operations.build_noun_graph.np_extractors.syntactic_parsing_extractor`
+- `graphrag.index.operations.build_noun_graph.np_extractors.regex_extractor`
+- `graphrag.index.operations.build_noun_graph.np_extractors.stop_words`
+- `typing`
+- `graphrag.index.operations.build_noun_graph.np_extractors.base`
+- `ClassVar`
+
+
+## Testing
+
+To test this module, create a test file and use pytest:
+```bash
+pytest test_<module_name>.py
+```
+
+---
+*Generated by Repository Book Generator v1.0.0*

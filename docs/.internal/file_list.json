@@ -1,0 +1,4914 @@
+[
+  {
+    "path": "README.md",
+    "abs_path": "/home/user/graphrag/README.md",
+    "size": 4574,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "CODE_OF_CONDUCT.md",
+    "abs_path": "/home/user/graphrag/CODE_OF_CONDUCT.md",
+    "size": 444,
+    "mtime": 1763210599.1363645,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "DEVELOPING.md",
+    "abs_path": "/home/user/graphrag/DEVELOPING.md",
+    "size": 5187,
+    "mtime": 1763210599.1363645,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "mkdocs.yaml",
+    "abs_path": "/home/user/graphrag/mkdocs.yaml",
+    "size": 3530,
+    "mtime": 1763210599.3563652,
+    "is_binary": true,
+    "folder": "root"
+  },
+  {
+    "path": "dictionary.txt",
+    "abs_path": "/home/user/graphrag/dictionary.txt",
+    "size": 1697,
+    "mtime": 1763210599.1383646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "CHANGELOG.md",
+    "abs_path": "/home/user/graphrag/CHANGELOG.md",
+    "size": 15469,
+    "mtime": 1763210599.1363645,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "SUPPORT.md",
+    "abs_path": "/home/user/graphrag/SUPPORT.md",
+    "size": 915,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": ".vsts-ci.yml",
+    "abs_path": "/home/user/graphrag/.vsts-ci.yml",
+    "size": 954,
+    "mtime": 1763210599.1363645,
+    "is_binary": true,
+    "folder": "root"
+  },
+  {
+    "path": "uv.lock",
+    "abs_path": "/home/user/graphrag/uv.lock",
+    "size": 675737,
+    "mtime": 1763210599.4923656,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": ".gitignore",
+    "abs_path": "/home/user/graphrag/.gitignore",
+    "size": 575,
+    "mtime": 1763210599.1113644,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "CODEOWNERS",
+    "abs_path": "/home/user/graphrag/CODEOWNERS",
+    "size": 282,
+    "mtime": 1763210599.1363645,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "cspell.config.yaml",
+    "abs_path": "/home/user/graphrag/cspell.config.yaml",
+    "size": 649,
+    "mtime": 1763210599.1383646,
+    "is_binary": true,
+    "folder": "root"
+  },
+  {
+    "path": "LICENSE",
+    "abs_path": "/home/user/graphrag/LICENSE",
+    "size": 1141,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "generate_docs.py",
+    "abs_path": "/home/user/graphrag/generate_docs.py",
+    "size": 5833,
+    "mtime": 1763210695.2496607,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "generate_docs_full.py",
+    "abs_path": "/home/user/graphrag/generate_docs_full.py",
+    "size": 23004,
+    "mtime": 1763210801.777989,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "abs_path": "/home/user/graphrag/CONTRIBUTING.md",
+    "size": 4723,
+    "mtime": 1763210599.1363645,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "RAI_TRANSPARENCY.md",
+    "abs_path": "/home/user/graphrag/RAI_TRANSPARENCY.md",
+    "size": 5114,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": ".gitattributes",
+    "abs_path": "/home/user/graphrag/.gitattributes",
+    "size": 207,
+    "mtime": 1763210599.1073644,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "pyproject.toml",
+    "abs_path": "/home/user/graphrag/pyproject.toml",
+    "size": 7692,
+    "mtime": 1763210599.3563652,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "SECURITY.md",
+    "abs_path": "/home/user/graphrag/SECURITY.md",
+    "size": 2687,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": "breaking-changes.md",
+    "abs_path": "/home/user/graphrag/breaking-changes.md",
+    "size": 6242,
+    "mtime": 1763210599.1373646,
+    "is_binary": false,
+    "folder": "root"
+  },
+  {
+    "path": ".vscode/extensions.json",
+    "abs_path": "/home/user/graphrag/.vscode/extensions.json",
+    "size": 283,
+    "mtime": 1763210599.1353645,
+    "is_binary": true,
+    "folder": ".vscode"
+  },
+  {
+    "path": ".vscode/launch.json",
+    "abs_path": "/home/user/graphrag/.vscode/launch.json",
+    "size": 1664,
+    "mtime": 1763210599.1353645,
+    "is_binary": true,
+    "folder": ".vscode"
+  },
+  {
+    "path": ".vscode/settings.json",
+    "abs_path": "/home/user/graphrag/.vscode/settings.json",
+    "size": 578,
+    "mtime": 1763210599.1363645,
+    "is_binary": true,
+    "folder": ".vscode"
+  },
+  {
+    "path": "graphrag/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/__init__.py",
+    "size": 106,
+    "mtime": 1763210599.2253647,
+    "is_binary": false,
+    "folder": "graphrag"
+  },
+  {
+    "path": "graphrag/__main__.py",
+    "abs_path": "/home/user/graphrag/graphrag/__main__.py",
+    "size": 168,
+    "mtime": 1763210599.2263649,
+    "is_binary": false,
+    "folder": "graphrag"
+  },
+  {
+    "path": "graphrag/py.typed",
+    "abs_path": "/home/user/graphrag/graphrag/py.typed",
+    "size": 112,
+    "mtime": 1763210599.323365,
+    "is_binary": false,
+    "folder": "graphrag"
+  },
+  {
+    "path": "graphrag/prompts/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/__init__.py",
+    "size": 121,
+    "mtime": 1763210599.318365,
+    "is_binary": false,
+    "folder": "graphrag/prompts"
+  },
+  {
+    "path": "graphrag/prompts/query/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/__init__.py",
+    "size": 118,
+    "mtime": 1763210599.3203652,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/basic_search_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/basic_search_system_prompt.py",
+    "size": 2907,
+    "mtime": 1763210599.3203652,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/drift_search_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/drift_search_system_prompt.py",
+    "size": 8163,
+    "mtime": 1763210599.321365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/global_search_knowledge_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/global_search_knowledge_system_prompt.py",
+    "size": 403,
+    "mtime": 1763210599.321365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/global_search_map_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/global_search_map_system_prompt.py",
+    "size": 4116,
+    "mtime": 1763210599.321365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/question_gen_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/question_gen_system_prompt.py",
+    "size": 939,
+    "mtime": 1763210599.323365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/local_search_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/local_search_system_prompt.py",
+    "size": 2701,
+    "mtime": 1763210599.322365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/query/global_search_reduce_system_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/query/global_search_reduce_system_prompt.py",
+    "size": 3956,
+    "mtime": 1763210599.322365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/query"
+  },
+  {
+    "path": "graphrag/prompts/index/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/__init__.py",
+    "size": 121,
+    "mtime": 1763210599.318365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/prompts/index/community_report.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/community_report.py",
+    "size": 8982,
+    "mtime": 1763210599.319365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/prompts/index/extract_claims.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/extract_claims.py",
+    "size": 5531,
+    "mtime": 1763210599.319365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/prompts/index/summarize_descriptions.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/summarize_descriptions.py",
+    "size": 882,
+    "mtime": 1763210599.3203652,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/prompts/index/community_report_text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/community_report_text_units.py",
+    "size": 7971,
+    "mtime": 1763210599.319365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/prompts/index/extract_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompts/index/extract_graph.py",
+    "size": 8938,
+    "mtime": 1763210599.319365,
+    "is_binary": false,
+    "folder": "graphrag/prompts/index"
+  },
+  {
+    "path": "graphrag/tokenizer/get_tokenizer.py",
+    "abs_path": "/home/user/graphrag/graphrag/tokenizer/get_tokenizer.py",
+    "size": 1677,
+    "mtime": 1763210599.3523653,
+    "is_binary": false,
+    "folder": "graphrag/tokenizer"
+  },
+  {
+    "path": "graphrag/tokenizer/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/tokenizer/__init__.py",
+    "size": 104,
+    "mtime": 1763210599.3523653,
+    "is_binary": false,
+    "folder": "graphrag/tokenizer"
+  },
+  {
+    "path": "graphrag/tokenizer/litellm_tokenizer.py",
+    "abs_path": "/home/user/graphrag/graphrag/tokenizer/litellm_tokenizer.py",
+    "size": 1238,
+    "mtime": 1763210599.3533652,
+    "is_binary": false,
+    "folder": "graphrag/tokenizer"
+  },
+  {
+    "path": "graphrag/tokenizer/tokenizer.py",
+    "abs_path": "/home/user/graphrag/graphrag/tokenizer/tokenizer.py",
+    "size": 1387,
+    "mtime": 1763210599.3533652,
+    "is_binary": false,
+    "folder": "graphrag/tokenizer"
+  },
+  {
+    "path": "graphrag/tokenizer/tiktoken_tokenizer.py",
+    "abs_path": "/home/user/graphrag/graphrag/tokenizer/tiktoken_tokenizer.py",
+    "size": 1211,
+    "mtime": 1763210599.3533652,
+    "is_binary": false,
+    "folder": "graphrag/tokenizer"
+  },
+  {
+    "path": "graphrag/query/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/__init__.py",
+    "size": 115,
+    "mtime": 1763210599.3243651,
+    "is_binary": false,
+    "folder": "graphrag/query"
+  },
+  {
+    "path": "graphrag/query/indexer_adapters.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/indexer_adapters.py",
+    "size": 8374,
+    "mtime": 1763210599.3303652,
+    "is_binary": false,
+    "folder": "graphrag/query"
+  },
+  {
+    "path": "graphrag/query/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/factory.py",
+    "size": 11510,
+    "mtime": 1763210599.329365,
+    "is_binary": false,
+    "folder": "graphrag/query"
+  },
+  {
+    "path": "graphrag/query/context_builder/rate_relevancy.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/rate_relevancy.py",
+    "size": 2872,
+    "mtime": 1763210599.329365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/__init__.py",
+    "size": 169,
+    "mtime": 1763210599.325365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/builders.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/builders.py",
+    "size": 1915,
+    "mtime": 1763210599.325365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/rate_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/rate_prompt.py",
+    "size": 868,
+    "mtime": 1763210599.328365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/community_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/community_context.py",
+    "size": 9391,
+    "mtime": 1763210599.326365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/conversation_history.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/conversation_history.py",
+    "size": 7057,
+    "mtime": 1763210599.326365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/entity_extraction.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/entity_extraction.py",
+    "size": 4336,
+    "mtime": 1763210599.3273652,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/local_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/local_context.py",
+    "size": 13296,
+    "mtime": 1763210599.3273652,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/source_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/source_context.py",
+    "size": 3298,
+    "mtime": 1763210599.329365,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/context_builder/dynamic_community_selection.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/context_builder/dynamic_community_selection.py",
+    "size": 6657,
+    "mtime": 1763210599.3273652,
+    "is_binary": false,
+    "folder": "graphrag/query/context_builder"
+  },
+  {
+    "path": "graphrag/query/llm/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/llm/__init__.py",
+    "size": 113,
+    "mtime": 1763210599.3363652,
+    "is_binary": false,
+    "folder": "graphrag/query/llm"
+  },
+  {
+    "path": "graphrag/query/llm/text_utils.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/llm/text_utils.py",
+    "size": 3221,
+    "mtime": 1763210599.3373652,
+    "is_binary": false,
+    "folder": "graphrag/query/llm"
+  },
+  {
+    "path": "graphrag/query/question_gen/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/question_gen/__init__.py",
+    "size": 112,
+    "mtime": 1763210599.3373652,
+    "is_binary": false,
+    "folder": "graphrag/query/question_gen"
+  },
+  {
+    "path": "graphrag/query/question_gen/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/question_gen/base.py",
+    "size": 1881,
+    "mtime": 1763210599.338365,
+    "is_binary": false,
+    "folder": "graphrag/query/question_gen"
+  },
+  {
+    "path": "graphrag/query/question_gen/local_gen.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/question_gen/local_gen.py",
+    "size": 7635,
+    "mtime": 1763210599.338365,
+    "is_binary": false,
+    "folder": "graphrag/query/question_gen"
+  },
+  {
+    "path": "graphrag/query/input/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/__init__.py",
+    "size": 115,
+    "mtime": 1763210599.331365,
+    "is_binary": false,
+    "folder": "graphrag/query/input"
+  },
+  {
+    "path": "graphrag/query/input/loaders/utils.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/loaders/utils.py",
+    "size": 6165,
+    "mtime": 1763210599.3333652,
+    "is_binary": false,
+    "folder": "graphrag/query/input/loaders"
+  },
+  {
+    "path": "graphrag/query/input/loaders/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/loaders/__init__.py",
+    "size": 122,
+    "mtime": 1763210599.332365,
+    "is_binary": false,
+    "folder": "graphrag/query/input/loaders"
+  },
+  {
+    "path": "graphrag/query/input/loaders/dfs.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/loaders/dfs.py",
+    "size": 9374,
+    "mtime": 1763210599.332365,
+    "is_binary": false,
+    "folder": "graphrag/query/input/loaders"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/text_units.py",
+    "size": 1727,
+    "mtime": 1763210599.3363652,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/community_reports.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/community_reports.py",
+    "size": 2504,
+    "mtime": 1763210599.3343651,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/entities.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/entities.py",
+    "size": 3083,
+    "mtime": 1763210599.335365,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/__init__.py",
+    "size": 124,
+    "mtime": 1763210599.3333652,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/relationships.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/relationships.py",
+    "size": 5125,
+    "mtime": 1763210599.335365,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/input/retrieval/covariates.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/input/retrieval/covariates.py",
+    "size": 1747,
+    "mtime": 1763210599.3343651,
+    "is_binary": false,
+    "folder": "graphrag/query/input/retrieval"
+  },
+  {
+    "path": "graphrag/query/structured_search/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/__init__.py",
+    "size": 111,
+    "mtime": 1763210599.3393652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/base.py",
+    "size": 2806,
+    "mtime": 1763210599.3403652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/drift_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/drift_context.py",
+    "size": 8125,
+    "mtime": 1763210599.3433652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/search.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/search.py",
+    "size": 17016,
+    "mtime": 1763210599.3443651,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/__init__.py",
+    "size": 104,
+    "mtime": 1763210599.342365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/state.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/state.py",
+    "size": 5320,
+    "mtime": 1763210599.345365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/primer.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/primer.py",
+    "size": 7134,
+    "mtime": 1763210599.3443651,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/drift_search/action.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/drift_search/action.py",
+    "size": 7786,
+    "mtime": 1763210599.3433652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/drift_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/local_search/mixed_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/local_search/mixed_context.py",
+    "size": 21556,
+    "mtime": 1763210599.348365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/local_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/local_search/search.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/local_search/search.py",
+    "size": 6218,
+    "mtime": 1763210599.3493652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/local_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/local_search/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/local_search/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.348365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/local_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/basic_search/search.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/basic_search/search.py",
+    "size": 6074,
+    "mtime": 1763210599.341365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/basic_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/basic_search/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/basic_search/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.3403652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/basic_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/basic_search/basic_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/basic_search/basic_context.py",
+    "size": 3954,
+    "mtime": 1763210599.341365,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/basic_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/global_search/search.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/global_search/search.py",
+    "size": 19518,
+    "mtime": 1763210599.3473651,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/global_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/global_search/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/global_search/__init__.py",
+    "size": 105,
+    "mtime": 1763210599.3463652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/global_search"
+  },
+  {
+    "path": "graphrag/query/structured_search/global_search/community_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/query/structured_search/global_search/community_context.py",
+    "size": 5901,
+    "mtime": 1763210599.3463652,
+    "is_binary": false,
+    "folder": "graphrag/query/structured_search/global_search"
+  },
+  {
+    "path": "graphrag/api/index.py",
+    "abs_path": "/home/user/graphrag/graphrag/api/index.py",
+    "size": 3707,
+    "mtime": 1763210599.2263649,
+    "is_binary": false,
+    "folder": "graphrag/api"
+  },
+  {
+    "path": "graphrag/api/query.py",
+    "abs_path": "/home/user/graphrag/graphrag/api/query.py",
+    "size": 48043,
+    "mtime": 1763210599.2273648,
+    "is_binary": false,
+    "folder": "graphrag/api"
+  },
+  {
+    "path": "graphrag/api/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/api/__init__.py",
+    "size": 1242,
+    "mtime": 1763210599.2263649,
+    "is_binary": false,
+    "folder": "graphrag/api"
+  },
+  {
+    "path": "graphrag/api/prompt_tune.py",
+    "abs_path": "/home/user/graphrag/graphrag/api/prompt_tune.py",
+    "size": 7575,
+    "mtime": 1763210599.2273648,
+    "is_binary": false,
+    "folder": "graphrag/api"
+  },
+  {
+    "path": "graphrag/factory/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/factory/__init__.py",
+    "size": 100,
+    "mtime": 1763210599.2433648,
+    "is_binary": false,
+    "folder": "graphrag/factory"
+  },
+  {
+    "path": "graphrag/factory/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/factory/factory.py",
+    "size": 2063,
+    "mtime": 1763210599.2433648,
+    "is_binary": false,
+    "folder": "graphrag/factory"
+  },
+  {
+    "path": "graphrag/cache/json_pipeline_cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/json_pipeline_cache.py",
+    "size": 2099,
+    "mtime": 1763210599.2283647,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/cache/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/__init__.py",
+    "size": 128,
+    "mtime": 1763210599.2273648,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/cache/memory_pipeline_cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/memory_pipeline_cache.py",
+    "size": 2172,
+    "mtime": 1763210599.2283647,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/cache/pipeline_cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/pipeline_cache.py",
+    "size": 1713,
+    "mtime": 1763210599.2283647,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/cache/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/factory.py",
+    "size": 4046,
+    "mtime": 1763210599.2283647,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/cache/noop_pipeline_cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/cache/noop_pipeline_cache.py",
+    "size": 1707,
+    "mtime": 1763210599.2283647,
+    "is_binary": false,
+    "folder": "graphrag/cache"
+  },
+  {
+    "path": "graphrag/config/defaults.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/defaults.py",
+    "size": 14314,
+    "mtime": 1763210599.232365,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.232365,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/errors.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/errors.py",
+    "size": 1733,
+    "mtime": 1763210599.2333648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/read_dotenv.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/read_dotenv.py",
+    "size": 696,
+    "mtime": 1763210599.2403648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/create_graphrag_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/create_graphrag_config.py",
+    "size": 1248,
+    "mtime": 1763210599.232365,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/load_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/load_config.py",
+    "size": 5594,
+    "mtime": 1763210599.2343647,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/environment_reader.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/environment_reader.py",
+    "size": 4355,
+    "mtime": 1763210599.2333648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/get_embedding_settings.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/get_embedding_settings.py",
+    "size": 1389,
+    "mtime": 1763210599.2333648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/enums.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/enums.py",
+    "size": 4388,
+    "mtime": 1763210599.2333648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/embeddings.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/embeddings.py",
+    "size": 1776,
+    "mtime": 1763210599.2333648,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/init_content.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/init_content.py",
+    "size": 6615,
+    "mtime": 1763210599.2343647,
+    "is_binary": false,
+    "folder": "graphrag/config"
+  },
+  {
+    "path": "graphrag/config/models/text_embedding_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/text_embedding_config.py",
+    "size": 1919,
+    "mtime": 1763210599.2393649,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/chunking_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/chunking_config.py",
+    "size": 1470,
+    "mtime": 1763210599.235365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/drift_search_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/drift_search_config.py",
+    "size": 4888,
+    "mtime": 1763210599.2363648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/graph_rag_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/graph_rag_config.py",
+    "size": 17183,
+    "mtime": 1763210599.2373648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/extract_graph_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/extract_graph_config.py",
+    "size": 1958,
+    "mtime": 1763210599.2363648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/local_search_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/local_search_config.py",
+    "size": 1854,
+    "mtime": 1763210599.238365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/__init__.py",
+    "size": 132,
+    "mtime": 1763210599.2343647,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/global_search_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/global_search_config.py",
+    "size": 2891,
+    "mtime": 1763210599.2373648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/snapshots_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/snapshots_config.py",
+    "size": 916,
+    "mtime": 1763210599.238365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/community_reports_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/community_reports_config.py",
+    "size": 2527,
+    "mtime": 1763210599.235365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/extract_graph_nlp_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/extract_graph_nlp_config.py",
+    "size": 3320,
+    "mtime": 1763210599.2363648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/vector_store_schema_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/vector_store_schema_config.py",
+    "size": 1759,
+    "mtime": 1763210599.2403648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/extract_claims_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/extract_claims_config.py",
+    "size": 1949,
+    "mtime": 1763210599.2363648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/cluster_graph_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/cluster_graph_config.py",
+    "size": 825,
+    "mtime": 1763210599.235365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/umap_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/umap_config.py",
+    "size": 470,
+    "mtime": 1763210599.2393649,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/storage_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/storage_config.py",
+    "size": 1910,
+    "mtime": 1763210599.2393649,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/basic_search_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/basic_search_config.py",
+    "size": 1162,
+    "mtime": 1763210599.235365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/summarize_descriptions_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/summarize_descriptions_config.py",
+    "size": 2102,
+    "mtime": 1763210599.2393649,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/cache_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/cache_config.py",
+    "size": 1367,
+    "mtime": 1763210599.235365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/input_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/input_config.py",
+    "size": 1833,
+    "mtime": 1763210599.2373648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/reporting_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/reporting_config.py",
+    "size": 1238,
+    "mtime": 1763210599.238365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/language_model_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/language_model_config.py",
+    "size": 15465,
+    "mtime": 1763210599.2373648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/vector_store_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/vector_store_config.py",
+    "size": 4423,
+    "mtime": 1763210599.2393649,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/prune_graph_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/prune_graph_config.py",
+    "size": 1600,
+    "mtime": 1763210599.238365,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/config/models/embed_graph_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/config/models/embed_graph_config.py",
+    "size": 1576,
+    "mtime": 1763210599.2363648,
+    "is_binary": false,
+    "folder": "graphrag/config/models"
+  },
+  {
+    "path": "graphrag/callbacks/noop_query_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/noop_query_callbacks.py",
+    "size": 1099,
+    "mtime": 1763210599.2293649,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/workflow_callbacks_manager.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/workflow_callbacks_manager.py",
+    "size": 2055,
+    "mtime": 1763210599.2303648,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/query_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/query_callbacks.py",
+    "size": 1094,
+    "mtime": 1763210599.2303648,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/noop_workflow_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/noop_workflow_callbacks.py",
+    "size": 1094,
+    "mtime": 1763210599.2303648,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/__init__.py",
+    "size": 131,
+    "mtime": 1763210599.2293649,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/llm_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/llm_callbacks.py",
+    "size": 312,
+    "mtime": 1763210599.2293649,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/workflow_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/workflow_callbacks.py",
+    "size": 1243,
+    "mtime": 1763210599.2303648,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/callbacks/console_workflow_callbacks.py",
+    "abs_path": "/home/user/graphrag/graphrag/callbacks/console_workflow_callbacks.py",
+    "size": 1759,
+    "mtime": 1763210599.2293649,
+    "is_binary": false,
+    "folder": "graphrag/callbacks"
+  },
+  {
+    "path": "graphrag/storage/pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/pipeline_storage.py",
+    "size": 2811,
+    "mtime": 1763210599.3523653,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/blob_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/blob_pipeline_storage.py",
+    "size": 13518,
+    "mtime": 1763210599.3503652,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/memory_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/memory_pipeline_storage.py",
+    "size": 2167,
+    "mtime": 1763210599.3523653,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/__init__.py",
+    "size": 110,
+    "mtime": 1763210599.3503652,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/cosmosdb_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/cosmosdb_pipeline_storage.py",
+    "size": 14817,
+    "mtime": 1763210599.351365,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/file_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/file_pipeline_storage.py",
+    "size": 5820,
+    "mtime": 1763210599.351365,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/storage/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/storage/factory.py",
+    "size": 2818,
+    "mtime": 1763210599.351365,
+    "is_binary": false,
+    "folder": "graphrag/storage"
+  },
+  {
+    "path": "graphrag/data_model/document.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/document.py",
+    "size": 1403,
+    "mtime": 1763210599.2413647,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.2403648,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/entity.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/entity.py",
+    "size": 2455,
+    "mtime": 1763210599.2413647,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/types.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/types.py",
+    "size": 214,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/community_report.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/community_report.py",
+    "size": 2083,
+    "mtime": 1763210599.2413647,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/covariate.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/covariate.py",
+    "size": 1579,
+    "mtime": 1763210599.2413647,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/community.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/community.py",
+    "size": 2566,
+    "mtime": 1763210599.2413647,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/text_unit.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/text_unit.py",
+    "size": 2059,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/schemas.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/schemas.py",
+    "size": 3016,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/identified.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/identified.py",
+    "size": 449,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/named.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/named.py",
+    "size": 361,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/data_model/relationship.py",
+    "abs_path": "/home/user/graphrag/graphrag/data_model/relationship.py",
+    "size": 2226,
+    "mtime": 1763210599.242365,
+    "is_binary": false,
+    "folder": "graphrag/data_model"
+  },
+  {
+    "path": "graphrag/vector_stores/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/__init__.py",
+    "size": 135,
+    "mtime": 1763210599.3553653,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/vector_stores/cosmosdb.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/cosmosdb.py",
+    "size": 11301,
+    "mtime": 1763210599.3563652,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/vector_stores/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/base.py",
+    "size": 2856,
+    "mtime": 1763210599.3553653,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/vector_stores/lancedb.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/lancedb.py",
+    "size": 6799,
+    "mtime": 1763210599.3563652,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/vector_stores/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/factory.py",
+    "size": 3195,
+    "mtime": 1763210599.3563652,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/vector_stores/azure_ai_search.py",
+    "abs_path": "/home/user/graphrag/graphrag/vector_stores/azure_ai_search.py",
+    "size": 8106,
+    "mtime": 1763210599.3553653,
+    "is_binary": false,
+    "folder": "graphrag/vector_stores"
+  },
+  {
+    "path": "graphrag/logger/progress.py",
+    "abs_path": "/home/user/graphrag/graphrag/logger/progress.py",
+    "size": 2712,
+    "mtime": 1763210599.304365,
+    "is_binary": false,
+    "folder": "graphrag/logger"
+  },
+  {
+    "path": "graphrag/logger/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/logger/__init__.py",
+    "size": 122,
+    "mtime": 1763210599.302365,
+    "is_binary": false,
+    "folder": "graphrag/logger"
+  },
+  {
+    "path": "graphrag/logger/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/logger/factory.py",
+    "size": 3657,
+    "mtime": 1763210599.303365,
+    "is_binary": false,
+    "folder": "graphrag/logger"
+  },
+  {
+    "path": "graphrag/logger/blob_workflow_logger.py",
+    "abs_path": "/home/user/graphrag/graphrag/logger/blob_workflow_logger.py",
+    "size": 4467,
+    "mtime": 1763210599.303365,
+    "is_binary": false,
+    "folder": "graphrag/logger"
+  },
+  {
+    "path": "graphrag/logger/standard_logging.py",
+    "abs_path": "/home/user/graphrag/graphrag/logger/standard_logging.py",
+    "size": 2734,
+    "mtime": 1763210599.304365,
+    "is_binary": false,
+    "folder": "graphrag/logger"
+  },
+  {
+    "path": "graphrag/prompt_tune/defaults.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/defaults.py",
+    "size": 598,
+    "mtime": 1763210599.305365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune"
+  },
+  {
+    "path": "graphrag/prompt_tune/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/__init__.py",
+    "size": 116,
+    "mtime": 1763210599.305365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune"
+  },
+  {
+    "path": "graphrag/prompt_tune/types.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/types.py",
+    "size": 407,
+    "mtime": 1763210599.3173652,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune"
+  },
+  {
+    "path": "graphrag/prompt_tune/template/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/template/__init__.py",
+    "size": 185,
+    "mtime": 1763210599.316365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/template"
+  },
+  {
+    "path": "graphrag/prompt_tune/template/entity_summarization.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/template/entity_summarization.py",
+    "size": 1070,
+    "mtime": 1763210599.3173652,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/template"
+  },
+  {
+    "path": "graphrag/prompt_tune/template/community_report_summarization.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/template/community_report_summarization.py",
+    "size": 6201,
+    "mtime": 1763210599.316365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/template"
+  },
+  {
+    "path": "graphrag/prompt_tune/template/extract_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/template/extract_graph.py",
+    "size": 6366,
+    "mtime": 1763210599.3173652,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/template"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/language.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/language.py",
+    "size": 842,
+    "mtime": 1763210599.310365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/entity_summarization_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/entity_summarization_prompt.py",
+    "size": 1176,
+    "mtime": 1763210599.309365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/__init__.py",
+    "size": 110,
+    "mtime": 1763210599.306365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/persona.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/persona.py",
+    "size": 942,
+    "mtime": 1763210599.310365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/entity_types.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/entity_types.py",
+    "size": 1742,
+    "mtime": 1763210599.309365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/community_report_rating.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/community_report_rating.py",
+    "size": 1155,
+    "mtime": 1763210599.307365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/community_report_summarization.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/community_report_summarization.py",
+    "size": 1655,
+    "mtime": 1763210599.307365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/entity_relationship.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/entity_relationship.py",
+    "size": 1980,
+    "mtime": 1763210599.308365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/extract_graph_prompt.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/extract_graph_prompt.py",
+    "size": 3552,
+    "mtime": 1763210599.309365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/community_reporter_role.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/community_reporter_role.py",
+    "size": 1149,
+    "mtime": 1763210599.307365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/generator/domain.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/generator/domain.py",
+    "size": 856,
+    "mtime": 1763210599.308365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/generator"
+  },
+  {
+    "path": "graphrag/prompt_tune/loader/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/loader/__init__.py",
+    "size": 127,
+    "mtime": 1763210599.3113651,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/loader"
+  },
+  {
+    "path": "graphrag/prompt_tune/loader/input.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/loader/input.py",
+    "size": 3889,
+    "mtime": 1763210599.3113651,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/loader"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/language.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/language.py",
+    "size": 501,
+    "mtime": 1763210599.315365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/__init__.py",
+    "size": 158,
+    "mtime": 1763210599.312365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/persona.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/persona.py",
+    "size": 618,
+    "mtime": 1763210599.315365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/entity_types.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/entity_types.py",
+    "size": 5378,
+    "mtime": 1763210599.3143651,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/community_report_rating.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/community_report_rating.py",
+    "size": 6473,
+    "mtime": 1763210599.313365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/entity_relationship.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/entity_relationship.py",
+    "size": 25170,
+    "mtime": 1763210599.3143651,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/community_reporter_role.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/community_reporter_role.py",
+    "size": 1001,
+    "mtime": 1763210599.313365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/prompt_tune/prompt/domain.py",
+    "abs_path": "/home/user/graphrag/graphrag/prompt_tune/prompt/domain.py",
+    "size": 492,
+    "mtime": 1763210599.313365,
+    "is_binary": false,
+    "folder": "graphrag/prompt_tune/prompt"
+  },
+  {
+    "path": "graphrag/utils/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/utils/__init__.py",
+    "size": 125,
+    "mtime": 1763210599.3533652,
+    "is_binary": false,
+    "folder": "graphrag/utils"
+  },
+  {
+    "path": "graphrag/utils/cli.py",
+    "abs_path": "/home/user/graphrag/graphrag/utils/cli.py",
+    "size": 1493,
+    "mtime": 1763210599.354365,
+    "is_binary": false,
+    "folder": "graphrag/utils"
+  },
+  {
+    "path": "graphrag/utils/api.py",
+    "abs_path": "/home/user/graphrag/graphrag/utils/api.py",
+    "size": 10321,
+    "mtime": 1763210599.354365,
+    "is_binary": false,
+    "folder": "graphrag/utils"
+  },
+  {
+    "path": "graphrag/utils/storage.py",
+    "abs_path": "/home/user/graphrag/graphrag/utils/storage.py",
+    "size": 1400,
+    "mtime": 1763210599.354365,
+    "is_binary": false,
+    "folder": "graphrag/utils"
+  },
+  {
+    "path": "graphrag/language_model/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/__init__.py",
+    "size": 198,
+    "mtime": 1763210599.284365,
+    "is_binary": false,
+    "folder": "graphrag/language_model"
+  },
+  {
+    "path": "graphrag/language_model/manager.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/manager.py",
+    "size": 5563,
+    "mtime": 1763210599.286365,
+    "is_binary": false,
+    "folder": "graphrag/language_model"
+  },
+  {
+    "path": "graphrag/language_model/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/factory.py",
+    "size": 4301,
+    "mtime": 1763210599.286365,
+    "is_binary": false,
+    "folder": "graphrag/language_model"
+  },
+  {
+    "path": "graphrag/language_model/protocol/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/protocol/__init__.py",
+    "size": 120,
+    "mtime": 1763210599.287365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/protocol"
+  },
+  {
+    "path": "graphrag/language_model/protocol/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/protocol/base.py",
+    "size": 5013,
+    "mtime": 1763210599.287365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/protocol"
+  },
+  {
+    "path": "graphrag/language_model/cache/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/cache/__init__.py",
+    "size": 132,
+    "mtime": 1763210599.2853649,
+    "is_binary": false,
+    "folder": "graphrag/language_model/cache"
+  },
+  {
+    "path": "graphrag/language_model/cache/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/cache/base.py",
+    "size": 858,
+    "mtime": 1763210599.2853649,
+    "is_binary": false,
+    "folder": "graphrag/language_model/cache"
+  },
+  {
+    "path": "graphrag/language_model/providers/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/__init__.py",
+    "size": 108,
+    "mtime": 1763210599.287365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/embedding_model.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/embedding_model.py",
+    "size": 8876,
+    "mtime": 1763210599.291365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/__init__.py",
+    "size": 178,
+    "mtime": 1763210599.290365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/types.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/types.py",
+    "size": 7622,
+    "mtime": 1763210599.300365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/chat_model.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/chat_model.py",
+    "size": 14571,
+    "mtime": 1763210599.290365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/get_cache_key.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/get_cache_key.py",
+    "size": 4401,
+    "mtime": 1763210599.291365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/request_wrappers/with_retries.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_retries.py",
+    "size": 1692,
+    "mtime": 1763210599.293365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/request_wrappers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/request_wrappers/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/request_wrappers/__init__.py",
+    "size": 132,
+    "mtime": 1763210599.292365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/request_wrappers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/request_wrappers/with_logging.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_logging.py",
+    "size": 1610,
+    "mtime": 1763210599.292365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/request_wrappers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/request_wrappers/with_cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_cache.py",
+    "size": 4054,
+    "mtime": 1763210599.292365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/request_wrappers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py",
+    "size": 3335,
+    "mtime": 1763210599.293365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/request_wrappers"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/__init__.py",
+    "size": 102,
+    "mtime": 1763210599.294365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py",
+    "size": 5135,
+    "mtime": 1763210599.295365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/rate_limiter"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/rate_limiter/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/__init__.py",
+    "size": 106,
+    "mtime": 1763210599.294365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/rate_limiter"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter_factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter_factory.py",
+    "size": 674,
+    "mtime": 1763210599.295365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/rate_limiter"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py",
+    "size": 897,
+    "mtime": 1763210599.295365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/rate_limiter"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/__init__.py",
+    "size": 108,
+    "mtime": 1763210599.296365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/exponential_retry.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/exponential_retry.py",
+    "size": 2957,
+    "mtime": 1763210599.297365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/retry.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/retry.py",
+    "size": 968,
+    "mtime": 1763210599.299365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/random_wait_retry.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/random_wait_retry.py",
+    "size": 2809,
+    "mtime": 1763210599.298365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/retry_factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/retry_factory.py",
+    "size": 571,
+    "mtime": 1763210599.299365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/incremental_wait_retry.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/incremental_wait_retry.py",
+    "size": 2861,
+    "mtime": 1763210599.297365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/litellm/services/retry/native_wait_retry.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/litellm/services/retry/native_wait_retry.py",
+    "size": 2258,
+    "mtime": 1763210599.298365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/litellm/services/retry"
+  },
+  {
+    "path": "graphrag/language_model/providers/fnllm/utils.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/fnllm/utils.py",
+    "size": 5654,
+    "mtime": 1763210599.289365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/fnllm"
+  },
+  {
+    "path": "graphrag/language_model/providers/fnllm/events.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/fnllm/events.py",
+    "size": 680,
+    "mtime": 1763210599.289365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/fnllm"
+  },
+  {
+    "path": "graphrag/language_model/providers/fnllm/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/fnllm/__init__.py",
+    "size": 107,
+    "mtime": 1763210599.288365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/fnllm"
+  },
+  {
+    "path": "graphrag/language_model/providers/fnllm/cache.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/fnllm/cache.py",
+    "size": 1277,
+    "mtime": 1763210599.288365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/fnllm"
+  },
+  {
+    "path": "graphrag/language_model/providers/fnllm/models.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/providers/fnllm/models.py",
+    "size": 14028,
+    "mtime": 1763210599.289365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/providers/fnllm"
+  },
+  {
+    "path": "graphrag/language_model/events/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/events/__init__.py",
+    "size": 113,
+    "mtime": 1763210599.286365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/events"
+  },
+  {
+    "path": "graphrag/language_model/events/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/events/base.py",
+    "size": 455,
+    "mtime": 1763210599.286365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/events"
+  },
+  {
+    "path": "graphrag/language_model/response/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/response/__init__.py",
+    "size": 132,
+    "mtime": 1763210599.301365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/response"
+  },
+  {
+    "path": "graphrag/language_model/response/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/response/base.py",
+    "size": 2023,
+    "mtime": 1763210599.301365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/response"
+  },
+  {
+    "path": "graphrag/language_model/response/base.pyi",
+    "abs_path": "/home/user/graphrag/graphrag/language_model/response/base.pyi",
+    "size": 1347,
+    "mtime": 1763210599.301365,
+    "is_binary": false,
+    "folder": "graphrag/language_model/response"
+  },
+  {
+    "path": "graphrag/index/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/__init__.py",
+    "size": 118,
+    "mtime": 1763210599.2433648,
+    "is_binary": false,
+    "folder": "graphrag/index"
+  },
+  {
+    "path": "graphrag/index/validate_config.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/validate_config.py",
+    "size": 2229,
+    "mtime": 1763210599.278365,
+    "is_binary": false,
+    "folder": "graphrag/index"
+  },
+  {
+    "path": "graphrag/index/operations/compute_degree.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/compute_degree.py",
+    "size": 440,
+    "mtime": 1763210599.251365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/snapshot_graphml.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/snapshot_graphml.py",
+    "size": 550,
+    "mtime": 1763210599.2623649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/__init__.py",
+    "size": 116,
+    "mtime": 1763210599.2463648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/finalize_entities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/finalize_entities.py",
+    "size": 1962,
+    "mtime": 1763210599.2603648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/cluster_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/cluster_graph.py",
+    "size": 2509,
+    "mtime": 1763210599.251365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/finalize_relationships.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/finalize_relationships.py",
+    "size": 1412,
+    "mtime": 1763210599.2603648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/finalize_community_reports.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/finalize_community_reports.py",
+    "size": 993,
+    "mtime": 1763210599.2593648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/graph_to_dataframes.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/graph_to_dataframes.py",
+    "size": 1313,
+    "mtime": 1763210599.2603648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/compute_edge_combined_degree.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/compute_edge_combined_degree.py",
+    "size": 1326,
+    "mtime": 1763210599.2523649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/prune_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/prune_graph.py",
+    "size": 2986,
+    "mtime": 1763210599.2623649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/create_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/create_graph.py",
+    "size": 640,
+    "mtime": 1763210599.2523649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations"
+  },
+  {
+    "path": "graphrag/index/operations/extract_covariates/claim_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_covariates/claim_extractor.py",
+    "size": 8892,
+    "mtime": 1763210599.2563648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_covariates"
+  },
+  {
+    "path": "graphrag/index/operations/extract_covariates/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_covariates/__init__.py",
+    "size": 138,
+    "mtime": 1763210599.2563648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_covariates"
+  },
+  {
+    "path": "graphrag/index/operations/extract_covariates/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_covariates/typing.py",
+    "size": 1235,
+    "mtime": 1763210599.257365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_covariates"
+  },
+  {
+    "path": "graphrag/index/operations/extract_covariates/extract_covariates.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_covariates/extract_covariates.py",
+    "size": 5095,
+    "mtime": 1763210599.257365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_covariates"
+  },
+  {
+    "path": "graphrag/index/operations/chunk_text/strategies.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/chunk_text/strategies.py",
+    "size": 1899,
+    "mtime": 1763210599.251365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/chunk_text"
+  },
+  {
+    "path": "graphrag/index/operations/chunk_text/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/chunk_text/__init__.py",
+    "size": 129,
+    "mtime": 1763210599.2503648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/chunk_text"
+  },
+  {
+    "path": "graphrag/index/operations/chunk_text/chunk_text.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/chunk_text/chunk_text.py",
+    "size": 4443,
+    "mtime": 1763210599.251365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/chunk_text"
+  },
+  {
+    "path": "graphrag/index/operations/chunk_text/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/chunk_text/typing.py",
+    "size": 740,
+    "mtime": 1763210599.251365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/chunk_text"
+  },
+  {
+    "path": "graphrag/index/operations/chunk_text/bootstrap.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/chunk_text/bootstrap.py",
+    "size": 890,
+    "mtime": 1763210599.2503648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/chunk_text"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/utils.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/utils.py",
+    "size": 499,
+    "mtime": 1763210599.267365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/explode_communities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/explode_communities.py",
+    "size": 665,
+    "mtime": 1763210599.2633648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/strategies.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/strategies.py",
+    "size": 2752,
+    "mtime": 1763210599.265365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/__init__.py",
+    "size": 117,
+    "mtime": 1763210599.2623649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/build_mixed_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/build_mixed_context.py",
+    "size": 2972,
+    "mtime": 1763210599.2633648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/summarize_communities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/summarize_communities.py",
+    "size": 4135,
+    "mtime": 1763210599.265365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/typing.py",
+    "size": 1401,
+    "mtime": 1763210599.267365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/community_reports_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/community_reports_extractor.py",
+    "size": 3503,
+    "mtime": 1763210599.2633648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/text_unit_context/prep_text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/prep_text_units.py",
+    "size": 1406,
+    "mtime": 1763210599.2663648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/text_unit_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/text_unit_context/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/__init__.py",
+    "size": 141,
+    "mtime": 1763210599.2663648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/text_unit_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py",
+    "size": 2810,
+    "mtime": 1763210599.267365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/text_unit_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py",
+    "size": 8592,
+    "mtime": 1763210599.2663648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/text_unit_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/graph_context/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/graph_context/__init__.py",
+    "size": 137,
+    "mtime": 1763210599.264365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/graph_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/graph_context/sort_context.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/graph_context/sort_context.py",
+    "size": 5829,
+    "mtime": 1763210599.265365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/graph_context"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_communities/graph_context/context_builder.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_communities/graph_context/context_builder.py",
+    "size": 12008,
+    "mtime": 1763210599.264365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_communities/graph_context"
+  },
+  {
+    "path": "graphrag/index/operations/extract_graph/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_graph/__init__.py",
+    "size": 138,
+    "mtime": 1763210599.257365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_graph"
+  },
+  {
+    "path": "graphrag/index/operations/extract_graph/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_graph/typing.py",
+    "size": 1237,
+    "mtime": 1763210599.2593648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_graph"
+  },
+  {
+    "path": "graphrag/index/operations/extract_graph/graph_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_graph/graph_extractor.py",
+    "size": 11536,
+    "mtime": 1763210599.258365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_graph"
+  },
+  {
+    "path": "graphrag/index/operations/extract_graph/graph_intelligence_strategy.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_graph/graph_intelligence_strategy.py",
+    "size": 3302,
+    "mtime": 1763210599.2593648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_graph"
+  },
+  {
+    "path": "graphrag/index/operations/extract_graph/extract_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/extract_graph/extract_graph.py",
+    "size": 3657,
+    "mtime": 1763210599.258365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/extract_graph"
+  },
+  {
+    "path": "graphrag/index/operations/embed_graph/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_graph/__init__.py",
+    "size": 130,
+    "mtime": 1763210599.2523649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_graph"
+  },
+  {
+    "path": "graphrag/index/operations/embed_graph/embed_node2vec.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_graph/embed_node2vec.py",
+    "size": 1116,
+    "mtime": 1763210599.2533648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_graph"
+  },
+  {
+    "path": "graphrag/index/operations/embed_graph/embed_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_graph/embed_graph.py",
+    "size": 1911,
+    "mtime": 1763210599.2533648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_graph"
+  },
+  {
+    "path": "graphrag/index/operations/embed_graph/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_graph/typing.py",
+    "size": 315,
+    "mtime": 1763210599.2533648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_graph"
+  },
+  {
+    "path": "graphrag/index/operations/layout_graph/umap.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/layout_graph/umap.py",
+    "size": 4311,
+    "mtime": 1763210599.261365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/layout_graph"
+  },
+  {
+    "path": "graphrag/index/operations/layout_graph/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/layout_graph/__init__.py",
+    "size": 131,
+    "mtime": 1763210599.2603648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/layout_graph"
+  },
+  {
+    "path": "graphrag/index/operations/layout_graph/zero.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/layout_graph/zero.py",
+    "size": 3060,
+    "mtime": 1763210599.261365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/layout_graph"
+  },
+  {
+    "path": "graphrag/index/operations/layout_graph/layout_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/layout_graph/layout_graph.py",
+    "size": 2351,
+    "mtime": 1763210599.261365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/layout_graph"
+  },
+  {
+    "path": "graphrag/index/operations/layout_graph/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/layout_graph/typing.py",
+    "size": 590,
+    "mtime": 1763210599.261365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/layout_graph"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_descriptions/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_descriptions/__init__.py",
+    "size": 128,
+    "mtime": 1763210599.268365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_descriptions"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_descriptions/summarize_descriptions.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_descriptions/summarize_descriptions.py",
+    "size": 3891,
+    "mtime": 1763210599.2693648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_descriptions"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_descriptions/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_descriptions/typing.py",
+    "size": 1072,
+    "mtime": 1763210599.2693648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_descriptions"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py",
+    "size": 2272,
+    "mtime": 1763210599.268365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_descriptions"
+  },
+  {
+    "path": "graphrag/index/operations/summarize_descriptions/description_summary_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/summarize_descriptions/description_summary_extractor.py",
+    "size": 4621,
+    "mtime": 1763210599.268365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/summarize_descriptions"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/embed_text.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/embed_text.py",
+    "size": 8233,
+    "mtime": 1763210599.254365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/__init__.py",
+    "size": 129,
+    "mtime": 1763210599.254365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/strategies/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/strategies/__init__.py",
+    "size": 135,
+    "mtime": 1763210599.255365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text/strategies"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/strategies/mock.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/strategies/mock.py",
+    "size": 1254,
+    "mtime": 1763210599.255365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text/strategies"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/strategies/typing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/strategies/typing.py",
+    "size": 650,
+    "mtime": 1763210599.255365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text/strategies"
+  },
+  {
+    "path": "graphrag/index/operations/embed_text/strategies/openai.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/embed_text/strategies/openai.py",
+    "size": 5678,
+    "mtime": 1763210599.255365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/embed_text/strategies"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/__init__.py",
+    "size": 129,
+    "mtime": 1763210599.2463648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/build_noun_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/build_noun_graph.py",
+    "size": 5198,
+    "mtime": 1763210599.2473648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/__init__.py",
+    "size": 112,
+    "mtime": 1763210599.2473648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py",
+    "size": 4527,
+    "mtime": 1763210599.2493649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/base.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/base.py",
+    "size": 1730,
+    "mtime": 1763210599.2473648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py",
+    "size": 969,
+    "mtime": 1763210599.2493649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py",
+    "size": 853,
+    "mtime": 1763210599.248365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/factory.py",
+    "size": 3488,
+    "mtime": 1763210599.248365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/stop_words.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/stop_words.py",
+    "size": 349,
+    "mtime": 1763210599.2493649,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py",
+    "size": 6245,
+    "mtime": 1763210599.2503648,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py",
+    "size": 7240,
+    "mtime": 1763210599.248365,
+    "is_binary": false,
+    "folder": "graphrag/index/operations/build_noun_graph/np_extractors"
+  },
+  {
+    "path": "graphrag/index/update/communities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/update/communities.py",
+    "size": 4887,
+    "mtime": 1763210599.274365,
+    "is_binary": false,
+    "folder": "graphrag/index/update"
+  },
+  {
+    "path": "graphrag/index/update/entities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/update/entities.py",
+    "size": 2410,
+    "mtime": 1763210599.274365,
+    "is_binary": false,
+    "folder": "graphrag/index/update"
+  },
+  {
+    "path": "graphrag/index/update/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/update/__init__.py",
+    "size": 129,
+    "mtime": 1763210599.274365,
+    "is_binary": false,
+    "folder": "graphrag/index/update"
+  },
+  {
+    "path": "graphrag/index/update/relationships.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/update/relationships.py",
+    "size": 2709,
+    "mtime": 1763210599.2753649,
+    "is_binary": false,
+    "folder": "graphrag/index/update"
+  },
+  {
+    "path": "graphrag/index/update/incremental_index.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/update/incremental_index.py",
+    "size": 2385,
+    "mtime": 1763210599.2753649,
+    "is_binary": false,
+    "folder": "graphrag/index/update"
+  },
+  {
+    "path": "graphrag/index/typing/context.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/context.py",
+    "size": 1235,
+    "mtime": 1763210599.2723649,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/stats.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/stats.py",
+    "size": 677,
+    "mtime": 1763210599.273365,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/error_handler.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/error_handler.py",
+    "size": 232,
+    "mtime": 1763210599.2723649,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/__init__.py",
+    "size": 111,
+    "mtime": 1763210599.2723649,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/state.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/state.py",
+    "size": 162,
+    "mtime": 1763210599.273365,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/pipeline_run_result.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/pipeline_run_result.py",
+    "size": 735,
+    "mtime": 1763210599.273365,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/pipeline.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/pipeline.py",
+    "size": 824,
+    "mtime": 1763210599.2723649,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/typing/workflow.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/typing/workflow.py",
+    "size": 990,
+    "mtime": 1763210599.273365,
+    "is_binary": false,
+    "folder": "graphrag/index/typing"
+  },
+  {
+    "path": "graphrag/index/text_splitting/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/text_splitting/__init__.py",
+    "size": 133,
+    "mtime": 1763210599.270365,
+    "is_binary": false,
+    "folder": "graphrag/index/text_splitting"
+  },
+  {
+    "path": "graphrag/index/text_splitting/text_splitting.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/text_splitting/text_splitting.py",
+    "size": 5968,
+    "mtime": 1763210599.271365,
+    "is_binary": false,
+    "folder": "graphrag/index/text_splitting"
+  },
+  {
+    "path": "graphrag/index/text_splitting/check_token_limit.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/text_splitting/check_token_limit.py",
+    "size": 433,
+    "mtime": 1763210599.271365,
+    "is_binary": false,
+    "folder": "graphrag/index/text_splitting"
+  },
+  {
+    "path": "graphrag/index/run/utils.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/run/utils.py",
+    "size": 2610,
+    "mtime": 1763210599.270365,
+    "is_binary": false,
+    "folder": "graphrag/index/run"
+  },
+  {
+    "path": "graphrag/index/run/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/run/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.2693648,
+    "is_binary": false,
+    "folder": "graphrag/index/run"
+  },
+  {
+    "path": "graphrag/index/run/run_pipeline.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/run/run_pipeline.py",
+    "size": 6196,
+    "mtime": 1763210599.270365,
+    "is_binary": false,
+    "folder": "graphrag/index/run"
+  },
+  {
+    "path": "graphrag/index/workflows/create_communities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_communities.py",
+    "size": 5571,
+    "mtime": 1763210599.279365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_text_units.py",
+    "size": 3107,
+    "mtime": 1763210599.284365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_final_documents.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_final_documents.py",
+    "size": 1188,
+    "mtime": 1763210599.283365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/generate_text_embeddings.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/generate_text_embeddings.py",
+    "size": 6727,
+    "mtime": 1763210599.281365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/create_final_documents.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_final_documents.py",
+    "size": 2325,
+    "mtime": 1763210599.279365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/create_final_text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_final_text_units.py",
+    "size": 3917,
+    "mtime": 1763210599.280365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_text_embeddings.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_text_embeddings.py",
+    "size": 2275,
+    "mtime": 1763210599.284365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/__init__.py",
+    "size": 3336,
+    "mtime": 1763210599.278365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/create_base_text_units.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_base_text_units.py",
+    "size": 5553,
+    "mtime": 1763210599.278365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/extract_graph_nlp.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/extract_graph_nlp.py",
+    "size": 2599,
+    "mtime": 1763210599.280365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/factory.py",
+    "size": 3014,
+    "mtime": 1763210599.281365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/create_community_reports.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_community_reports.py",
+    "size": 6195,
+    "mtime": 1763210599.279365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/create_community_reports_text.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/create_community_reports_text.py",
+    "size": 3990,
+    "mtime": 1763210599.279365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/finalize_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/finalize_graph.py",
+    "size": 2671,
+    "mtime": 1763210599.281365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_community_reports.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_community_reports.py",
+    "size": 2292,
+    "mtime": 1763210599.283365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_covariates.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_covariates.py",
+    "size": 2697,
+    "mtime": 1763210599.283365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_communities.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_communities.py",
+    "size": 1948,
+    "mtime": 1763210599.2823648,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/load_input_documents.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/load_input_documents.py",
+    "size": 1371,
+    "mtime": 1763210599.281365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_entities_relationships.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_entities_relationships.py",
+    "size": 3957,
+    "mtime": 1763210599.283365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/prune_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/prune_graph.py",
+    "size": 3027,
+    "mtime": 1763210599.2823648,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/load_update_documents.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/load_update_documents.py",
+    "size": 1947,
+    "mtime": 1763210599.2823648,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/extract_covariates.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/extract_covariates.py",
+    "size": 3344,
+    "mtime": 1763210599.280365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/update_clean_state.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/update_clean_state.py",
+    "size": 935,
+    "mtime": 1763210599.2823648,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/workflows/extract_graph.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/workflows/extract_graph.py",
+    "size": 6050,
+    "mtime": 1763210599.280365,
+    "is_binary": false,
+    "folder": "graphrag/index/workflows"
+  },
+  {
+    "path": "graphrag/index/input/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/__init__.py",
+    "size": 124,
+    "mtime": 1763210599.2443647,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/input/csv.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/csv.py",
+    "size": 1381,
+    "mtime": 1763210599.2443647,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/input/json.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/json.py",
+    "size": 1523,
+    "mtime": 1763210599.245365,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/input/factory.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/factory.py",
+    "size": 1974,
+    "mtime": 1763210599.2443647,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/input/text.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/text.py",
+    "size": 1124,
+    "mtime": 1763210599.245365,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/input/util.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/input/util.py",
+    "size": 2722,
+    "mtime": 1763210599.245365,
+    "is_binary": false,
+    "folder": "graphrag/index/input"
+  },
+  {
+    "path": "graphrag/index/utils/hashing.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/hashing.py",
+    "size": 442,
+    "mtime": 1763210599.277365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/string.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/string.py",
+    "size": 601,
+    "mtime": 1763210599.277365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/derive_from_rows.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/derive_from_rows.py",
+    "size": 5355,
+    "mtime": 1763210599.276365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/graphs.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/graphs.py",
+    "size": 8503,
+    "mtime": 1763210599.276365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/__init__.py",
+    "size": 110,
+    "mtime": 1763210599.2753649,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/is_null.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/is_null.py",
+    "size": 408,
+    "mtime": 1763210599.277365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/stable_lcc.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/stable_lcc.py",
+    "size": 2562,
+    "mtime": 1763210599.277365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/dataframes.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/dataframes.py",
+    "size": 1661,
+    "mtime": 1763210599.276365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/dicts.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/dicts.py",
+    "size": 708,
+    "mtime": 1763210599.276365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/index/utils/uuid.py",
+    "abs_path": "/home/user/graphrag/graphrag/index/utils/uuid.py",
+    "size": 346,
+    "mtime": 1763210599.277365,
+    "is_binary": false,
+    "folder": "graphrag/index/utils"
+  },
+  {
+    "path": "graphrag/cli/index.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/index.py",
+    "size": 4280,
+    "mtime": 1763210599.2313647,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "graphrag/cli/query.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/query.py",
+    "size": 18129,
+    "mtime": 1763210599.232365,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "graphrag/cli/__init__.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/__init__.py",
+    "size": 102,
+    "mtime": 1763210599.2303648,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "graphrag/cli/initialize.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/initialize.py",
+    "size": 3610,
+    "mtime": 1763210599.2313647,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "graphrag/cli/prompt_tune.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/prompt_tune.py",
+    "size": 4156,
+    "mtime": 1763210599.2313647,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "graphrag/cli/main.py",
+    "abs_path": "/home/user/graphrag/graphrag/cli/main.py",
+    "size": 15469,
+    "mtime": 1763210599.2313647,
+    "is_binary": false,
+    "folder": "graphrag/cli"
+  },
+  {
+    "path": "unified-search-app/README.md",
+    "abs_path": "/home/user/graphrag/unified-search-app/README.md",
+    "size": 5542,
+    "mtime": 1763210599.4633656,
+    "is_binary": false,
+    "folder": "unified-search-app"
+  },
+  {
+    "path": "unified-search-app/Dockerfile",
+    "abs_path": "/home/user/graphrag/unified-search-app/Dockerfile",
+    "size": 572,
+    "mtime": 1763210599.4633656,
+    "is_binary": false,
+    "folder": "unified-search-app"
+  },
+  {
+    "path": "unified-search-app/.vsts-ci.yml",
+    "abs_path": "/home/user/graphrag/unified-search-app/.vsts-ci.yml",
+    "size": 949,
+    "mtime": 1763210599.4633656,
+    "is_binary": true,
+    "folder": "unified-search-app"
+  },
+  {
+    "path": "unified-search-app/uv.lock",
+    "abs_path": "/home/user/graphrag/unified-search-app/uv.lock",
+    "size": 397693,
+    "mtime": 1763210599.4853656,
+    "is_binary": false,
+    "folder": "unified-search-app"
+  },
+  {
+    "path": "unified-search-app/pyproject.toml",
+    "abs_path": "/home/user/graphrag/unified-search-app/pyproject.toml",
+    "size": 978,
+    "mtime": 1763210599.4833655,
+    "is_binary": false,
+    "folder": "unified-search-app"
+  },
+  {
+    "path": "unified-search-app/app/data_config.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/data_config.py",
+    "size": 1363,
+    "mtime": 1763210599.4643655,
+    "is_binary": false,
+    "folder": "unified-search-app/app"
+  },
+  {
+    "path": "unified-search-app/app/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/__init__.py",
+    "size": 96,
+    "mtime": 1763210599.4643655,
+    "is_binary": false,
+    "folder": "unified-search-app/app"
+  },
+  {
+    "path": "unified-search-app/app/home_page.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/home_page.py",
+    "size": 9344,
+    "mtime": 1763210599.4643655,
+    "is_binary": false,
+    "folder": "unified-search-app/app"
+  },
+  {
+    "path": "unified-search-app/app/app_logic.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/app_logic.py",
+    "size": 11743,
+    "mtime": 1763210599.4643655,
+    "is_binary": false,
+    "folder": "unified-search-app/app"
+  },
+  {
+    "path": "unified-search-app/app/rag/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/rag/__init__.py",
+    "size": 96,
+    "mtime": 1763210599.4673655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/rag"
+  },
+  {
+    "path": "unified-search-app/app/rag/typing.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/rag/typing.py",
+    "size": 553,
+    "mtime": 1763210599.4683654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/rag"
+  },
+  {
+    "path": "unified-search-app/app/ui/search.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/search.py",
+    "size": 9683,
+    "mtime": 1763210599.4713655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/__init__.py",
+    "size": 99,
+    "mtime": 1763210599.4693656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/sidebar.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/sidebar.py",
+    "size": 2797,
+    "mtime": 1763210599.4713655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/full_graph.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/full_graph.py",
+    "size": 1672,
+    "mtime": 1763210599.4703655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/questions_list.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/questions_list.py",
+    "size": 717,
+    "mtime": 1763210599.4703655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/report_details.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/report_details.py",
+    "size": 3809,
+    "mtime": 1763210599.4703655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/ui/report_list.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/ui/report_list.py",
+    "size": 735,
+    "mtime": 1763210599.4703655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/ui"
+  },
+  {
+    "path": "unified-search-app/app/state/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/state/__init__.py",
+    "size": 102,
+    "mtime": 1763210599.4683654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/state"
+  },
+  {
+    "path": "unified-search-app/app/state/session_variables.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/state/session_variables.py",
+    "size": 1730,
+    "mtime": 1763210599.4693656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/state"
+  },
+  {
+    "path": "unified-search-app/app/state/query_variable.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/state/query_variable.py",
+    "size": 1349,
+    "mtime": 1763210599.4683654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/state"
+  },
+  {
+    "path": "unified-search-app/app/state/session_variable.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/state/session_variable.py",
+    "size": 1713,
+    "mtime": 1763210599.4693656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/state"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/model.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/model.py",
+    "size": 3155,
+    "mtime": 1763210599.4673655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.4653654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_prep.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_prep.py",
+    "size": 2841,
+    "mtime": 1763210599.4653654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/local_source.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/local_source.py",
+    "size": 2216,
+    "mtime": 1763210599.4663656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/__init__.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/__init__.py",
+    "size": 105,
+    "mtime": 1763210599.4653654,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/blob_source.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/blob_source.py",
+    "size": 4195,
+    "mtime": 1763210599.4663656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/default.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/default.py",
+    "size": 549,
+    "mtime": 1763210599.4663656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/typing.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/typing.py",
+    "size": 1928,
+    "mtime": 1763210599.4673655,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/app/knowledge_loader/data_sources/loader.py",
+    "abs_path": "/home/user/graphrag/unified-search-app/app/knowledge_loader/data_sources/loader.py",
+    "size": 2588,
+    "mtime": 1763210599.4663656,
+    "is_binary": false,
+    "folder": "unified-search-app/app/knowledge_loader/data_sources"
+  },
+  {
+    "path": "unified-search-app/images/image-4.png",
+    "abs_path": "/home/user/graphrag/unified-search-app/images/image-4.png",
+    "size": 563201,
+    "mtime": 1763210599.4833655,
+    "is_binary": true,
+    "folder": "unified-search-app/images"
+  },
+  {
+    "path": "unified-search-app/images/image-3.png",
+    "abs_path": "/home/user/graphrag/unified-search-app/images/image-3.png",
+    "size": 498008,
+    "mtime": 1763210599.4803655,
+    "is_binary": true,
+    "folder": "unified-search-app/images"
+  },
+  {
+    "path": "unified-search-app/images/image-2.png",
+    "abs_path": "/home/user/graphrag/unified-search-app/images/image-2.png",
+    "size": 461961,
+    "mtime": 1763210599.4773655,
+    "is_binary": true,
+    "folder": "unified-search-app/images"
+  },
+  {
+    "path": "unified-search-app/images/image-1.png",
+    "abs_path": "/home/user/graphrag/unified-search-app/images/image-1.png",
+    "size": 386661,
+    "mtime": 1763210599.4743655,
+    "is_binary": true,
+    "folder": "unified-search-app/images"
+  },
+  {
+    "path": ".semversioner/0.3.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.1.json",
+    "size": 821,
+    "mtime": 1763210599.1123645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.1.2.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.1.2.json",
+    "size": 167,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.1.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.1.1.json",
+    "size": 311,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.4.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.4.0.json",
+    "size": 5425,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.5.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.5.json",
+    "size": 1087,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.9.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.9.0.json",
+    "size": 1091,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.4.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.4.0.json",
+    "size": 602,
+    "mtime": 1763210599.1163645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.1.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.1.0.json",
+    "size": 1299,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.2.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.2.0.json",
+    "size": 1098,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.2.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.2.1.json",
+    "size": 2160,
+    "mtime": 1763210599.1123645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.0.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.0.1.json",
+    "size": 526,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.2.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.2.0.json",
+    "size": 535,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.2.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.2.1.json",
+    "size": 370,
+    "mtime": 1763210599.1163645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.4.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.4.json",
+    "size": 314,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.3.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.3.json",
+    "size": 1621,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.2.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.2.0.json",
+    "size": 2423,
+    "mtime": 1763210599.1123645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.5.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.5.0.json",
+    "size": 330,
+    "mtime": 1763210599.1163645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.2.2.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.2.2.json",
+    "size": 473,
+    "mtime": 1763210599.1123645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.7.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.7.0.json",
+    "size": 371,
+    "mtime": 1763210599.1353645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.3.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.3.0.json",
+    "size": 909,
+    "mtime": 1763210599.1163645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.6.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.6.json",
+    "size": 273,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.5.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.5.0.json",
+    "size": 911,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.0.json",
+    "size": 661,
+    "mtime": 1763210599.1123645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/1.0.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/1.0.0.json",
+    "size": 559,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.3.2.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.3.2.json",
+    "size": 957,
+    "mtime": 1763210599.1133645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.4.1.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.4.1.json",
+    "size": 821,
+    "mtime": 1763210599.1143644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/0.1.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/0.1.0.json",
+    "size": 163,
+    "mtime": 1763210599.1113644,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.6.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.6.0.json",
+    "size": 1367,
+    "mtime": 1763210599.1353645,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.1.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.1.0.json",
+    "size": 594,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": ".semversioner/2.0.0.json",
+    "abs_path": "/home/user/graphrag/.semversioner/2.0.0.json",
+    "size": 3772,
+    "mtime": 1763210599.1153646,
+    "is_binary": true,
+    "folder": ".semversioner"
+  },
+  {
+    "path": "examples_notebooks/community_contrib/README.md",
+    "abs_path": "/home/user/graphrag/examples_notebooks/community_contrib/README.md",
+    "size": 498,
+    "mtime": 1763210599.2113647,
+    "is_binary": false,
+    "folder": "examples_notebooks/community_contrib"
+  },
+  {
+    "path": "examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb",
+    "abs_path": "/home/user/graphrag/examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb",
+    "size": 38621,
+    "mtime": 1763210599.2113647,
+    "is_binary": false,
+    "folder": "examples_notebooks/community_contrib/neo4j"
+  },
+  {
+    "path": "examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb",
+    "abs_path": "/home/user/graphrag/examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb",
+    "size": 18321,
+    "mtime": 1763210599.2123647,
+    "is_binary": false,
+    "folder": "examples_notebooks/community_contrib/yfiles-jupyter-graphs"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_latest.manifest",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_latest.manifest",
+    "size": 305,
+    "mtime": 1763210599.2133648,
+    "is_binary": true,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/1.manifest",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/1.manifest",
+    "size": 249,
+    "mtime": 1763210599.2153647,
+    "is_binary": true,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/2.manifest",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/2.manifest",
+    "size": 305,
+    "mtime": 1763210599.2153647,
+    "is_binary": true,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/0-498c6e24-dd0a-42b9-8f7e-5e3d2ab258b0.txn",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/0-498c6e24-dd0a-42b9-8f7e-5e3d2ab258b0.txn",
+    "size": 193,
+    "mtime": 1763210599.2143648,
+    "is_binary": false,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/1-bf5aa024-a229-461f-8d78-699841a302fe.txn",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/1-bf5aa024-a229-461f-8d78-699841a302fe.txn",
+    "size": 100,
+    "mtime": 1763210599.2143648,
+    "is_binary": true,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions"
+  },
+  {
+    "path": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data/fe64774f-5412-4c9c-8dea-f6ed55c81119.lance",
+    "abs_path": "/home/user/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data/fe64774f-5412-4c9c-8dea-f6ed55c81119.lance",
+    "size": 1394345,
+    "mtime": 1763210599.2253647,
+    "is_binary": true,
+    "folder": "examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data"
+  },
+  {
+    "path": "tests/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/__init__.py",
+    "size": 506,
+    "mtime": 1763210599.3573651,
+    "is_binary": false,
+    "folder": "tests"
+  },
+  {
+    "path": "tests/conftest.py",
+    "abs_path": "/home/user/graphrag/tests/conftest.py",
+    "size": 217,
+    "mtime": 1763210599.3583653,
+    "is_binary": false,
+    "folder": "tests"
+  },
+  {
+    "path": "tests/mock_provider.py",
+    "abs_path": "/home/user/graphrag/tests/mock_provider.py",
+    "size": 3799,
+    "mtime": 1763210599.3773654,
+    "is_binary": false,
+    "folder": "tests"
+  },
+  {
+    "path": "tests/notebook/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/notebook/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3783653,
+    "is_binary": false,
+    "folder": "tests/notebook"
+  },
+  {
+    "path": "tests/notebook/test_notebooks.py",
+    "abs_path": "/home/user/graphrag/tests/notebook/test_notebooks.py",
+    "size": 1157,
+    "mtime": 1763210599.3783653,
+    "is_binary": false,
+    "folder": "tests/notebook"
+  },
+  {
+    "path": "tests/smoke/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/smoke/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3793652,
+    "is_binary": false,
+    "folder": "tests/smoke"
+  },
+  {
+    "path": "tests/smoke/test_fixtures.py",
+    "abs_path": "/home/user/graphrag/tests/smoke/test_fixtures.py",
+    "size": 9574,
+    "mtime": 1763210599.3793652,
+    "is_binary": false,
+    "folder": "tests/smoke"
+  },
+  {
+    "path": "tests/unit/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3803654,
+    "is_binary": false,
+    "folder": "tests/unit"
+  },
+  {
+    "path": "tests/unit/query/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4383655,
+    "is_binary": false,
+    "folder": "tests/unit/query"
+  },
+  {
+    "path": "tests/unit/query/context_builder/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/context_builder/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4383655,
+    "is_binary": false,
+    "folder": "tests/unit/query/context_builder"
+  },
+  {
+    "path": "tests/unit/query/context_builder/test_entity_extraction.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/context_builder/test_entity_extraction.py",
+    "size": 5916,
+    "mtime": 1763210599.4383655,
+    "is_binary": false,
+    "folder": "tests/unit/query/context_builder"
+  },
+  {
+    "path": "tests/unit/query/data/empty/something-else/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/empty/something-else/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4423654,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/empty/something-else"
+  },
+  {
+    "path": "tests/unit/query/data/defaults/output/20240812-121000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/defaults/output/20240812-121000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4413655,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/defaults/output/20240812-121000"
+  },
+  {
+    "path": "tests/unit/query/data/defaults/output/20240812-120000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/defaults/output/20240812-120000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4403656,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/defaults/output/20240812-120000"
+  },
+  {
+    "path": "tests/unit/query/data/hidden/output/.hidden",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/hidden/output/.hidden",
+    "size": 0,
+    "mtime": 1763210599.4433653,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/hidden/output"
+  },
+  {
+    "path": "tests/unit/query/data/hidden/output/.another/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/hidden/output/.another/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4433653,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/hidden/output/.another"
+  },
+  {
+    "path": "tests/unit/query/data/hidden/output/20240812-121000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/hidden/output/20240812-121000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4453654,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/hidden/output/20240812-121000"
+  },
+  {
+    "path": "tests/unit/query/data/hidden/output/20240812-120000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/hidden/output/20240812-120000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4443655,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/hidden/output/20240812-120000"
+  },
+  {
+    "path": "tests/unit/query/data/non-numeric/output/something-else/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/non-numeric/output/something-else/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4483654,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/non-numeric/output/something-else"
+  },
+  {
+    "path": "tests/unit/query/data/non-numeric/output/20240812-121000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/non-numeric/output/20240812-121000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4483654,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/non-numeric/output/20240812-121000"
+  },
+  {
+    "path": "tests/unit/query/data/non-numeric/output/20240812-120000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/query/data/non-numeric/output/20240812-120000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.4473655,
+    "is_binary": false,
+    "folder": "tests/unit/query/data/non-numeric/output/20240812-120000"
+  },
+  {
+    "path": "tests/unit/query/input/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/input/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4493654,
+    "is_binary": false,
+    "folder": "tests/unit/query/input"
+  },
+  {
+    "path": "tests/unit/query/input/retrieval/test_entities.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/input/retrieval/test_entities.py",
+    "size": 5096,
+    "mtime": 1763210599.4493654,
+    "is_binary": false,
+    "folder": "tests/unit/query/input/retrieval"
+  },
+  {
+    "path": "tests/unit/query/input/retrieval/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/query/input/retrieval/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4493654,
+    "is_binary": false,
+    "folder": "tests/unit/query/input/retrieval"
+  },
+  {
+    "path": "tests/unit/indexing/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4063654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing"
+  },
+  {
+    "path": "tests/unit/indexing/test_init_content.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/test_init_content.py",
+    "size": 1035,
+    "mtime": 1763210599.4273653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing"
+  },
+  {
+    "path": "tests/unit/indexing/operations/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/operations/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4253654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/operations"
+  },
+  {
+    "path": "tests/unit/indexing/operations/chunk_text/test_strategies.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/operations/chunk_text/test_strategies.py",
+    "size": 4922,
+    "mtime": 1763210599.4273653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/operations/chunk_text"
+  },
+  {
+    "path": "tests/unit/indexing/operations/chunk_text/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/operations/chunk_text/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4253654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/operations/chunk_text"
+  },
+  {
+    "path": "tests/unit/indexing/operations/chunk_text/test_chunk_text.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/operations/chunk_text/test_chunk_text.py",
+    "size": 4819,
+    "mtime": 1763210599.4263654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/operations/chunk_text"
+  },
+  {
+    "path": "tests/unit/indexing/cache/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/cache/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4073653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/cache"
+  },
+  {
+    "path": "tests/unit/indexing/cache/test_file_pipeline_cache.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/cache/test_file_pipeline_cache.py",
+    "size": 2306,
+    "mtime": 1763210599.4073653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/cache"
+  },
+  {
+    "path": "tests/unit/indexing/text_splitting/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/text_splitting/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4283655,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/text_splitting"
+  },
+  {
+    "path": "tests/unit/indexing/text_splitting/test_text_splitting.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/text_splitting/test_text_splitting.py",
+    "size": 4870,
+    "mtime": 1763210599.4293654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/text_splitting"
+  },
+  {
+    "path": "tests/unit/indexing/graph/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4083652,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph"
+  },
+  {
+    "path": "tests/unit/indexing/graph/utils/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/utils/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4123654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph/utils"
+  },
+  {
+    "path": "tests/unit/indexing/graph/utils/test_stable_lcc.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/utils/test_stable_lcc.py",
+    "size": 2873,
+    "mtime": 1763210599.4123654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph/utils"
+  },
+  {
+    "path": "tests/unit/indexing/graph/extractors/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/extractors/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4093654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph/extractors"
+  },
+  {
+    "path": "tests/unit/indexing/graph/extractors/community_reports/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/extractors/community_reports/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4103653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph/extractors/community_reports"
+  },
+  {
+    "path": "tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py",
+    "size": 8761,
+    "mtime": 1763210599.4113653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/graph/extractors/community_reports"
+  },
+  {
+    "path": "tests/unit/indexing/input/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4133654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input"
+  },
+  {
+    "path": "tests/unit/indexing/input/test_json_loader.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/test_json_loader.py",
+    "size": 2866,
+    "mtime": 1763210599.4243653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input"
+  },
+  {
+    "path": "tests/unit/indexing/input/test_csv_loader.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/test_csv_loader.py",
+    "size": 2283,
+    "mtime": 1763210599.4243653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input"
+  },
+  {
+    "path": "tests/unit/indexing/input/test_txt_loader.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/test_txt_loader.py",
+    "size": 1839,
+    "mtime": 1763210599.4243653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/one-json-multiple-objects/input.json",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/one-json-multiple-objects/input.json",
+    "size": 177,
+    "mtime": 1763210599.4213655,
+    "is_binary": true,
+    "folder": "tests/unit/indexing/input/data/one-json-multiple-objects"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/one-csv/input.csv",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/one-csv/input.csv",
+    "size": 61,
+    "mtime": 1763210599.4203653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/one-csv"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-txts/input1.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-txts/input1.txt",
+    "size": 21,
+    "mtime": 1763210599.4193654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/multiple-txts"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-txts/input2.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-txts/input2.txt",
+    "size": 14,
+    "mtime": 1763210599.4193654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/multiple-txts"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/one-json-one-object/input.json",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/one-json-one-object/input.json",
+    "size": 61,
+    "mtime": 1763210599.4223654,
+    "is_binary": true,
+    "folder": "tests/unit/indexing/input/data/one-json-one-object"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/one-txt/input.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/one-txt/input.txt",
+    "size": 21,
+    "mtime": 1763210599.4233654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/one-txt"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-csvs/input1.csv",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-csvs/input1.csv",
+    "size": 61,
+    "mtime": 1763210599.4153655,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/multiple-csvs"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-csvs/input3.csv",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-csvs/input3.csv",
+    "size": 22,
+    "mtime": 1763210599.4163654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/multiple-csvs"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-csvs/input2.csv",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-csvs/input2.csv",
+    "size": 30,
+    "mtime": 1763210599.4153655,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/input/data/multiple-csvs"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-jsons/input2.json",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-jsons/input2.json",
+    "size": 45,
+    "mtime": 1763210599.4183655,
+    "is_binary": true,
+    "folder": "tests/unit/indexing/input/data/multiple-jsons"
+  },
+  {
+    "path": "tests/unit/indexing/input/data/multiple-jsons/input1.json",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/input/data/multiple-jsons/input1.json",
+    "size": 177,
+    "mtime": 1763210599.4173653,
+    "is_binary": true,
+    "folder": "tests/unit/indexing/input/data/multiple-jsons"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4303653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/helpers/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/helpers/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4353654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/helpers"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/helpers/mock_llm.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/helpers/mock_llm.py",
+    "size": 484,
+    "mtime": 1763210599.4363654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/helpers"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/entities/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/entities/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4313655,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/entities"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/entities/extraction/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/entities/extraction/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4323654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/entities/extraction"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/entities/extraction/strategies/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4333653,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/entities/extraction/strategies"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/test_gi_entity_extraction.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/test_gi_entity_extraction.py",
+    "size": 10471,
+    "mtime": 1763210599.4353654,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence"
+  },
+  {
+    "path": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4343655,
+    "is_binary": false,
+    "folder": "tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence"
+  },
+  {
+    "path": "tests/unit/litellm_services/test_retries.py",
+    "abs_path": "/home/user/graphrag/tests/unit/litellm_services/test_retries.py",
+    "size": 4725,
+    "mtime": 1763210599.4373655,
+    "is_binary": false,
+    "folder": "tests/unit/litellm_services"
+  },
+  {
+    "path": "tests/unit/litellm_services/utils.py",
+    "abs_path": "/home/user/graphrag/tests/unit/litellm_services/utils.py",
+    "size": 1076,
+    "mtime": 1763210599.4373655,
+    "is_binary": false,
+    "folder": "tests/unit/litellm_services"
+  },
+  {
+    "path": "tests/unit/litellm_services/test_rate_limiter.py",
+    "abs_path": "/home/user/graphrag/tests/unit/litellm_services/test_rate_limiter.py",
+    "size": 11847,
+    "mtime": 1763210599.4363654,
+    "is_binary": false,
+    "folder": "tests/unit/litellm_services"
+  },
+  {
+    "path": "tests/unit/litellm_services/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/litellm_services/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4363654,
+    "is_binary": false,
+    "folder": "tests/unit/litellm_services"
+  },
+  {
+    "path": "tests/unit/config/utils.py",
+    "abs_path": "/home/user/graphrag/tests/unit/config/utils.py",
+    "size": 19021,
+    "mtime": 1763210599.4053652,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/config/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3803654,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/prompt-c.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/config/prompt-c.txt",
+    "size": 15,
+    "mtime": 1763210599.4033654,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/prompt-a.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/config/prompt-a.txt",
+    "size": 15,
+    "mtime": 1763210599.4033654,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/test_config.py",
+    "abs_path": "/home/user/graphrag/tests/unit/config/test_config.py",
+    "size": 5866,
+    "mtime": 1763210599.4043653,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/prompt-d.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/config/prompt-d.txt",
+    "size": 15,
+    "mtime": 1763210599.4043653,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/prompt-b.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/config/prompt-b.txt",
+    "size": 15,
+    "mtime": 1763210599.4033654,
+    "is_binary": false,
+    "folder": "tests/unit/config"
+  },
+  {
+    "path": "tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml",
+    "abs_path": "/home/user/graphrag/tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml",
+    "size": 294,
+    "mtime": 1763210599.3823652,
+    "is_binary": true,
+    "folder": "tests/unit/config/fixtures/minimal_config_missing_env_var"
+  },
+  {
+    "path": "tests/unit/config/fixtures/timestamp_dirs/20240812-120000/empty.txt",
+    "abs_path": "/home/user/graphrag/tests/unit/config/fixtures/timestamp_dirs/20240812-120000/empty.txt",
+    "size": 0,
+    "mtime": 1763210599.3833652,
+    "is_binary": false,
+    "folder": "tests/unit/config/fixtures/timestamp_dirs/20240812-120000"
+  },
+  {
+    "path": "tests/unit/config/fixtures/minimal_config/settings.yaml",
+    "abs_path": "/home/user/graphrag/tests/unit/config/fixtures/minimal_config/settings.yaml",
+    "size": 272,
+    "mtime": 1763210599.3813653,
+    "is_binary": true,
+    "folder": "tests/unit/config/fixtures/minimal_config"
+  },
+  {
+    "path": "tests/unit/utils/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/unit/utils/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4503655,
+    "is_binary": false,
+    "folder": "tests/unit/utils"
+  },
+  {
+    "path": "tests/unit/utils/test_embeddings.py",
+    "abs_path": "/home/user/graphrag/tests/unit/utils/test_embeddings.py",
+    "size": 627,
+    "mtime": 1763210599.4503655,
+    "is_binary": false,
+    "folder": "tests/unit/utils"
+  },
+  {
+    "path": "tests/unit/utils/test_encoding.py",
+    "abs_path": "/home/user/graphrag/tests/unit/utils/test_encoding.py",
+    "size": 492,
+    "mtime": 1763210599.4503655,
+    "is_binary": false,
+    "folder": "tests/unit/utils"
+  },
+  {
+    "path": "tests/fixtures/azure/config.json",
+    "abs_path": "/home/user/graphrag/tests/fixtures/azure/config.json",
+    "size": 295,
+    "mtime": 1763210599.3583653,
+    "is_binary": true,
+    "folder": "tests/fixtures/azure"
+  },
+  {
+    "path": "tests/fixtures/azure/settings.yml",
+    "abs_path": "/home/user/graphrag/tests/fixtures/azure/settings.yml",
+    "size": 781,
+    "mtime": 1763210599.3603652,
+    "is_binary": true,
+    "folder": "tests/fixtures/azure"
+  },
+  {
+    "path": "tests/fixtures/azure/input/dulce.txt",
+    "abs_path": "/home/user/graphrag/tests/fixtures/azure/input/dulce.txt",
+    "size": 23600,
+    "mtime": 1763210599.3593652,
+    "is_binary": false,
+    "folder": "tests/fixtures/azure/input"
+  },
+  {
+    "path": "tests/fixtures/azure/input/ABOUT.md",
+    "abs_path": "/home/user/graphrag/tests/fixtures/azure/input/ABOUT.md",
+    "size": 139,
+    "mtime": 1763210599.3593652,
+    "is_binary": false,
+    "folder": "tests/fixtures/azure/input"
+  },
+  {
+    "path": "tests/fixtures/text/config.json",
+    "abs_path": "/home/user/graphrag/tests/fixtures/text/config.json",
+    "size": 3379,
+    "mtime": 1763210599.364365,
+    "is_binary": true,
+    "folder": "tests/fixtures/text"
+  },
+  {
+    "path": "tests/fixtures/text/settings.yml",
+    "abs_path": "/home/user/graphrag/tests/fixtures/text/settings.yml",
+    "size": 1225,
+    "mtime": 1763210599.3673651,
+    "is_binary": true,
+    "folder": "tests/fixtures/text"
+  },
+  {
+    "path": "tests/fixtures/text/prompts/community_report.txt",
+    "abs_path": "/home/user/graphrag/tests/fixtures/text/prompts/community_report.txt",
+    "size": 6514,
+    "mtime": 1763210599.3673651,
+    "is_binary": false,
+    "folder": "tests/fixtures/text/prompts"
+  },
+  {
+    "path": "tests/fixtures/text/input/dulce.txt",
+    "abs_path": "/home/user/graphrag/tests/fixtures/text/input/dulce.txt",
+    "size": 23600,
+    "mtime": 1763210599.3663652,
+    "is_binary": false,
+    "folder": "tests/fixtures/text/input"
+  },
+  {
+    "path": "tests/fixtures/text/input/ABOUT.md",
+    "abs_path": "/home/user/graphrag/tests/fixtures/text/input/ABOUT.md",
+    "size": 139,
+    "mtime": 1763210599.3653653,
+    "is_binary": false,
+    "folder": "tests/fixtures/text/input"
+  },
+  {
+    "path": "tests/fixtures/min-csv/config.json",
+    "abs_path": "/home/user/graphrag/tests/fixtures/min-csv/config.json",
+    "size": 2910,
+    "mtime": 1763210599.361365,
+    "is_binary": true,
+    "folder": "tests/fixtures/min-csv"
+  },
+  {
+    "path": "tests/fixtures/min-csv/settings.yml",
+    "abs_path": "/home/user/graphrag/tests/fixtures/min-csv/settings.yml",
+    "size": 1086,
+    "mtime": 1763210599.3633652,
+    "is_binary": true,
+    "folder": "tests/fixtures/min-csv"
+  },
+  {
+    "path": "tests/fixtures/min-csv/input/dulce.csv",
+    "abs_path": "/home/user/graphrag/tests/fixtures/min-csv/input/dulce.csv",
+    "size": 123997,
+    "mtime": 1763210599.3633652,
+    "is_binary": false,
+    "folder": "tests/fixtures/min-csv/input"
+  },
+  {
+    "path": "tests/fixtures/min-csv/input/ABOUT.md",
+    "abs_path": "/home/user/graphrag/tests/fixtures/min-csv/input/ABOUT.md",
+    "size": 139,
+    "mtime": 1763210599.361365,
+    "is_binary": false,
+    "folder": "tests/fixtures/min-csv/input"
+  },
+  {
+    "path": "tests/integration/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3683653,
+    "is_binary": false,
+    "folder": "tests/integration"
+  },
+  {
+    "path": "tests/integration/cache/test_factory.py",
+    "abs_path": "/home/user/graphrag/tests/integration/cache/test_factory.py",
+    "size": 5886,
+    "mtime": 1763210599.3693652,
+    "is_binary": false,
+    "folder": "tests/integration/cache"
+  },
+  {
+    "path": "tests/integration/cache/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/cache/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3683653,
+    "is_binary": false,
+    "folder": "tests/integration/cache"
+  },
+  {
+    "path": "tests/integration/logging/test_factory.py",
+    "abs_path": "/home/user/graphrag/tests/integration/logging/test_factory.py",
+    "size": 2583,
+    "mtime": 1763210599.3713653,
+    "is_binary": false,
+    "folder": "tests/integration/logging"
+  },
+  {
+    "path": "tests/integration/logging/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/logging/__init__.py",
+    "size": 109,
+    "mtime": 1763210599.3713653,
+    "is_binary": false,
+    "folder": "tests/integration/logging"
+  },
+  {
+    "path": "tests/integration/logging/test_standard_logging.py",
+    "abs_path": "/home/user/graphrag/tests/integration/logging/test_standard_logging.py",
+    "size": 3714,
+    "mtime": 1763210599.3723652,
+    "is_binary": false,
+    "folder": "tests/integration/logging"
+  },
+  {
+    "path": "tests/integration/storage/test_factory.py",
+    "abs_path": "/home/user/graphrag/tests/integration/storage/test_factory.py",
+    "size": 6009,
+    "mtime": 1763210599.3743653,
+    "is_binary": false,
+    "folder": "tests/integration/storage"
+  },
+  {
+    "path": "tests/integration/storage/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/storage/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3733652,
+    "is_binary": false,
+    "folder": "tests/integration/storage"
+  },
+  {
+    "path": "tests/integration/storage/test_file_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/tests/integration/storage/test_file_pipeline_storage.py",
+    "size": 1914,
+    "mtime": 1763210599.3743653,
+    "is_binary": false,
+    "folder": "tests/integration/storage"
+  },
+  {
+    "path": "tests/integration/storage/test_blob_pipeline_storage.py",
+    "abs_path": "/home/user/graphrag/tests/integration/storage/test_blob_pipeline_storage.py",
+    "size": 4257,
+    "mtime": 1763210599.3733652,
+    "is_binary": false,
+    "folder": "tests/integration/storage"
+  },
+  {
+    "path": "tests/integration/storage/test_cosmosdb_storage.py",
+    "abs_path": "/home/user/graphrag/tests/integration/storage/test_cosmosdb_storage.py",
+    "size": 4457,
+    "mtime": 1763210599.3733652,
+    "is_binary": false,
+    "folder": "tests/integration/storage"
+  },
+  {
+    "path": "tests/integration/vector_stores/test_azure_ai_search.py",
+    "abs_path": "/home/user/graphrag/tests/integration/vector_stores/test_azure_ai_search.py",
+    "size": 9076,
+    "mtime": 1763210599.3753653,
+    "is_binary": false,
+    "folder": "tests/integration/vector_stores"
+  },
+  {
+    "path": "tests/integration/vector_stores/test_factory.py",
+    "abs_path": "/home/user/graphrag/tests/integration/vector_stores/test_factory.py",
+    "size": 5968,
+    "mtime": 1763210599.3763652,
+    "is_binary": false,
+    "folder": "tests/integration/vector_stores"
+  },
+  {
+    "path": "tests/integration/vector_stores/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/vector_stores/__init__.py",
+    "size": 136,
+    "mtime": 1763210599.3753653,
+    "is_binary": false,
+    "folder": "tests/integration/vector_stores"
+  },
+  {
+    "path": "tests/integration/vector_stores/test_cosmosdb.py",
+    "abs_path": "/home/user/graphrag/tests/integration/vector_stores/test_cosmosdb.py",
+    "size": 5497,
+    "mtime": 1763210599.3763652,
+    "is_binary": false,
+    "folder": "tests/integration/vector_stores"
+  },
+  {
+    "path": "tests/integration/vector_stores/test_lancedb.py",
+    "abs_path": "/home/user/graphrag/tests/integration/vector_stores/test_lancedb.py",
+    "size": 9971,
+    "mtime": 1763210599.3773654,
+    "is_binary": false,
+    "folder": "tests/integration/vector_stores"
+  },
+  {
+    "path": "tests/integration/language_model/test_factory.py",
+    "abs_path": "/home/user/graphrag/tests/integration/language_model/test_factory.py",
+    "size": 3028,
+    "mtime": 1763210599.3703651,
+    "is_binary": false,
+    "folder": "tests/integration/language_model"
+  },
+  {
+    "path": "tests/integration/language_model/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/integration/language_model/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.3703651,
+    "is_binary": false,
+    "folder": "tests/integration/language_model"
+  },
+  {
+    "path": "tests/verbs/test_extract_covariates.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_extract_covariates.py",
+    "size": 3347,
+    "mtime": 1763210599.4613655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/__init__.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/__init__.py",
+    "size": 77,
+    "mtime": 1763210599.4513655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_finalize_graph.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_finalize_graph.py",
+    "size": 2620,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_create_final_text_units.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_create_final_text_units.py",
+    "size": 1105,
+    "mtime": 1763210599.4613655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_extract_graph.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_extract_graph.py",
+    "size": 3019,
+    "mtime": 1763210599.4613655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_create_base_text_units.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_create_base_text_units.py",
+    "size": 2426,
+    "mtime": 1763210599.4603655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_create_communities.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_create_communities.py",
+    "size": 1229,
+    "mtime": 1763210599.4603655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_prune_graph.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_prune_graph.py",
+    "size": 902,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_create_community_reports.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_create_community_reports.py",
+    "size": 2522,
+    "mtime": 1763210599.4613655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_extract_graph_nlp.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_extract_graph_nlp.py",
+    "size": 1082,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_create_final_documents.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_create_final_documents.py",
+    "size": 1704,
+    "mtime": 1763210599.4613655,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/util.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/util.py",
+    "size": 3573,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_generate_text_embeddings.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_generate_text_embeddings.py",
+    "size": 2216,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/test_pipeline_state.py",
+    "abs_path": "/home/user/graphrag/tests/verbs/test_pipeline_state.py",
+    "size": 1867,
+    "mtime": 1763210599.4623656,
+    "is_binary": false,
+    "folder": "tests/verbs"
+  },
+  {
+    "path": "tests/verbs/data/communities.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/communities.parquet",
+    "size": 25391,
+    "mtime": 1763210599.4513655,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/text_units_metadata.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/text_units_metadata.parquet",
+    "size": 128451,
+    "mtime": 1763210599.4593656,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/documents.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/documents.parquet",
+    "size": 126826,
+    "mtime": 1763210599.4553654,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/entities.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/entities.parquet",
+    "size": 41136,
+    "mtime": 1763210599.4553654,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/text_units.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/text_units.parquet",
+    "size": 148830,
+    "mtime": 1763210599.4573655,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/covariates.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/covariates.parquet",
+    "size": 59240,
+    "mtime": 1763210599.4533656,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/community_reports.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/community_reports.parquet",
+    "size": 156921,
+    "mtime": 1763210599.4533656,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/text_units_metadata_included_chunk.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/text_units_metadata_included_chunk.parquet",
+    "size": 128513,
+    "mtime": 1763210599.4603655,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "tests/verbs/data/relationships.parquet",
+    "abs_path": "/home/user/graphrag/tests/verbs/data/relationships.parquet",
+    "size": 37492,
+    "mtime": 1763210599.4563656,
+    "is_binary": true,
+    "folder": "tests/verbs/data"
+  },
+  {
+    "path": "scripts/spellcheck.sh",
+    "abs_path": "/home/user/graphrag/scripts/spellcheck.sh",
+    "size": 69,
+    "mtime": 1763210599.3573651,
+    "is_binary": false,
+    "folder": "scripts"
+  },
+  {
+    "path": "scripts/start-azurite.sh",
+    "abs_path": "/home/user/graphrag/scripts/start-azurite.sh",
+    "size": 76,
+    "mtime": 1763210599.3573651,
+    "is_binary": false,
+    "folder": "scripts"
+  },
+  {
+    "path": "scripts/semver-check.sh",
+    "abs_path": "/home/user/graphrag/scripts/semver-check.sh",
+    "size": 363,
+    "mtime": 1763210599.3573651,
+    "is_binary": false,
+    "folder": "scripts"
+  },
+  {
+    "path": ".github/pull_request_template.md",
+    "abs_path": "/home/user/graphrag/.github/pull_request_template.md",
+    "size": 1179,
+    "mtime": 1763210599.1093645,
+    "is_binary": false,
+    "folder": ".github"
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "abs_path": "/home/user/graphrag/.github/dependabot.yml",
+    "size": 794,
+    "mtime": 1763210599.1093645,
+    "is_binary": true,
+    "folder": ".github"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/general_issue.yml",
+    "abs_path": "/home/user/graphrag/.github/ISSUE_TEMPLATE/general_issue.yml",
+    "size": 2153,
+    "mtime": 1763210599.1083643,
+    "is_binary": true,
+    "folder": ".github/ISSUE_TEMPLATE"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+    "abs_path": "/home/user/graphrag/.github/ISSUE_TEMPLATE/bug_report.yml",
+    "size": 2368,
+    "mtime": 1763210599.1083643,
+    "is_binary": true,
+    "folder": ".github/ISSUE_TEMPLATE"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "abs_path": "/home/user/graphrag/.github/ISSUE_TEMPLATE/config.yml",
+    "size": 27,
+    "mtime": 1763210599.1083643,
+    "is_binary": true,
+    "folder": ".github/ISSUE_TEMPLATE"
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+    "abs_path": "/home/user/graphrag/.github/ISSUE_TEMPLATE/feature_request.yml",
+    "size": 1473,
+    "mtime": 1763210599.1083643,
+    "is_binary": true,
+    "folder": ".github/ISSUE_TEMPLATE"
+  },
+  {
+    "path": ".github/workflows/issues-autoresolve.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/issues-autoresolve.yml",
+    "size": 992,
+    "mtime": 1763210599.1093645,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/python-notebook-tests.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/python-notebook-tests.yml",
+    "size": 1766,
+    "mtime": 1763210599.1103644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/python-ci.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/python-ci.yml",
+    "size": 2023,
+    "mtime": 1763210599.1103644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/spellcheck.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/spellcheck.yml",
+    "size": 405,
+    "mtime": 1763210599.1113644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/semver.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/semver.yml",
+    "size": 401,
+    "mtime": 1763210599.1113644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/python-smoke-tests.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/python-smoke-tests.yml",
+    "size": 2540,
+    "mtime": 1763210599.1103644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/gh-pages.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/gh-pages.yml",
+    "size": 973,
+    "mtime": 1763210599.1093645,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/python-publish.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/python-publish.yml",
+    "size": 1193,
+    "mtime": 1763210599.1103644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  },
+  {
+    "path": ".github/workflows/python-integration-tests.yml",
+    "abs_path": "/home/user/graphrag/.github/workflows/python-integration-tests.yml",
+    "size": 2792,
+    "mtime": 1763210599.1103644,
+    "is_binary": true,
+    "folder": ".github/workflows"
+  }
+]

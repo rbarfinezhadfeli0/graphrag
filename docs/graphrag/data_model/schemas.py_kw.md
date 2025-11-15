@@ -1,0 +1,137 @@
+# Keywords: schemas.py
+
+## Extracted Keywords
+
+Total keywords: 138
+
+
+### Constants
+
+- **ALL_CONTEXT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **ALL_DETAILS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CLAIM**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CLAIM_DETAILS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CLAIM_STATUS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CLAIM_SUBJECT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITIES_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY_CHILDREN**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY_ID**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY_LEVEL**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY_PARENT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COMMUNITY_REPORTS_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CONTEXT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CONTEXT_EXCEED_FLAG**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CONTEXT_SIZE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CONTEXT_STRING**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COVARIATES_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **COVARIATE_IDS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **CREATION_DATE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **DESCRIPTION**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **DOCUMENTS_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **DOCUMENT_IDS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE_DEGREE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE_DETAILS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE_SOURCE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE_TARGET**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EDGE_WEIGHT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **ENTITIES_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **ENTITY_DEGREE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **ENTITY_IDS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **EXPLANATION**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **FINDINGS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **FULL_CONTENT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **FULL_CONTENT_JSON**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **HIERARCHY**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **METADATA**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **MIT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE_DEGREE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE_DETAILS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE_FREQUENCY**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE_X**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **NODE_Y**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **N_TOKENS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **PERIOD**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **POST**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **PREP**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **RATING**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **RELATIONSHIPS_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **RELATIONSHIP_IDS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **REPORT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **SCHEMA**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **SHORT_ID**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **SIZE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **SUB_COMMUNITY**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **SUMMARY**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TABLE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TEXT**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TEXT_UNITS_FINAL_COLUMNS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TEXT_UNIT_IDS**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TITLE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)
+- **TYPE**: Defined in schemas.py
+  - Link: [View in docs](./schemas.py_docs.md)

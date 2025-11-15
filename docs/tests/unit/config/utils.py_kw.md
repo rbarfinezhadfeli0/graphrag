@@ -1,0 +1,196 @@
+# Keywords: utils.py
+
+## Extracted Keywords
+
+Total keywords: 104
+
+
+### Constants
+
+- **DEFAULT_CHAT_MODEL**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_CHAT_MODEL_CONFIG**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_CHAT_MODEL_ID**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_CHAT_MODEL_TYPE**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_EMBEDDING_MODEL**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_EMBEDDING_MODEL_CONFIG**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_EMBEDDING_MODEL_ID**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_EMBEDDING_MODEL_TYPE**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_MODEL_CONFIG**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **DEFAULT_MODEL_PROVIDER**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **FAKE_API_KEY**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **MIT**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **NOT_AN_API_KEY**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+
+### Functions
+
+- **assert_basic_search_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_cache_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_chunking_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_cluster_graph_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_community_reports_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_drift_search_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_embed_graph_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_extract_claims_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_extract_graph_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_extract_graph_nlp_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_global_search_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_graphrag_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_input_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_language_model_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_local_search_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_output_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_prune_graph_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_reporting_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_snapshots_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_summarize_descriptions_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_text_analyzer_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_text_embedding_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_umap_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_update_output_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **assert_vector_store_configs**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **get_default_graphrag_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+
+### Imports
+
+- **from dataclasses**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.basic_search_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.cache_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.chunking_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.cluster_graph_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.community_reports_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.drift_search_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.embed_graph_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.extract_claims_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.extract_graph_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.extract_graph_nlp_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.global_search_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.graph_rag_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.input_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.language_model_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.local_search_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.prune_graph_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.reporting_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.snapshots_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.storage_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.summarize_descriptions_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.text_embedding_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.umap_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from graphrag.config.models.vector_store_config**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **from pydantic**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import BaseModel**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import BasicSearchConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import CacheConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import ChunkingConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import ClaimExtractionConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import ClusterGraphConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import CommunityReportsConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import DRIFTSearchConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import EmbedGraphConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import ExtractGraphConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import GlobalSearchConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import GraphRagConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import InputConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import LanguageModelConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import LocalSearchConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import PruneGraphConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import ReportingConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import SnapshotsConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import StorageConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import TextEmbeddingConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import UmapConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import VectorStoreConfig**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import asdict**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+- **import graphrag.config.defaults**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)
+
+### Types
+
+- **assert**: Defined in utils.py
+  - Link: [View in docs](./utils.py_docs.md)

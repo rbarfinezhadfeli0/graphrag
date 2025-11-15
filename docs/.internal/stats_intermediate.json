@@ -1,0 +1,13 @@
+{
+  "files_scanned": 614,
+  "files_readable": 533,
+  "files_binary": 67,
+  "files_skipped": 0,
+  "docs_created": 1200,
+  "keywords_extracted": 9491,
+  "words_generated": 386493,
+  "bytes_written": 4123173,
+  "errors": [],
+  "progress": "600/614",
+  "timestamp": "2025-11-15T12:46:51.321210"
+}

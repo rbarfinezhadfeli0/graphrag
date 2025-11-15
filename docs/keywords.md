@@ -1,0 +1,1742 @@
+# Global Keywords Index
+
+This document contains all keywords extracted from the entire repository, organized alphabetically.
+
+---
+
+
+## _
+
+- **__assert_indexer_outputs**: Found in folders: tests/smoke
+- **__call__**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/language_model/providers/litellm, graphrag/logger, graphrag/query/structured_search/drift_search, unified-search-app/app/knowledge_loader/data_sources
+- **__contains__**: Found in folders: graphrag/factory
+- **__eq__**: Found in folders: graphrag/query/structured_search/drift_search
+- **__hash__**: Found in folders: graphrag/query/structured_search/drift_search
+- **__init__**: Found in folders: graphrag/cache, graphrag/callbacks, graphrag/config, graphrag/factory, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/index/text_splitting, graphrag/index/typing, graphrag/index/utils, graphrag/language_model, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, graphrag/language_model/providers/litellm/services/rate_limiter, graphrag/language_model/providers/litellm/services/retry, graphrag/language_model/response, graphrag/logger, graphrag/query/context_builder, graphrag/query/question_gen, graphrag/query/structured_search, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, graphrag/query/structured_search/local_search, graphrag/storage, graphrag/tokenizer, graphrag/utils, graphrag/vector_stores, root, tests, tests/integration/cache, tests/integration/language_model, tests/integration/storage, tests/integration/vector_stores, tests/unit/query/context_builder, unified-search-app/app/knowledge_loader/data_sources, unified-search-app/app/state
+- **__new__**: Found in folders: graphrag/factory, graphrag/language_model
+- **__repr__**: Found in folders: graphrag/config, graphrag/config/models, graphrag/index/operations/embed_text, graphrag/index/operations/extract_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, unified-search-app/app/state
+- **__run_indexer**: Found in folders: tests/smoke
+- **__run_query**: Found in folders: tests/smoke
+- **__str__**: Found in folders: graphrag/config, graphrag/config/models, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/prompt_tune, graphrag/query/context_builder
+- **_abfs_url**: Found in folders: graphrag/storage
+- **_antijoin_reports**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_apply_overrides**: Found in folders: graphrag/config
+- **_at_level**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_base_acompletion**: Found in folders: graphrag/language_model/providers/litellm
+- **_base_aembedding**: Found in folders: graphrag/language_model/providers/litellm
+- **_base_completion**: Found in folders: graphrag/language_model/providers/litellm
+- **_base_embedding**: Found in folders: graphrag/language_model/providers/litellm
+- **_blobname**: Found in folders: graphrag/storage
+- **_build_community_context**: Found in folders: graphrag/query/structured_search/local_search
+- **_build_local_context**: Found in folders: graphrag/query/structured_search/local_search
+- **_build_mixed_context**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_build_text_unit_context**: Found in folders: graphrag/query/structured_search/local_search
+- **_clean_claim**: Found in folders: graphrag/index/operations/extract_covariates
+- **_compute_community_weights**: Found in folders: graphrag/query/context_builder
+- **_compute_leiden_communities**: Found in folders: graphrag/index/operations
+- **_container_exists**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **_convert_report_context_to_df**: Found in folders: graphrag/query/context_builder
+- **_copy_previous_output**: Found in folders: graphrag/index/run
+- **_covariates**: Found in folders: graphrag/index/workflows
+- **_create_base_completions**: Found in folders: graphrag/language_model/providers/litellm
+- **_create_base_embeddings**: Found in folders: graphrag/language_model/providers/litellm
+- **_create_cache**: Found in folders: graphrag/language_model/providers/fnllm
+- **_create_cache_key**: Found in folders: graphrag/cache
+- **_create_completions**: Found in folders: graphrag/language_model/providers/litellm
+- **_create_container**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **_create_database**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **_create_embeddings**: Found in folders: graphrag/language_model/providers/litellm
+- **_create_error_handler**: Found in folders: graphrag/language_model/providers/fnllm
+- **_create_openai_config**: Found in folders: graphrag/language_model/providers/fnllm
+- **_create_progress_status**: Found in folders: graphrag/storage
+- **_create_strongly_connected_graph**: Found in folders: tests/unit/indexing/graph/utils
+- **_create_strongly_connected_graph_with_edges_flipped**: Found in folders: tests/unit/indexing/graph/utils
+- **_create_text_batches**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_create_vector_store**: Found in folders: graphrag/index/operations/embed_text
+- **_cut_batch**: Found in folders: graphrag/query/context_builder
+- **_database_exists**: Found in folders: graphrag/vector_stores
+- **_degree_colname**: Found in folders: graphrag/index/operations
+- **_delete_container**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **_delete_database**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **_derive_from_rows_base**: Found in folders: graphrag/index/utils
+- **_drop_community_level**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_dump_json**: Found in folders: graphrag/index/run
+- **_embed_text**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_entities**: Found in folders: graphrag/index/workflows
+- **_execute**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_extract_edges**: Found in folders: graphrag/index/operations/build_noun_graph
+- **_extract_nodes**: Found in folders: graphrag/index/operations/build_noun_graph
+- **_filter_raw_embeddings**: Found in folders: graphrag/index/operations/layout_graph
+- **_filter_relationships**: Found in folders: graphrag/query/context_builder
+- **_filter_under_community_level**: Found in folders: graphrag/query
+- **_generate_report**: Found in folders: graphrag/index/operations/summarize_communities
+- **_get_base_path**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **_get_community_df**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_get_config_path**: Found in folders: graphrag/config
+- **_get_container**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **_get_context_string**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_get_edge_key**: Found in folders: graphrag/index/utils
+- **_get_header**: Found in folders: graphrag/query/context_builder
+- **_get_index_name**: Found in folders: graphrag/index/operations/embed_text
+- **_get_kwargs**: Found in folders: graphrag/language_model/providers/litellm
+- **_get_log_type**: Found in folders: graphrag/logger
+- **_get_method**: Found in folders: graphrag/api
+- **_get_num_total**: Found in folders: graphrag/index/operations/chunk_text
+- **_get_parameters**: Found in folders: graphrag/language_model/providers/litellm
+- **_get_prefix**: Found in folders: graphrag/storage
+- **_get_splitter**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_get_subcontext_df**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_get_text_output**: Found in folders: graphrag/index/operations/summarize_communities
+- **_get_upper_threshold_by_std**: Found in folders: graphrag/index/operations
+- **_get_value**: Found in folders: graphrag/query/input/loaders
+- **_group_and_resolve_entities**: Found in folders: graphrag/index/update
+- **_hash**: Found in folders: graphrag/language_model/providers/litellm
+- **_index_cli**: Found in folders: graphrag/cli
+- **_init_batch**: Found in folders: graphrag/query/context_builder
+- **_initialize_cli**: Found in folders: graphrag/cli
+- **_is_included**: Found in folders: graphrag/query/context_builder
+- **_join**: Found in folders: graphrag/index/workflows
+- **_keyname**: Found in folders: graphrag/storage
+- **_load_dotenv**: Found in folders: graphrag/config
+- **_load_fixtures**: Found in folders: tests/smoke
+- **_load_strategy**: Found in folders: graphrag/index/operations/extract_graph
+- **_map_ids**: Found in folders: graphrag/query/structured_search/basic_search
+- **_map_response_single_batch**: Found in folders: graphrag/query/structured_search/global_search
+- **_merge_covariates**: Found in folders: graphrag/index/workflows
+- **_merge_entities**: Found in folders: graphrag/index/operations/extract_graph
+- **_merge_relationships**: Found in folders: graphrag/index/operations/extract_graph
+- **_notebook_run**: Found in folders: tests/notebook
+- **_parse**: Found in folders: graphrag/config
+- **_parse_claim_tuples**: Found in folders: graphrag/index/operations/extract_covariates
+- **_parse_env_variables**: Found in folders: graphrag/config
+- **_parse_search_response**: Found in folders: graphrag/query/structured_search/global_search
+- **_prep_claims**: Found in folders: graphrag/index/workflows
+- **_prep_edges**: Found in folders: graphrag/index/workflows
+- **_prep_nodes**: Found in folders: graphrag/index/workflows
+- **_prep_tables**: Found in folders: tests/verbs
+- **_prepare_embed_texts**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_prepare_records**: Found in folders: graphrag/query/input/loaders
+- **_prepare_reports_at_level**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_process_document**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **_process_primer_results**: Found in folders: graphrag/query/structured_search/drift_search
+- **_process_results**: Found in folders: graphrag/index/operations/extract_graph
+- **_prompt_tune_cli**: Found in folders: graphrag/cli
+- **_query_cli**: Found in folders: graphrag/cli
+- **_rank_report_context**: Found in folders: graphrag/query/context_builder
+- **_read_env**: Found in folders: graphrag/config
+- **_read_file**: Found in folders: graphrag/storage
+- **_reconstitute_embeddings**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **_reduce_response**: Found in folders: graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search
+- **_reduce_response_streaming**: Found in folders: graphrag/query/structured_search/drift_search
+- **_register_signal_handlers**: Found in folders: graphrag/cli
+- **_relationships**: Found in folders: graphrag/index/workflows
+- **_report_context_text**: Found in folders: graphrag/query/context_builder
+- **_resolve_output_files**: Found in folders: graphrag/cli
+- **_run_embeddings**: Found in folders: graphrag/index/workflows
+- **_run_extractor**: Found in folders: graphrag/index/operations/summarize_communities
+- **_run_index**: Found in folders: graphrag/cli
+- **_run_layout**: Found in folders: graphrag/index/operations/layout_graph
+- **_run_pipeline**: Found in folders: graphrag/index/run
+- **_run_rate_limiter**: Found in folders: tests/unit/litellm_services
+- **_sample_chunks_from_embeddings**: Found in folders: graphrag/prompt_tune/loader
+- **_search_for_config_in_root_dir**: Found in folders: graphrag/config
+- **_search_step**: Found in folders: graphrag/query/structured_search/drift_search
+- **_set_df_json**: Found in folders: graphrag/storage
+- **_set_df_parquet**: Found in folders: graphrag/storage
+- **_sort_and_trim_context**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **_sort_source_target**: Found in folders: graphrag/index/utils
+- **_stabilize_graph**: Found in folders: graphrag/index/utils
+- **_stream_reduce_response**: Found in folders: graphrag/query/structured_search/global_search
+- **_summarize_descriptions**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **_summarize_descriptions_with_llm**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **_tag_noun_phrases**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **_text_embed_in_memory**: Found in folders: graphrag/index/operations/embed_text
+- **_text_embed_with_vector_store**: Found in folders: graphrag/index/operations/embed_text
+- **_unpack_descriptions**: Found in folders: graphrag/index/operations/extract_graph
+- **_unpack_source_ids**: Found in folders: graphrag/index/operations/extract_graph
+- **_update_and_merge_communities**: Found in folders: graphrag/index/update
+- **_update_and_merge_community_reports**: Found in folders: graphrag/index/update
+- **_update_and_merge_relationships**: Found in folders: graphrag/index/update
+- **_update_and_merge_text_units**: Found in folders: graphrag/index/workflows
+- **_update_cli**: Found in folders: graphrag/cli
+- **_update_communities**: Found in folders: graphrag/index/workflows
+- **_update_community_reports**: Found in folders: graphrag/index/workflows
+- **_update_covariates**: Found in folders: graphrag/index/workflows
+- **_update_entities_and_relationships**: Found in folders: graphrag/index/workflows
+- **_update_text_units**: Found in folders: graphrag/index/workflows
+- **_validate_api_base**: Found in folders: graphrag/config/models
+- **_validate_api_key**: Found in folders: graphrag/config/models
+- **_validate_api_version**: Found in folders: graphrag/config/models
+- **_validate_auth_type**: Found in folders: graphrag/config/models
+- **_validate_azure_settings**: Found in folders: graphrag/config/models
+- **_validate_data**: Found in folders: graphrag/index/workflows
+- **_validate_db_uri**: Found in folders: graphrag/config/models
+- **_validate_deployment_name**: Found in folders: graphrag/config/models
+- **_validate_embeddings_schema**: Found in folders: graphrag/config/models
+- **_validate_encoding_model**: Found in folders: graphrag/config/models
+- **_validate_factories**: Found in folders: graphrag/config/models
+- **_validate_input_base_dir**: Found in folders: graphrag/config/models
+- **_validate_input_pattern**: Found in folders: graphrag/config/models
+- **_validate_max_retries**: Found in folders: graphrag/config/models
+- **_validate_model**: Found in folders: graphrag/config/models
+- **_validate_model_provider**: Found in folders: graphrag/config/models
+- **_validate_models**: Found in folders: graphrag/config/models
+- **_validate_multi_output_base_dirs**: Found in folders: graphrag/config/models
+- **_validate_output_base_dir**: Found in folders: graphrag/config/models
+- **_validate_rate_limiter_services**: Found in folders: graphrag/config/models
+- **_validate_reporting_base_dir**: Found in folders: graphrag/config/models
+- **_validate_requests_per_minute**: Found in folders: graphrag/config/models
+- **_validate_retry_services**: Found in folders: graphrag/config/models
+- **_validate_root_dir**: Found in folders: graphrag/config/models
+- **_validate_schema**: Found in folders: graphrag/config/models
+- **_validate_tokens_per_minute**: Found in folders: graphrag/config/models
+- **_validate_type**: Found in folders: graphrag/config/models
+- **_validate_update_index_output_base_dir**: Found in folders: graphrag/config/models
+- **_validate_url**: Found in folders: graphrag/config/models
+- **_validate_vector_store_db_uri**: Found in folders: graphrag/config/models
+- **_wrapped_with_cache**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_cache_async**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_logging**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_logging_async**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_rate_limiter**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_rate_limiter_async**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_retries**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_wrapped_with_retries_async**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **_write_log**: Found in folders: graphrag/logger
+
+## A
+
+- **ABC**: Found in folders: graphrag/factory, graphrag/index/text_splitting, graphrag/language_model/providers/litellm/services/rate_limiter, graphrag/language_model/providers/litellm/services/retry, graphrag/query/context_builder, graphrag/query/llm, graphrag/query/question_gen, graphrag/query/structured_search, graphrag/tokenizer, graphrag/vector_stores, unified-search-app/app/knowledge_loader/data_sources
+- **ABCDEFG**: Found in folders: graphrag/query/llm
+- **ABFS**: Found in folders: graphrag/storage
+- **ABILA**: Found in folders: root, tests/fixtures/text/prompts
+- **ABOVE**: Found in folders: graphrag/query/context_builder
+- **achat**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **achat_stream**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **acquire**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter
+- **ACTION**: Found in folders: root
+- **action_token_ct**: Found in folders: graphrag/query/structured_search/drift_search
+- **adaptation**: Found in folders: graphrag/query
+- **add_action**: Found in folders: graphrag/query/structured_search/drift_search
+- **add_all_follow_ups**: Found in folders: graphrag/query/structured_search/drift_search
+- **add_turn**: Found in folders: graphrag/query/context_builder
+- **ADJ**: Found in folders: graphrag/config
+- **aembed**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **aembed_batch**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **AFixedModelCompletion**: Found in folders: graphrag/language_model/providers/litellm
+- **AFixedModelEmbedding**: Found in folders: graphrag/language_model/providers/litellm
+- **AGENCY**: Found in folders: graphrag/prompts/index, tests/verbs
+- **agenerate**: Found in folders: graphrag/query/question_gen
+- **ALHAMIA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, root
+- **ALI**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **ALL**: Found in folders: graphrag/prompt_tune
+- **ALL_CONTEXT**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **ALL_DETAILS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **analyze_structure**: Found in folders: root
+- **AND**: Found in folders: graphrag/storage, root
+- **and**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs, graphrag/api, graphrag/query/structured_search/drift_search, root, tests/integration/cache, tests/integration/language_model, tests/integration/logging, tests/integration/storage, tests/integration/vector_stores
+- **ANN**: Found in folders: graphrag/vector_stores, root
+- **ANSWER**: Found in folders: graphrag/query/structured_search/basic_search, graphrag/query/structured_search/local_search
+- **ANTI**: Found in folders: graphrag/prompts/index, tests/verbs
+- **antijoin**: Found in folders: graphrag/index/utils
+- **ANY**: Found in folders: root, tests/unit/indexing/operations/chunk_text
+- **AOAI**: Found in folders: root
+- **AOI**: Found in folders: graphrag/config/models, root
+- **API**: Found in folders: graphrag/api, graphrag/cli, graphrag/config, graphrag/config/models, graphrag/language_model/providers/fnllm, graphrag/utils, root, tests/unit/config
+- **API_KEY**: Found in folders: graphrag/config
+- **ApiKeyMissingError**: Found in folders: graphrag/config
+- **aretry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **ARG**: Found in folders: root
+- **argument**: Found in folders: root
+- **ARISING**: Found in folders: root
+- **ASADI**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **ASCII**: Found in folders: root
+- **ASSEMBLY**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **assert**: Found in folders: tests/integration/cache, tests/integration/vector_stores, tests/unit/config
+- **assert_basic_search_configs**: Found in folders: tests/unit/config
+- **assert_cache_configs**: Found in folders: tests/unit/config
+- **assert_chunking_configs**: Found in folders: tests/unit/config
+- **assert_cluster_graph_configs**: Found in folders: tests/unit/config
+- **assert_community_reports_configs**: Found in folders: tests/unit/config
+- **assert_drift_search_configs**: Found in folders: tests/unit/config
+- **assert_embed_graph_configs**: Found in folders: tests/unit/config
+- **assert_extract_claims_configs**: Found in folders: tests/unit/config
+- **assert_extract_graph_configs**: Found in folders: tests/unit/config
+- **assert_extract_graph_nlp_configs**: Found in folders: tests/unit/config
+- **assert_global_search_configs**: Found in folders: tests/unit/config
+- **assert_graphrag_configs**: Found in folders: tests/unit/config
+- **assert_input_configs**: Found in folders: tests/unit/config
+- **assert_language_model_configs**: Found in folders: tests/unit/config
+- **assert_local_search_configs**: Found in folders: tests/unit/config
+- **assert_max_num_values_per_period**: Found in folders: tests/unit/litellm_services
+- **assert_output_configs**: Found in folders: tests/unit/config
+- **assert_prune_graph_configs**: Found in folders: tests/unit/config
+- **assert_reporting_configs**: Found in folders: tests/unit/config
+- **assert_snapshots_configs**: Found in folders: tests/unit/config
+- **assert_stagger**: Found in folders: tests/unit/litellm_services
+- **assert_summarize_descriptions_configs**: Found in folders: tests/unit/config
+- **assert_text_analyzer_configs**: Found in folders: tests/unit/config
+- **assert_text_embedding_configs**: Found in folders: tests/unit/config
+- **assert_umap_configs**: Found in folders: tests/unit/config
+- **assert_update_output_configs**: Found in folders: tests/unit/config
+- **assert_vector_store_configs**: Found in folders: tests/unit/config
+- **ASSISTANT**: Found in folders: graphrag/query/context_builder
+- **ASYNC**: Found in folders: root
+- **async**: Found in folders: graphrag/query/structured_search/basic_search, graphrag/query/structured_search/local_search
+- **AsyncLitellmRequestFunc**: Found in folders: graphrag/language_model/providers/litellm
+- **AsyncType**: Found in folders: graphrag/config
+- **AURELIA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **AUTHORS**: Found in folders: root
+- **AuthType**: Found in folders: graphrag/config
+- **AUTO**: Found in folders: graphrag/prompt_tune, graphrag/prompt_tune/loader
+- **AZURE_AI_SEARCH_API_KEY**: Found in folders: tests/smoke
+- **AZURE_AI_SEARCH_URL_ENDPOINT**: Found in folders: tests/smoke
+- **AzureAISearchVectorStore**: Found in folders: graphrag/vector_stores
+- **AzureApiBaseMissingError**: Found in folders: graphrag/config
+- **AzureApiVersionMissingError**: Found in folders: graphrag/config
+- **AzureOpenAIChatFNLLM**: Found in folders: graphrag/language_model/providers/fnllm
+- **AzureOpenAIEmbeddingFNLLM**: Found in folders: graphrag/language_model/providers/fnllm
+
+## B
+
+- **BABA**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **BAILEY**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **BaseLLMCallback**: Found in folders: graphrag/callbacks
+- **BaseModelOutput**: Found in folders: graphrag/language_model/response
+- **BaseModelResponse**: Found in folders: graphrag/language_model/response
+- **BaseNounPhraseExtractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **BaseQuestionGen**: Found in folders: graphrag/query/question_gen
+- **BaseSearch**: Found in folders: graphrag/query/structured_search
+- **BaseVectorStore**: Found in folders: graphrag/vector_stores
+- **BASIC**: Found in folders: graphrag/cli, graphrag/config
+- **basic_search**: Found in folders: graphrag/api
+- **basic_search_streaming**: Found in folders: graphrag/api
+- **BASIC_SEARCH_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/basic_search
+- **BasicContextBuilder**: Found in folders: graphrag/query/context_builder
+- **BasicSearch**: Found in folders: graphrag/query/structured_search/basic_search
+- **BasicSearchConfig**: Found in folders: graphrag/config/models
+- **BasicSearchContext**: Found in folders: graphrag/query/structured_search/basic_search
+- **BATAGLANI**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, root
+- **batched**: Found in folders: graphrag/query/llm
+- **batched_import**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **BEFORE**: Found in folders: root
+- **BELLE**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **bin_time_intervals**: Found in folders: tests/unit/litellm_services
+- **BLE**: Found in folders: root
+- **BLOB_ACCOUNT_NAME**: Found in folders: unified-search-app, unified-search-app/app/knowledge_loader/data_sources
+- **BLOB_CONTAINER_NAME**: Found in folders: unified-search-app, unified-search-app/app/knowledge_loader/data_sources
+- **BLOB_STORAGE_CONNECTION_STRING**: Found in folders: tests/smoke
+- **BlobDatasource**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **BlobPipelineStorage**: Found in folders: graphrag/storage
+- **BlobWorkflowLogger**: Found in folders: graphrag/logger
+- **BOOK**: Found in folders: root
+- **bool**: Found in folders: graphrag/config
+- **BOOTSTRAP**: Found in folders: root
+- **bootstrap**: Found in folders: graphrag/index/operations/chunk_text
+- **build_community_context**: Found in folders: graphrag/query/context_builder
+- **build_context**: Found in folders: graphrag/query/context_builder, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, graphrag/query/structured_search/local_search
+- **build_covariates_context**: Found in folders: graphrag/query/context_builder
+- **build_entity_context**: Found in folders: graphrag/query/context_builder
+- **build_index**: Found in folders: graphrag/api
+- **build_level_context**: Found in folders: graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **build_local_context**: Found in folders: graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **build_mixed_context**: Found in folders: graphrag/index/operations/summarize_communities
+- **build_noun_graph**: Found in folders: graphrag/index/operations/build_noun_graph
+- **build_relationship_context**: Found in folders: graphrag/query/context_builder
+- **build_text_unit_context**: Found in folders: graphrag/query/context_builder
+- **BULLETIN**: Found in folders: tests/fixtures/text/prompts
+- **BUT**: Found in folders: root
+- **by_type**: Found in folders: root
+
+## C
+
+- **CacheConfig**: Found in folders: graphrag/config/models
+- **CacheFactory**: Found in folders: graphrag/cache
+- **CacheType**: Found in folders: graphrag/config
+- **calculate_graph_modularity**: Found in folders: graphrag/index/utils
+- **calculate_lcc_modularity**: Found in folders: graphrag/index/utils
+- **calculate_leaf_modularity**: Found in folders: graphrag/index/utils
+- **calculate_modularity**: Found in folders: graphrag/index/utils
+- **calculate_pmi_edge_weights**: Found in folders: graphrag/index/utils
+- **calculate_root_modularity**: Found in folders: graphrag/index/utils
+- **calculate_rrf_edge_weights**: Found in folders: graphrag/index/utils
+- **calculate_weighted_modularity**: Found in folders: graphrag/index/utils
+- **CALL**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **CARDINAL**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **CAROL**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **CASHION**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **categories**: Found in folders: graphrag/prompt_tune/generator
+- **CENTRAL**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, tests/fixtures/text/prompts
+- **CEO**: Found in folders: graphrag/prompts/query
+- **CFG**: Found in folders: graphrag/config, graphrag/config/models, graphrag/index/operations/build_noun_graph/np_extractors
+- **CFGNounPhraseExtractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **CHANGELOG**: Found in folders: root
+- **chat**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **chat_stream**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **ChatModel**: Found in folders: graphrag/language_model/protocol
+- **check_query_doc_encodings**: Found in folders: graphrag/query/structured_search/drift_search
+- **check_token_limit**: Found in folders: graphrag/index/text_splitting
+- **checks**: Found in folders: graphrag/language_model/providers/litellm
+- **child**: Found in folders: graphrag/cache, graphrag/language_model/cache, graphrag/language_model/providers/fnllm, graphrag/storage, tests/integration/cache, tests/integration/storage
+- **CHRISTMAS**: Found in folders: examples_notebooks/community_contrib/neo4j, tests/unit/indexing/graph/extractors/community_reports
+- **CHUNK_OVERLAP**: Found in folders: root
+- **CHUNK_SIZE**: Found in folders: root
+- **chunk_text**: Found in folders: graphrag/index/operations/chunk_text, graphrag/query/llm
+- **chunker**: Found in folders: graphrag/index/workflows
+- **chunker_with_logging**: Found in folders: graphrag/index/workflows
+- **ChunkingConfig**: Found in folders: graphrag/config/models
+- **ChunkStrategyType**: Found in folders: graphrag/config
+- **CITY**: Found in folders: tests/fixtures/text/prompts
+- **CLA**: Found in folders: root
+- **CLAIM**: Found in folders: graphrag/data_model, root
+- **CLAIM_DETAILS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **CLAIM_STATUS**: Found in folders: graphrag/data_model, graphrag/index/workflows
+- **CLAIM_SUBJECT**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **ClaimExtractionConfig**: Found in folders: graphrag/config/models
+- **ClaimExtractor**: Found in folders: graphrag/index/operations/extract_covariates
+- **class**: Found in folders: graphrag/config, graphrag/data_model, graphrag/index/operations/chunk_text, graphrag/index/operations/embed_graph, graphrag/index/operations/embed_text/strategies, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/layout_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/index/typing, graphrag/index/update, graphrag/logger, graphrag/query/context_builder, graphrag/query/question_gen, graphrag/query/structured_search, graphrag/vector_stores, unified-search-app/app/knowledge_loader, unified-search-app/app/knowledge_loader/data_sources, unified-search-app/app/rag, unified-search-app/app/ui
+- **clean_str**: Found in folders: graphrag/index/utils
+- **cleanup**: Found in folders: tests/smoke
+- **clear**: Found in folders: graphrag/cache, graphrag/language_model/cache, graphrag/language_model/providers/fnllm, graphrag/storage, graphrag/vector_stores, tests/integration/cache, tests/integration/storage
+- **CLI**: Found in folders: graphrag/cli, graphrag/config, graphrag/prompt_tune, graphrag/query, graphrag/utils, root
+- **cluster_graph**: Found in folders: graphrag/index/operations
+- **ClusterGraphConfig**: Found in folders: graphrag/config/models
+- **CODEOWNERS**: Found in folders: root
+- **COGNITIVE_SERVICES_AUDIENCE**: Found in folders: graphrag/config, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm
+- **COMMITTEE**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **COMMUNITIES_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/update, graphrag/index/workflows, tests/verbs
+- **COMMUNITY**: Found in folders: graphrag/data_model
+- **COMMUNITY_CHILDREN**: Found in folders: graphrag/data_model
+- **COMMUNITY_ID**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **COMMUNITY_LEVEL**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs, graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **COMMUNITY_PARENT**: Found in folders: graphrag/data_model
+- **COMMUNITY_REPORT_PROMPT**: Found in folders: graphrag/cli, graphrag/index/operations/summarize_communities, graphrag/prompts/index
+- **COMMUNITY_REPORT_SUMMARIZATION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **COMMUNITY_REPORT_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **COMMUNITY_REPORT_TEXT_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/index
+- **COMMUNITY_REPORTS_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/operations, graphrag/index/update, tests/verbs
+- **COMMUNITY_SUMMARIZATION_FILENAME**: Found in folders: graphrag/cli, graphrag/prompt_tune/generator
+- **COMMUNITY_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **community_to_color**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **CommunityReport**: Found in folders: graphrag/index/operations/summarize_communities
+- **CommunityReportResponse**: Found in folders: graphrag/index/operations/summarize_communities
+- **CommunityReportsConfig**: Found in folders: graphrag/config/models
+- **CommunityReportsExtractor**: Found in folders: graphrag/index/operations/summarize_communities
+- **COMPANY**: Found in folders: graphrag/prompts/index, tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence, tests/verbs
+- **COMPANY_A**: Found in folders: tests/verbs
+- **COMPANY_B**: Found in folders: tests/verbs
+- **compare_outputs**: Found in folders: tests/verbs
+- **compat**: Found in folders: graphrag/index/update
+- **COMPETITIVE**: Found in folders: graphrag/prompts/index, tests/verbs
+- **COMPLETE**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, root
+- **completer**: Found in folders: graphrag/cli
+- **compute_degree**: Found in folders: graphrag/index/operations
+- **compute_edge_combined_degree**: Found in folders: graphrag/index/operations
+- **compute_score**: Found in folders: graphrag/query/structured_search/drift_search
+- **compute_umap_positions**: Found in folders: graphrag/index/operations/layout_graph
+- **concat_dataframes**: Found in folders: graphrag/index/update
+- **CONFIG_AUTOCOMPLETE**: Found in folders: graphrag/cli
+- **config_context**: Found in folders: graphrag/config
+- **ConflictingSettingsError**: Found in folders: graphrag/config
+- **conflicts**: Found in folders: graphrag/config/models
+- **connect**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **CONNECTION**: Found in folders: root
+- **ConsoleWorkflowCallbacks**: Found in folders: graphrag/callbacks
+- **content**: Found in folders: graphrag/language_model/response
+- **CONTEXT**: Found in folders: graphrag/data_model
+- **CONTEXT_EXCEED_FLAG**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **CONTEXT_SIZE**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **CONTEXT_STRING**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **CONTINUE_PROMPT**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/prompts/index
+- **CONTRACT**: Found in folders: root
+- **CONTRIBUTING**: Found in folders: examples_notebooks/community_contrib, root
+- **ConversationHistory**: Found in folders: graphrag/query/context_builder
+- **ConversationRole**: Found in folders: graphrag/query/context_builder
+- **convert_entities_to_dicts**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **convert_numbered_list_to_array**: Found in folders: unified-search-app/app/ui
+- **convert_relationships_to_dicts**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **convert_reports_to_df**: Found in folders: graphrag/query/structured_search/drift_search
+- **COPY**: Found in folders: unified-search-app
+- **COPYRIGHT**: Found in folders: root
+- **CORRUPTION**: Found in folders: graphrag/prompts/index
+- **COSINE**: Found in folders: graphrag/vector_stores
+- **cosine_similarity**: Found in folders: graphrag/vector_stores
+- **CosmosDBPipelineStorage**: Found in folders: graphrag/storage
+- **CosmosDBVectorStore**: Found in folders: graphrag/vector_stores
+- **count_relationships**: Found in folders: graphrag/query/context_builder
+- **COVARIATE_IDS**: Found in folders: graphrag/data_model
+- **COVARIATE_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **COVARIATES_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/workflows, tests/verbs
+- **CPU**: Found in folders: root
+- **CPY**: Found in folders: root
+- **create**: Found in folders: graphrag/factory
+- **create_base_text_units**: Found in folders: graphrag/index/workflows
+- **create_blob_cache**: Found in folders: graphrag/cache
+- **create_blob_logger**: Found in folders: graphrag/logger
+- **create_cache**: Found in folders: graphrag/cache, tests/unit/indexing/cache
+- **create_cache_from_config**: Found in folders: graphrag/utils
+- **create_callback_chain**: Found in folders: graphrag/index/run
+- **create_chat_model**: Found in folders: graphrag/language_model
+- **create_communities**: Found in folders: graphrag/index/workflows
+- **create_community_reports**: Found in folders: graphrag/index/workflows
+- **create_community_reports_text**: Found in folders: graphrag/index/workflows
+- **create_community_summarization_prompt**: Found in folders: graphrag/prompt_tune/generator
+- **create_cosmosdb_cache**: Found in folders: graphrag/cache
+- **create_covariate**: Found in folders: graphrag/index/operations/extract_covariates
+- **create_datasource**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **create_embedding_model**: Found in folders: graphrag/language_model
+- **create_entity_summarization_prompt**: Found in folders: graphrag/prompt_tune/generator
+- **create_extract_graph_prompt**: Found in folders: graphrag/prompt_tune/generator
+- **create_file_cache**: Found in folders: graphrag/cache
+- **create_file_logger**: Found in folders: graphrag/logger
+- **create_final_documents**: Found in folders: graphrag/index/workflows
+- **create_final_text_units**: Found in folders: graphrag/index/workflows
+- **create_full_graph_ui**: Found in folders: unified-search-app/app/ui
+- **create_graph**: Found in folders: graphrag/index/operations
+- **create_graphrag_config**: Found in folders: graphrag/config
+- **create_index_name**: Found in folders: graphrag/config
+- **create_input**: Found in folders: graphrag/index/input
+- **create_logger**: Found in folders: graphrag/logger
+- **create_memory_cache**: Found in folders: graphrag/cache
+- **create_mock_llm**: Found in folders: tests/unit/indexing/verbs/helpers
+- **create_noop_cache**: Found in folders: graphrag/cache
+- **create_noun_phrase_extractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **create_pipeline**: Found in folders: graphrag/index/workflows
+- **create_questions_list_ui**: Found in folders: unified-search-app/app/ui
+- **create_report_details_ui**: Found in folders: unified-search-app/app/ui
+- **create_report_list_ui**: Found in folders: unified-search-app/app/ui
+- **create_row_from_claim_data**: Found in folders: graphrag/index/operations/extract_covariates
+- **create_run_context**: Found in folders: graphrag/index/run
+- **create_side_bar**: Found in folders: unified-search-app/app/ui
+- **create_storage**: Found in folders: graphrag/storage
+- **create_storage_from_config**: Found in folders: graphrag/utils
+- **create_test_context**: Found in folders: tests/verbs
+- **create_vector_store**: Found in folders: graphrag/vector_stores
+- **CreateCommunityReportsStrategyType**: Found in folders: graphrag/index/operations/summarize_communities
+- **CREATION_DATE**: Found in folders: graphrag/data_model
+- **CSS**: Found in folders: root
+- **CST**: Found in folders: graphrag/prompts/index
+- **CSV**: Found in folders: graphrag/config
+- **CUSTOM_API_KEY**: Found in folders: tests/unit/config
+- **custom_cache_class**: Found in folders: tests/integration/cache
+- **custom_storage_class**: Found in folders: tests/integration/storage
+- **custom_vector_store_class**: Found in folders: tests/integration/vector_stores
+- **CustomCache**: Found in folders: tests/integration/cache
+- **CustomChatModel**: Found in folders: tests/integration/language_model
+- **CustomEmbeddingModel**: Found in folders: tests/integration/language_model
+- **CustomStorage**: Found in folders: tests/integration/storage
+- **CustomVectorStore**: Found in folders: tests/integration/vector_stores
+- **CVE**: Found in folders: root
+
+## D
+
+- **DAMAGES**: Found in folders: root
+- **DATA**: Found in folders: graphrag/prompt_tune/prompt
+- **DATA_ROOT**: Found in folders: unified-search-app, unified-search-app/app/knowledge_loader/data_sources
+- **dataset_name**: Found in folders: unified-search-app/app
+- **Datasource**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **DATE**: Found in folders: graphrag/config, graphrag/prompts/index
+- **DATE_FORMAT**: Found in folders: graphrag/logger
+- **DAY**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **DEALINGS**: Found in folders: root
+- **DEBUG**: Found in folders: graphrag/logger, tests/smoke
+- **decode**: Found in folders: graphrag/index/operations/chunk_text, graphrag/tokenizer, tests/unit/indexing/text_splitting
+- **decompose_query**: Found in folders: graphrag/query/structured_search/drift_search
+- **decorator**: Found in folders: tests/smoke
+- **DEF**: Found in folders: graphrag/query/llm
+- **DEFAULT_CHAT_MODEL**: Found in folders: graphrag/config, tests/unit/config, tests/verbs
+- **DEFAULT_CHAT_MODEL_AUTH_TYPE**: Found in folders: graphrag/config
+- **DEFAULT_CHAT_MODEL_CONFIG**: Found in folders: tests/unit/config, tests/verbs
+- **DEFAULT_CHAT_MODEL_ID**: Found in folders: graphrag/config, graphrag/config/models, tests/unit/config, tests/verbs
+- **DEFAULT_CHAT_MODEL_TYPE**: Found in folders: graphrag/config, tests/unit/config, tests/verbs
+- **DEFAULT_COMPLETION_DELIMITER**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **DEFAULT_EMBEDDING_BATCH_SIZE**: Found in folders: graphrag/index/operations/embed_text
+- **DEFAULT_EMBEDDING_MODEL**: Found in folders: graphrag/config, tests/unit/config, tests/verbs
+- **DEFAULT_EMBEDDING_MODEL_AUTH_TYPE**: Found in folders: graphrag/config
+- **DEFAULT_EMBEDDING_MODEL_CONFIG**: Found in folders: tests/unit/config, tests/verbs
+- **DEFAULT_EMBEDDING_MODEL_ID**: Found in folders: graphrag/config, graphrag/config/models, tests/unit/config, tests/verbs
+- **DEFAULT_EMBEDDING_MODEL_TYPE**: Found in folders: graphrag/config, tests/unit/config, tests/verbs
+- **DEFAULT_ENTITY_TYPES**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **DEFAULT_LOG_FILENAME**: Found in folders: graphrag/logger, tests/integration/logging
+- **DEFAULT_MODEL_CONFIG**: Found in folders: tests/unit/config, tests/verbs
+- **DEFAULT_MODEL_PROVIDER**: Found in folders: graphrag/config, tests/unit/config, tests/verbs
+- **DEFAULT_OUTPUT_BASE_DIR**: Found in folders: graphrag/config
+- **DEFAULT_RATE_LIMITER_SERVICES**: Found in folders: graphrag/config, graphrag/language_model/providers/litellm/services/rate_limiter
+- **DEFAULT_RECORD_DELIMITER**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **DEFAULT_RETRY_SERVICES**: Found in folders: graphrag/config, graphrag/language_model/providers/litellm/services/retry
+- **DEFAULT_TASK**: Found in folders: graphrag/prompt_tune, graphrag/prompt_tune/generator
+- **DEFAULT_TUPLE_DELIMITER**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **DEFAULT_VECTOR_SIZE**: Found in folders: graphrag/config/models
+- **DEFAULT_VECTOR_STORE_ID**: Found in folders: graphrag/config
+- **definition**: Found in folders: graphrag/cache, graphrag/config, graphrag/index/operations/chunk_text, graphrag/index/operations/embed_graph, graphrag/index/operations/embed_text, graphrag/index/operations/embed_text/strategies, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/layout_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/index/text_splitting, graphrag/index/typing, graphrag/storage, unified-search-app/app/knowledge_loader, unified-search-app/app/knowledge_loader/data_sources, unified-search-app/app/rag, unified-search-app/app/ui
+- **DELETE**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **delete**: Found in folders: graphrag/cache, graphrag/storage, tests/integration/cache, tests/integration/storage
+- **delete_table_from_storage**: Found in folders: graphrag/utils
+- **derive_from_rows**: Found in folders: graphrag/index/utils
+- **derive_from_rows_asyncio**: Found in folders: graphrag/index/utils
+- **derive_from_rows_asyncio_threads**: Found in folders: graphrag/index/utils
+- **DESCRIPTION**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **DESCRIPTION_LIST_KEY**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **DescriptionSummarizeRow**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **deserialize**: Found in folders: graphrag/query/structured_search/drift_search
+- **DET**: Found in folders: graphrag/config
+- **DETACH**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **DETAILED**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index, tests/fixtures/text/prompts
+- **detect_file_type**: Found in folders: root
+- **detect_language**: Found in folders: graphrag/prompt_tune/generator
+- **DETECT_LANGUAGE_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **DEVELOPING**: Found in folders: root
+- **dict_has_keys_with_types**: Found in folders: graphrag/index/utils
+- **dir_exist**: Found in folders: graphrag/utils
+- **directly**: Found in folders: tests/integration/cache, tests/integration/storage, tests/integration/vector_stores
+- **display_citations**: Found in folders: unified-search-app/app/ui
+- **display_graph_citations**: Found in folders: unified-search-app/app/ui
+- **display_search_result**: Found in folders: unified-search-app/app/ui
+- **do_summarize_descriptions**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **DocSelectionType**: Found in folders: graphrag/prompt_tune
+- **DOCUMENT_IDS**: Found in folders: graphrag/data_model
+- **DOCUMENTATION**: Found in folders: root
+- **DOCUMENTS_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/workflows, tests/verbs
+- **done**: Found in folders: graphrag/logger
+- **DOTALL**: Found in folders: graphrag/query/llm
+- **download_if_not_exists**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **DRIFT**: Found in folders: graphrag/api, graphrag/cli, graphrag/config, graphrag/prompts/query, graphrag/query/context_builder, graphrag/query/structured_search/drift_search, graphrag/vector_stores, root
+- **DRIFT_LOCAL_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/drift_search
+- **DRIFT_PRIMER_PROMPT**: Found in folders: graphrag/prompts/query, graphrag/query/structured_search/drift_search
+- **DRIFT_REDUCE_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/drift_search
+- **drift_search**: Found in folders: graphrag/api
+- **drift_search_streaming**: Found in folders: graphrag/api
+- **DriftAction**: Found in folders: graphrag/query/structured_search/drift_search
+- **DRIFTContextBuilder**: Found in folders: graphrag/query/context_builder
+- **DRIFTPrimer**: Found in folders: graphrag/query/structured_search/drift_search
+- **DRIFTSearch**: Found in folders: graphrag/query/structured_search/drift_search
+- **DRIFTSearchConfig**: Found in folders: graphrag/config/models
+- **DRIFTSearchContextBuilder**: Found in folders: graphrag/query/structured_search/drift_search
+- **drop_columns**: Found in folders: graphrag/index/utils
+- **DTZ**: Found in folders: root
+- **DURKE**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **DUTCH**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **DynamicCommunitySelection**: Found in folders: graphrag/query/context_builder
+
+## E
+
+- **EBOOK**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **EDGE**: Found in folders: graphrag/data_model
+- **EDGE_DEGREE**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **EDGE_DETAILS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **EDGE_SOURCE**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **EDGE_TARGET**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **edge_to_source_community**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **EDGE_WEIGHT**: Found in folders: graphrag/data_model, graphrag/index/operations
+- **embed**: Found in folders: graphrag/index/operations/embed_text/strategies, graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **embed_batch**: Found in folders: graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, tests, tests/integration/language_model
+- **embed_community_reports**: Found in folders: graphrag/query
+- **embed_graph**: Found in folders: graphrag/index/operations/embed_graph
+- **embed_node2vec**: Found in folders: graphrag/index/operations/embed_graph
+- **embed_text**: Found in folders: graphrag/index/operations/embed_text
+- **EmbeddingModel**: Found in folders: graphrag/language_model/protocol
+- **EmbedGraphConfig**: Found in folders: graphrag/config/models
+- **emit**: Found in folders: graphrag/logger
+- **EN_STOP_WORDS**: Found in folders: graphrag/config, graphrag/index/operations/build_noun_graph/np_extractors
+- **encapsulates**: Found in folders: graphrag/query/structured_search/drift_search
+- **encode**: Found in folders: graphrag/index/operations/chunk_text, graphrag/tokenizer, tests/unit/indexing/text_splitting
+- **ENCODING_MODEL**: Found in folders: graphrag/config, graphrag/query/llm, graphrag/tokenizer
+- **END**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **ENTITIES_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/operations, graphrag/index/update, tests/verbs
+- **ENTITY**: Found in folders: graphrag/prompt_tune/prompt
+- **ENTITY_DEGREE**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **ENTITY_IDS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **ENTITY_NAME_KEY**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **ENTITY_RELATIONSHIPS_GENERATION_JSON_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **ENTITY_RELATIONSHIPS_GENERATION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **ENTITY_SUMMARIZATION_FILENAME**: Found in folders: graphrag/cli, graphrag/prompt_tune/generator
+- **ENTITY_SUMMARIZATION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **ENTITY_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **ENTITY_TYPE_GENERATION_JSON_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **ENTITY_TYPE_GENERATION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **EntityTypesResponse**: Found in folders: graphrag/prompt_tune/generator
+- **EntityVectorStoreKey**: Found in folders: graphrag/query/context_builder
+- **ENTRYPOINT**: Found in folders: unified-search-app
+- **env**: Found in folders: graphrag/config
+- **ENV**: Found in folders: unified-search-app
+- **EnvironmentReader**: Found in folders: graphrag/config
+- **envvar_prefix**: Found in folders: graphrag/config
+- **EQUAL**: Found in folders: graphrag/query/context_builder
+- **ERA**: Found in folders: root
+- **ERROR**: Found in folders: graphrag/logger, tests/integration/logging
+- **EVENT**: Found in folders: root
+- **EVERYTHING**: Found in folders: graphrag/prompt_tune/prompt
+- **EXAMPLE**: Found in folders: graphrag/prompt_tune/prompt
+- **EXAMPLE_EXTRACTION_TEMPLATE**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **exclude_nouns**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **EXCLUDED_PATH**: Found in folders: tests/notebook
+- **execute**: Found in folders: graphrag/index/utils
+- **execute_row_protected**: Found in folders: graphrag/index/utils
+- **execute_task**: Found in folders: graphrag/index/utils
+- **expand_query**: Found in folders: graphrag/query/structured_search/drift_search
+- **EXPLANATION**: Found in folders: graphrag/data_model, graphrag/prompt_tune/template, graphrag/prompts/index, tests/fixtures/text/prompts
+- **explode_communities**: Found in folders: graphrag/index/operations/summarize_communities
+- **ExponentialRetry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **EXPOSE**: Found in folders: unified-search-app
+- **EXPRESS**: Found in folders: root
+- **Extension**: Found in folders: .github, .github/ISSUE_TEMPLATE, .github/workflows, .semversioner, .vscode, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data, root, tests/fixtures/azure, tests/fixtures/min-csv, tests/fixtures/text, tests/unit/config/fixtures/minimal_config, tests/unit/config/fixtures/minimal_config_missing_env_var, tests/unit/indexing/input/data/multiple-jsons, tests/unit/indexing/input/data/one-json-multiple-objects, tests/unit/indexing/input/data/one-json-one-object, tests/verbs/data, unified-search-app, unified-search-app/images
+- **extract**: Found in folders: graphrag/index/operations/build_noun_graph, graphrag/index/operations/build_noun_graph/np_extractors
+- **extract_cfg_matches**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **EXTRACT_CLAIMS_PROMPT**: Found in folders: graphrag/cli, graphrag/index/operations/extract_covariates, graphrag/prompts/index
+- **extract_covariates**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/workflows
+- **extract_graph**: Found in folders: graphrag/index/operations/extract_graph, graphrag/index/workflows
+- **EXTRACT_GRAPH_FILENAME**: Found in folders: graphrag/cli, graphrag/prompt_tune/generator
+- **extract_graph_nlp**: Found in folders: graphrag/index/workflows
+- **extract_keywords**: Found in folders: root
+- **ExtractEntityStrategyType**: Found in folders: graphrag/index/operations/extract_graph
+- **ExtractGraphConfig**: Found in folders: graphrag/config/models
+- **ExtractGraphNLPConfig**: Found in folders: graphrag/config/models
+
+## F
+
+- **Factory**: Found in folders: graphrag/factory
+- **FAKE_API_KEY**: Found in folders: tests/unit/config, tests/verbs
+- **FALSE**: Found in folders: graphrag/prompts/index
+- **FAN**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **FAQ**: Found in folders: root
+- **FBT**: Found in folders: root
+- **file_exist**: Found in folders: graphrag/utils
+- **file_type**: Found in folders: root
+- **Filename**: Found in folders: .github, .github/ISSUE_TEMPLATE, .github/workflows, .semversioner, .vscode, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data, root, tests/fixtures/azure, tests/fixtures/min-csv, tests/fixtures/text, tests/unit/config/fixtures/minimal_config, tests/unit/config/fixtures/minimal_config_missing_env_var, tests/unit/indexing/input/data/multiple-jsons, tests/unit/indexing/input/data/one-json-multiple-objects, tests/unit/indexing/input/data/one-json-one-object, tests/verbs/data, unified-search-app, unified-search-app/images
+- **FilePipelineStorage**: Found in folders: graphrag/storage
+- **filter_by_entity_keys**: Found in folders: graphrag/query/structured_search/local_search
+- **filter_by_id**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **finalize_community_reports**: Found in folders: graphrag/index/operations
+- **finalize_entities**: Found in folders: graphrag/index/operations
+- **finalize_graph**: Found in folders: graphrag/index/workflows
+- **finalize_relationships**: Found in folders: graphrag/index/operations
+- **find**: Found in folders: graphrag/storage, tests/integration/storage
+- **find_incomplete_actions**: Found in folders: graphrag/query/structured_search/drift_search
+- **find_nearest_neighbors_by_entity_rank**: Found in folders: graphrag/query/context_builder
+- **Finding**: Found in folders: graphrag/index/operations/summarize_communities
+- **FindingModel**: Found in folders: graphrag/index/operations/summarize_communities
+- **FINDINGS**: Found in folders: graphrag/data_model, graphrag/prompt_tune/template, graphrag/prompts/index, tests/fixtures/text/prompts
+- **FIRUZABAD**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, root
+- **FITNESS**: Found in folders: root
+- **FIX**: Found in folders: root
+- **FixedModelCompletion**: Found in folders: graphrag/language_model/providers/litellm
+- **FixedModelEmbedding**: Found in folders: graphrag/language_model/providers/litellm
+- **flickered**: Found in folders: tests/fixtures/min-csv/input
+- **float**: Found in folders: graphrag/config
+- **FLY**: Found in folders: root
+- **FNLLM**: Found in folders: graphrag/language_model/providers/fnllm
+- **FNLLMCacheProvider**: Found in folders: graphrag/language_model/providers/fnllm
+- **FNLLMEvents**: Found in folders: graphrag/language_model/providers/fnllm
+- **FOR**: Found in folders: root
+- **for**: Found in folders: graphrag/cache, graphrag/callbacks, graphrag/config, graphrag/config/models, graphrag/factory, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/workflows, graphrag/language_model/providers/litellm/services/rate_limiter, graphrag/language_model/response, graphrag/logger, graphrag/query/context_builder, graphrag/storage, graphrag/vector_stores, tests/integration/vector_stores, unified-search-app/app/knowledge_loader/data_sources
+- **format_response_hyperlinks**: Found in folders: unified-search-app/app/ui
+- **format_response_hyperlinks_by_key**: Found in folders: unified-search-app/app/ui
+- **format_suggested_questions**: Found in folders: unified-search-app/app/ui
+- **FOUND**: Found in folders: tests/integration/storage
+- **FRED**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **FROM**: Found in folders: graphrag/storage, graphrag/vector_stores, root, unified-search-app
+- **from**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/data_model, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/operations/chunk_text, graphrag/index/operations/embed_text/strategies, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/index/text_splitting, graphrag/index/typing, graphrag/logger, graphrag/query/context_builder, graphrag/query/question_gen, graphrag/query/structured_search, graphrag/query/structured_search/global_search, root, unified-search-app/app/knowledge_loader/data_sources, unified-search-app/app/rag
+- **from_dict**: Found in folders: graphrag/data_model
+- **from_list**: Found in folders: graphrag/query/context_builder
+- **from_primer_response**: Found in folders: graphrag/query/structured_search/drift_search
+- **from_string**: Found in folders: graphrag/query/context_builder
+- **FULL_CONTENT**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **FULL_CONTENT_JSON**: Found in folders: graphrag/data_model
+- **full_response**: Found in folders: graphrag/language_model/response
+- **FURB**: Found in folders: root
+
+## G
+
+- **gather**: Found in folders: graphrag/index/utils
+- **gen_sha512_hash**: Found in folders: graphrag/index/utils
+- **gen_uuid**: Found in folders: graphrag/index/utils
+- **GENERAL_KNOWLEDGE_INSTRUCTION**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/global_search
+- **generate**: Found in folders: graphrag/query/question_gen
+- **GENERATE**: Found in folders: graphrag/query/question_gen, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/local_search
+- **generate_binary_file_doc**: Found in folders: root
+- **generate_binary_file_keywords**: Found in folders: root
+- **generate_community_report_rating**: Found in folders: graphrag/prompt_tune/generator
+- **generate_community_reporter_role**: Found in folders: graphrag/prompt_tune/generator
+- **GENERATE_COMMUNITY_REPORTER_ROLE_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **generate_domain**: Found in folders: graphrag/prompt_tune/generator
+- **GENERATE_DOMAIN_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **generate_entity_relationship_examples**: Found in folders: graphrag/prompt_tune/generator
+- **generate_entity_types**: Found in folders: graphrag/prompt_tune/generator
+- **generate_file_docs**: Found in folders: root
+- **generate_indexing_prompts**: Found in folders: graphrag/api
+- **generate_manifest**: Found in folders: root
+- **generate_overview**: Found in folders: root
+- **generate_performance_security_notes**: Found in folders: root
+- **generate_persona**: Found in folders: graphrag/prompt_tune/generator
+- **GENERATE_PERSONA_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **generate_related_files**: Found in folders: root
+- **GENERATE_REPORT_RATING_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **generate_testing_notes**: Found in folders: root
+- **generate_text_embeddings**: Found in folders: graphrag/index/workflows
+- **generate_text_file_doc**: Found in folders: root
+- **generate_text_file_keywords**: Found in folders: root
+- **generate_usage_examples**: Found in folders: root
+- **GENERATION**: Found in folders: root
+- **generation**: Found in folders: graphrag/prompt_tune/generator
+- **GENERATOR**: Found in folders: root
+- **GENTLEMAN**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **GEO**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **get**: Found in folders: graphrag/cache, graphrag/language_model/cache, graphrag/language_model/providers/fnllm, graphrag/storage, tests/integration/cache, tests/integration/storage
+- **get_answer_text**: Found in folders: graphrag/query/context_builder
+- **get_basic_search_engine**: Found in folders: graphrag/query
+- **get_cache_key**: Found in folders: graphrag/language_model/providers/litellm
+- **get_cache_types**: Found in folders: graphrag/cache
+- **get_candidate_communities**: Found in folders: graphrag/query/input/retrieval
+- **get_candidate_context**: Found in folders: graphrag/query/context_builder
+- **get_candidate_covariates**: Found in folders: graphrag/query/input/retrieval
+- **get_candidate_relationships**: Found in folders: graphrag/query/input/retrieval
+- **get_candidate_text_units**: Found in folders: graphrag/query/input/retrieval
+- **get_chat_model**: Found in folders: graphrag/language_model
+- **get_chat_models**: Found in folders: graphrag/language_model
+- **get_communities_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_community_report_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_context_string**: Found in folders: graphrag/index/operations/summarize_communities/text_unit_context
+- **get_covariate_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_creation_date**: Found in folders: graphrag/storage, tests/integration/storage
+- **get_default_graphrag_config**: Found in folders: tests/unit/config
+- **get_delta_docs**: Found in folders: graphrag/index/update
+- **get_drift_search_engine**: Found in folders: graphrag/query
+- **get_embedding_model**: Found in folders: graphrag/language_model
+- **get_embedding_models**: Found in folders: graphrag/language_model
+- **get_embedding_settings**: Found in folders: graphrag/config
+- **get_embedding_store**: Found in folders: graphrag/utils
+- **get_encoding_fn**: Found in folders: graphrag/index/operations/chunk_text
+- **get_entities_from_relationships**: Found in folders: graphrag/query/input/retrieval
+- **get_entity_by_attribute**: Found in folders: graphrag/query/input/retrieval
+- **get_entity_by_id**: Found in folders: graphrag/query/input/retrieval
+- **get_entity_by_key**: Found in folders: graphrag/query/input/retrieval
+- **get_entity_by_name**: Found in folders: graphrag/query/input/retrieval
+- **get_entity_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_git_info**: Found in folders: root
+- **get_global_search_engine**: Found in folders: graphrag/query
+- **get_ids_per_key**: Found in folders: unified-search-app/app/ui
+- **get_in_network_relationships**: Found in folders: graphrag/query/input/retrieval
+- **get_instance**: Found in folders: graphrag/language_model
+- **get_language_model_config**: Found in folders: graphrag/config/models
+- **get_levels**: Found in folders: graphrag/index/operations/summarize_communities
+- **get_local_search_engine**: Found in folders: graphrag/query
+- **get_logger_types**: Found in folders: graphrag/logger
+- **get_np_extractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **get_openai_model_parameters_from_config**: Found in folders: graphrag/language_model/providers/fnllm
+- **get_openai_model_parameters_from_dict**: Found in folders: graphrag/language_model/providers/fnllm
+- **get_or_create_chat_model**: Found in folders: graphrag/language_model
+- **get_or_create_embedding_model**: Found in folders: graphrag/language_model
+- **get_out_network_relationships**: Found in folders: graphrag/query/input/retrieval
+- **get_relationship_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_storage_types**: Found in folders: graphrag/storage
+- **get_summarized**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **get_summarized_entities_relationships**: Found in folders: graphrag/index/workflows
+- **get_text_unit_data**: Found in folders: unified-search-app/app/knowledge_loader
+- **get_timestamp_formatted_with_local_tz**: Found in folders: graphrag/storage
+- **get_tokenizer**: Found in folders: graphrag/tokenizer
+- **get_update_storages**: Found in folders: graphrag/index/run
+- **get_upper_threshold_by_std**: Found in folders: graphrag/index/utils
+- **get_user_turns**: Found in folders: graphrag/query/context_builder
+- **get_vector_store_config**: Found in folders: graphrag/config/models
+- **get_vector_store_types**: Found in folders: graphrag/vector_stores
+- **get_zero_positions**: Found in folders: graphrag/index/operations/layout_graph
+- **GH_PAGES**: Found in folders: tests/smoke
+- **GHOST**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **GLEANINGS**: Found in folders: root
+- **GLOBAL**: Found in folders: graphrag/cli, graphrag/config
+- **global_search**: Found in folders: graphrag/api
+- **global_search_streaming**: Found in folders: graphrag/api
+- **GlobalCommunityContext**: Found in folders: graphrag/query/structured_search/global_search
+- **GlobalContextBuilder**: Found in folders: graphrag/query/context_builder
+- **GlobalSearch**: Found in folders: graphrag/query/structured_search/global_search
+- **GlobalSearchConfig**: Found in folders: graphrag/config/models
+- **GlobalSearchResult**: Found in folders: graphrag/query/structured_search/global_search
+- **GOVERNMENT**: Found in folders: graphrag/prompts/index, tests/verbs
+- **GRAPH_EXTRACTION_JSON_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **GRAPH_EXTRACTION_PROMPT**: Found in folders: graphrag/cli, graphrag/index/operations/extract_graph, graphrag/prompt_tune/generator, graphrag/prompt_tune/template, graphrag/prompts/index
+- **graph_to_dataframes**: Found in folders: graphrag/index/operations
+- **GraphExtractor**: Found in folders: graphrag/index/operations/extract_graph
+- **GRAPHRAG_API_KEY**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs, graphrag/config
+- **GRAPHRAG_EMBEDDING_MODEL**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **GRAPHRAG_FOLDER**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **GRAPHRAG_LLM_MODEL**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **GRAPHRAG_REPORTING_BASE_DIR**: Found in folders: root
+- **GRAPHRAG_STORAGE_BASE_DIR**: Found in folders: root
+- **GraphRagConfig**: Found in folders: graphrag/config/models
+- **GUTENBERG**: Found in folders: examples_notebooks/community_contrib/neo4j
+
+## H
+
+- **handle_signal**: Found in folders: graphrag/cli
+- **HARMONY**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **has**: Found in folders: graphrag/cache, graphrag/language_model/cache, graphrag/language_model/providers/fnllm, graphrag/storage, tests/integration/cache, tests/integration/storage
+- **HAS_CHUNK**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **HAS_COVARIATE**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **HAS_ENTITY**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **HAS_ENTIY**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **HAS_FINDING**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **has_table**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **has_valid_token_length**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **HEAD**: Found in folders: root
+- **here**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **HIERARCHY**: Found in folders: graphrag/data_model
+- **hinting**: Found in folders: graphrag
+- **hints**: Found in folders: root
+- **history**: Found in folders: graphrag/language_model/response
+- **HISTORY**: Found in folders: graphrag/query/question_gen
+- **HOLDERS**: Found in folders: root
+- **HOLDINGS**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **HTML**: Found in folders: graphrag/index/utils, root, unified-search-app/app/ui
+
+## I
+
+- **ICN**: Found in folders: root
+- **identifier**: Found in folders: graphrag/cache, graphrag/logger, graphrag/storage, graphrag/vector_stores
+- **if**: Found in folders: graphrag/index/operations/extract_graph
+- **IGNORECASE**: Found in folders: root
+- **IMPACT**: Found in folders: graphrag/prompts/index
+- **IMPLIED**: Found in folders: root
+- **import**: Found in folders: graphrag/index/operations/embed_graph, graphrag/index/update, graphrag/query/context_builder, unified-search-app/app/knowledge_loader, unified-search-app/app/ui
+- **IMPORTANCE**: Found in folders: graphrag/prompts/index
+- **IMPORTANT**: Found in folders: graphrag/prompt_tune/prompt
+- **in**: Found in folders: graphrag/cache, graphrag/config/models, graphrag/index, graphrag/index/input, graphrag/index/utils, graphrag/language_model, graphrag/logger, graphrag/storage, graphrag/vector_stores, root
+- **IN_COMMUNITY**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **INCLUDING**: Found in folders: root
+- **IncrementalWaitRetry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **index_cli**: Found in folders: graphrag/cli
+- **IndexingMethod**: Found in folders: graphrag/config
+- **INFO**: Found in folders: graphrag/logger, unified-search-app/app, unified-search-app/app/knowledge_loader, unified-search-app/app/knowledge_loader/data_sources
+- **INI**: Found in folders: root
+- **INIT_DOTENV**: Found in folders: graphrag/cli, graphrag/config
+- **init_local_context_builder**: Found in folders: graphrag/query/structured_search/drift_search
+- **init_local_search**: Found in folders: graphrag/query/structured_search/drift_search
+- **init_loggers**: Found in folders: graphrag/logger
+- **init_search_ui**: Found in folders: unified-search-app/app/ui
+- **INIT_YAML**: Found in folders: graphrag/cli, graphrag/config, tests/unit/indexing
+- **initialize**: Found in folders: unified-search-app/app
+- **initialize_project_at**: Found in folders: graphrag/cli
+- **InMemoryCache**: Found in folders: graphrag/cache
+- **INP**: Found in folders: root
+- **input**: Found in folders: graphrag/index/operations/embed_text/strategies
+- **INPUT_DIR**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **INPUT_TEXT_KEY**: Found in folders: graphrag/index/operations/summarize_communities
+- **InputConfig**: Found in folders: graphrag/config/models
+- **InputFileType**: Found in folders: graphrag/config
+- **INSTITUTION**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **INT**: Found in folders: root
+- **int**: Found in folders: graphrag/config
+- **INTJ**: Found in folders: graphrag/config, root
+- **INVALID_METHOD_ERROR**: Found in folders: graphrag/cli
+- **IPO**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **is**: Found in folders: graphrag/cache, graphrag/callbacks, graphrag/language_model, graphrag/logger, graphrag/query/input/loaders, graphrag/storage, graphrag/vector_stores
+- **is_binary_file**: Found in folders: root
+- **is_complete**: Found in folders: graphrag/query/structured_search/drift_search
+- **is_compound**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **is_nan**: Found in folders: graphrag/index/utils
+- **is_none**: Found in folders: graphrag/index/utils
+- **is_null**: Found in folders: graphrag/index/utils
+- **is_reasoning_model**: Found in folders: graphrag/language_model/providers/fnllm
+- **is_supported_chat_model**: Found in folders: graphrag/language_model
+- **is_supported_embedding_model**: Found in folders: graphrag/language_model
+- **is_supported_model**: Found in folders: graphrag/language_model
+- **is_supported_type**: Found in folders: graphrag/cache, graphrag/logger, graphrag/storage, graphrag/vector_stores
+- **is_valid_entity**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **is_valid_field_name**: Found in folders: graphrag/config/models
+- **is_valid_uuid**: Found in folders: graphrag/query/input/retrieval
+- **ISO**: Found in folders: graphrag/prompts/index
+- **item_filter**: Found in folders: graphrag/storage
+- **ITEMS**: Found in folders: tests/integration/storage
+- **ITS**: Found in folders: graphrag/prompt_tune/prompt
+- **IVF_FLAT**: Found in folders: graphrag/vector_stores
+
+## J
+
+- **join**: Found in folders: graphrag/index/utils
+- **join_path**: Found in folders: graphrag/storage
+- **join_to_degree**: Found in folders: graphrag/index/operations
+- **JSON**: Found in folders: graphrag/config, graphrag/config/models, graphrag/index/input, graphrag/language_model/providers/litellm, graphrag/language_model/response, graphrag/logger, graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt, graphrag/prompt_tune/template, graphrag/prompts/index, graphrag/prompts/query, graphrag/query/context_builder, graphrag/query/llm, graphrag/query/structured_search/drift_search, root, tests/fixtures/text/prompts
+- **JsonPipelineCache**: Found in folders: graphrag/cache
+
+## K
+
+- **key**: Found in folders: unified-search-app/app/state
+- **keys**: Found in folders: graphrag/factory, graphrag/storage, tests/integration/storage
+- **KIND**: Found in folders: root
+- **KNN**: Found in folders: root
+- **KNOWN_WARNINGS**: Found in folders: tests/smoke
+- **KROHAARA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, root
+
+## L
+
+- **LANCEDB_URI**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **LanceDBVectorStore**: Found in folders: graphrag/vector_stores
+- **LanguageModelConfig**: Found in folders: graphrag/config/models
+- **LanguageModelConfigMissingError**: Found in folders: graphrag/config
+- **LAST**: Found in folders: graphrag/query/question_gen
+- **layout_graph**: Found in folders: graphrag/index/operations/layout_graph
+- **LCC**: Found in folders: graphrag/config, graphrag/index/utils
+- **LED**: Found in folders: tests/fixtures/azure/input, tests/fixtures/min-csv/input, tests/fixtures/text/input
+- **LIABILITY**: Found in folders: root
+- **LIABLE**: Found in folders: root
+- **LICENSE**: Found in folders: root
+- **LIMIT**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/cli, graphrag/prompt_tune, graphrag/prompt_tune/loader
+- **LIMITED**: Found in folders: root
+- **linewidths**: Found in folders: root
+- **list**: Found in folders: graphrag/config
+- **list_chat_models**: Found in folders: graphrag/language_model
+- **list_embedding_models**: Found in folders: graphrag/language_model
+- **LISTING_FILE**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **LitellmChatModel**: Found in folders: graphrag/language_model/providers/litellm
+- **LitellmEmbeddingModel**: Found in folders: graphrag/language_model/providers/litellm
+- **LitellmModelOutput**: Found in folders: graphrag/language_model/providers/litellm
+- **LitellmModelResponse**: Found in folders: graphrag/language_model/providers/litellm
+- **LitellmRequestFunc**: Found in folders: graphrag/language_model/providers/litellm
+- **LitellmTokenizer**: Found in folders: graphrag/tokenizer
+- **LLM**: Found in folders: graphrag/api, graphrag/callbacks, graphrag/cli, graphrag/config, graphrag/config/models, graphrag/data_model, graphrag/index, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions, graphrag/index/typing, graphrag/language_model, graphrag/language_model/providers/fnllm, graphrag/language_model/response, graphrag/prompt_tune/generator, graphrag/prompts/query, graphrag/query/context_builder, graphrag/query/llm, graphrag/query/structured_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, root, tests, tests/unit/indexing/verbs/helpers, tests/verbs, unified-search-app/app, unified-search-app/app/ui
+- **LLVM_CONFIG**: Found in folders: root
+- **LMM**: Found in folders: root
+- **load_blob_file**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **load_blob_prompt_config**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **load_communities**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_community_reports**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_config**: Found in folders: graphrag/config
+- **load_covariates**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_csv**: Found in folders: graphrag/index/input
+- **load_dataset**: Found in folders: unified-search-app/app
+- **load_dataset_listing**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **load_docs_in_chunks**: Found in folders: graphrag/prompt_tune/loader
+- **load_documents**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **load_entities**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_entity_relationships**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_file**: Found in folders: graphrag/index/input
+- **load_files**: Found in folders: graphrag/index/input
+- **load_input_documents**: Found in folders: graphrag/index/workflows
+- **load_json**: Found in folders: graphrag/index/input
+- **load_knowledge_model**: Found in folders: unified-search-app/app
+- **load_local_prompt_config**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **load_model**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_prompts**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **load_search_prompt**: Found in folders: graphrag/utils
+- **load_spacy_model**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **load_strategy**: Found in folders: graphrag/index/operations/chunk_text, graphrag/index/operations/embed_text, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions
+- **load_table_from_storage**: Found in folders: graphrag/utils
+- **load_test_table**: Found in folders: tests/verbs
+- **load_text**: Found in folders: graphrag/index/input
+- **load_text_units**: Found in folders: unified-search-app/app/knowledge_loader
+- **load_update_documents**: Found in folders: graphrag/index/workflows
+- **LOCAL**: Found in folders: graphrag/cli, graphrag/config
+- **LOCAL_BLOB_STORAGE_CONNECTION_STRING**: Found in folders: tests/smoke
+- **local_search**: Found in folders: graphrag/api
+- **LOCAL_SEARCH_COMMUNITY_PROP**: Found in folders: root
+- **local_search_streaming**: Found in folders: graphrag/api
+- **LOCAL_SEARCH_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/local_search
+- **LocalContextBuilder**: Found in folders: graphrag/query/context_builder
+- **LocalDatasource**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **LocalQuestionGen**: Found in folders: graphrag/query/question_gen
+- **LocalSearch**: Found in folders: graphrag/query/structured_search/local_search
+- **LocalSearchConfig**: Found in folders: graphrag/config/models
+- **LocalSearchMixedContext**: Found in folders: graphrag/query/structured_search/local_search
+- **LOG**: Found in folders: root
+- **LOG_FORMAT**: Found in folders: graphrag/logger
+- **log_progress**: Found in folders: root
+- **LoggerFactory**: Found in folders: graphrag/logger
+- **LOGIN**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **LONG_WORDS**: Found in folders: unified-search-app/app/ui
+- **lookup_label**: Found in folders: unified-search-app/app/ui
+- **LOOP_PROMPT**: Found in folders: graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/prompts/index
+- **LOOSE**: Found in folders: graphrag/language_model/providers/fnllm
+- **LOVE**: Found in folders: root
+
+## M
+
+- **main**: Found in folders: root, unified-search-app/app
+- **MANY**: Found in folders: graphrag/prompts/index
+- **map_query_to_entities**: Found in folders: graphrag/query/context_builder
+- **MAP_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/global_search
+- **MARCH**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **MARKET**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **MARTIN**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **MATCH**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **MAX_EXAMPLES**: Found in folders: graphrag/prompt_tune/generator
+- **MAX_LENGTH_KEY**: Found in folders: graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions
+- **MAX_TOKEN_COUNT**: Found in folders: graphrag/api, graphrag/cli, graphrag/prompt_tune
+- **MEGGIE**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **MemoryPipelineStorage**: Found in folders: graphrag/storage
+- **MERCHANT**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **MERCHANTABILITY**: Found in folders: root
+- **MERGE**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **METADATA**: Found in folders: graphrag/data_model
+- **mime_type**: Found in folders: root
+- **MIN_CHUNK_OVERLAP**: Found in folders: graphrag/prompt_tune
+- **MIN_CHUNK_SIZE**: Found in folders: graphrag/prompt_tune
+- **MISSING**: Found in folders: root
+- **MIT**: Found in folders: examples_notebooks/community_contrib/neo4j, examples_notebooks/community_contrib/yfiles-jupyter-graphs, graphrag, graphrag/api, graphrag/cache, graphrag/callbacks, graphrag/cli, graphrag/config, graphrag/config/models, graphrag/data_model, graphrag/factory, graphrag/index, graphrag/index/input, graphrag/index/operations, graphrag/index/operations/build_noun_graph, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/operations/chunk_text, graphrag/index/operations/embed_graph, graphrag/index/operations/embed_text, graphrag/index/operations/embed_text/strategies, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph, graphrag/index/operations/layout_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context, graphrag/index/operations/summarize_descriptions, graphrag/index/run, graphrag/index/text_splitting, graphrag/index/typing, graphrag/index/update, graphrag/index/utils, graphrag/index/workflows, graphrag/language_model, graphrag/language_model/cache, graphrag/language_model/events, graphrag/language_model/protocol, graphrag/language_model/providers, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, graphrag/language_model/providers/litellm/request_wrappers, graphrag/language_model/providers/litellm/services, graphrag/language_model/providers/litellm/services/rate_limiter, graphrag/language_model/providers/litellm/services/retry, graphrag/language_model/response, graphrag/logger, graphrag/prompt_tune, graphrag/prompt_tune/generator, graphrag/prompt_tune/loader, graphrag/prompt_tune/prompt, graphrag/prompt_tune/template, graphrag/prompts, graphrag/prompts/index, graphrag/prompts/query, graphrag/query, graphrag/query/context_builder, graphrag/query/input, graphrag/query/input/loaders, graphrag/query/input/retrieval, graphrag/query/llm, graphrag/query/question_gen, graphrag/query/structured_search, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, graphrag/query/structured_search/local_search, graphrag/storage, graphrag/tokenizer, graphrag/utils, graphrag/vector_stores, root, tests, tests/integration, tests/integration/cache, tests/integration/language_model, tests/integration/logging, tests/integration/storage, tests/integration/vector_stores, tests/notebook, tests/smoke, tests/unit, tests/unit/config, tests/unit/indexing, tests/unit/indexing/cache, tests/unit/indexing/graph, tests/unit/indexing/graph/extractors, tests/unit/indexing/graph/extractors/community_reports, tests/unit/indexing/graph/utils, tests/unit/indexing/input, tests/unit/indexing/operations, tests/unit/indexing/operations/chunk_text, tests/unit/indexing/text_splitting, tests/unit/indexing/verbs, tests/unit/indexing/verbs/entities, tests/unit/indexing/verbs/entities/extraction, tests/unit/indexing/verbs/entities/extraction/strategies, tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence, tests/unit/indexing/verbs/helpers, tests/unit/litellm_services, tests/unit/query, tests/unit/query/context_builder, tests/unit/query/input, tests/unit/query/input/retrieval, tests/unit/utils, tests/verbs, unified-search-app/app, unified-search-app/app/knowledge_loader, unified-search-app/app/knowledge_loader/data_sources, unified-search-app/app/rag, unified-search-app/app/state, unified-search-app/app/ui
+- **MOCK**: Found in folders: tests, tests/verbs
+- **mock_embedder**: Found in folders: tests/integration/vector_stores
+- **mock_func**: Found in folders: tests/unit/litellm_services
+- **mock_index_client**: Found in folders: tests/integration/vector_stores
+- **MOCK_LLM_ENTITY_RESPONSES**: Found in folders: tests/verbs
+- **MOCK_LLM_RESPONSES**: Found in folders: tests/verbs
+- **MOCK_LLM_SUMMARIZATION_RESPONSES**: Found in folders: tests/verbs
+- **MOCK_RESPONSES**: Found in folders: tests/verbs
+- **mock_search_client**: Found in folders: tests/integration/vector_stores
+- **MockBaseVectorStore**: Found in folders: tests/unit/query/context_builder
+- **MockChatLLM**: Found in folders: tests
+- **MockEmbeddingLLM**: Found in folders: tests
+- **MockTokenizer**: Found in folders: tests/unit/indexing/text_splitting
+- **ModelCache**: Found in folders: graphrag/language_model/cache
+- **ModelEventHandler**: Found in folders: graphrag/language_model/events
+- **ModelFactory**: Found in folders: graphrag/language_model
+- **ModelManager**: Found in folders: graphrag/language_model
+- **ModelOutput**: Found in folders: graphrag/language_model/response
+- **ModelResponse**: Found in folders: graphrag/language_model/response
+- **ModelType**: Found in folders: graphrag/config
+- **ModularityMetric**: Found in folders: graphrag/config
+- **monkeypatches**: Found in folders: root
+- **most**: Found in folders: root
+- **MSRC**: Found in folders: root
+- **multi_index_basic_search**: Found in folders: graphrag/api
+- **multi_index_drift_search**: Found in folders: graphrag/api
+- **multi_index_global_search**: Found in folders: graphrag/api
+- **multi_index_local_search**: Found in folders: graphrag/api
+- **MultiVectorStore**: Found in folders: graphrag/utils
+- **must**: Found in folders: graphrag/config/models
+
+## N
+
+- **N_SUBSET_MAX**: Found in folders: graphrag/cli, graphrag/prompt_tune, graphrag/prompt_tune/loader
+- **N_TOKENS**: Found in folders: graphrag/data_model
+- **NAMARA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **names**: Found in folders: graphrag/index/typing, root
+- **NativeRetry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **NER**: Found in folders: graphrag/config, graphrag/index/operations/build_noun_graph/np_extractors
+- **NEXT**: Found in folders: graphrag/prompt_tune/prompt
+- **NLP**: Found in folders: graphrag/api, graphrag/config, graphrag/config/models, graphrag/index/operations/build_noun_graph, graphrag/index/operations/build_noun_graph/np_extractors, root, tests/verbs
+- **NLTK**: Found in folders: graphrag/index/operations/chunk_text
+- **NNP**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **NO_COMMUNITY_RECORDS_WARNING**: Found in folders: graphrag/query/context_builder, tests/smoke
+- **NO_DATA_ANSWER**: Found in folders: graphrag/prompts/query, graphrag/query/structured_search/global_search
+- **NODE**: Found in folders: graphrag/data_model
+- **NODE_DEGREE**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context, graphrag/index/workflows
+- **NODE_DETAILS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/workflows
+- **NODE_FREQUENCY**: Found in folders: graphrag/data_model, graphrag/index/operations
+- **NODE_X**: Found in folders: graphrag/data_model
+- **NODE_Y**: Found in folders: graphrag/data_model
+- **NON_EXISTENT**: Found in folders: tests/unit/indexing/cache
+- **NONE**: Found in folders: graphrag/prompts/index, tests/fixtures/text/prompts
+- **none_embedder**: Found in folders: tests/integration/vector_stores
+- **NONINFRINGEMENT**: Found in folders: root
+- **NoopPipelineCache**: Found in folders: graphrag/cache
+- **NoopQueryCallbacks**: Found in folders: graphrag/callbacks
+- **NoopTextSplitter**: Found in folders: graphrag/index/text_splitting
+- **NoopWorkflowCallbacks**: Found in folders: graphrag/callbacks
+- **normalize_node_names**: Found in folders: graphrag/index/utils
+- **NOT**: Found in folders: graphrag/query/context_builder, root
+- **not**: Found in folders: graphrag/cache, graphrag/language_model, graphrag/logger, graphrag/storage, graphrag/vector_stores, root
+- **NOT_AN_API_KEY**: Found in folders: tests/unit/config, tests/verbs
+- **NOTE**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/operations/embed_graph, graphrag/index/operations/layout_graph, graphrag/index/utils, graphrag/vector_stores
+- **NOTEBOOKS_PATH**: Found in folders: tests/notebook
+- **NOTSET**: Found in folders: graphrag/logger
+- **NOUN**: Found in folders: graphrag/config, graphrag/index/workflows
+- **NounPhraseExtractorFactory**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **NounPhraseExtractorType**: Found in folders: graphrag/config
+- **NOUNS**: Found in folders: graphrag/config
+- **NULL**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **num_tokens**: Found in folders: graphrag/index/text_splitting, graphrag/tokenizer
+
+## O
+
+- **OAI**: Found in folders: graphrag/config/models
+- **OASIS**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **of**: Found in folders: graphrag/api, graphrag/cache, graphrag/config, graphrag/config/models, graphrag/data_model, graphrag/language_model, graphrag/language_model/providers/litellm/request_wrappers, graphrag/logger, graphrag/prompt_tune, graphrag/prompt_tune/prompt, graphrag/prompts/query, graphrag/storage, graphrag/vector_stores
+- **on_change**: Found in folders: unified-search-app/app
+- **on_click_reset**: Found in folders: unified-search-app/app
+- **on_context**: Found in folders: graphrag/api, graphrag/callbacks, graphrag/cli
+- **on_error**: Found in folders: graphrag/language_model/events, graphrag/language_model/providers/fnllm
+- **on_llm_new_token**: Found in folders: graphrag/callbacks
+- **on_map_response_end**: Found in folders: graphrag/callbacks
+- **on_map_response_start**: Found in folders: graphrag/callbacks
+- **on_reduce_response_end**: Found in folders: graphrag/callbacks
+- **on_reduce_response_start**: Found in folders: graphrag/callbacks
+- **ONLY**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **OpenAIChatFNLLM**: Found in folders: graphrag/language_model/providers/fnllm
+- **OpenAIEmbeddingFNLLM**: Found in folders: graphrag/language_model/providers/fnllm
+- **OPTIONAL**: Found in folders: tests/smoke
+- **or**: Found in folders: graphrag/cache, graphrag/logger, graphrag/storage, graphrag/vector_stores, root
+- **ORDER**: Found in folders: graphrag/vector_stores
+- **ORDINAL**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **ORGANIZATION**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **OTHER**: Found in folders: root
+- **OTHERWISE**: Found in folders: root
+- **OUT**: Found in folders: root
+- **output**: Found in folders: graphrag/language_model/response
+
+## P
+
+- **parallel_sort_context_batch**: Found in folders: graphrag/index/operations/summarize_communities/graph_context
+- **ParallelizationError**: Found in folders: graphrag/index/utils
+- **PARK**: Found in folders: tests/fixtures/text/prompts
+- **parsed_response**: Found in folders: graphrag/language_model/response
+- **PART_OF**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **PARTICULAR**: Found in folders: root
+- **PATH**: Found in folders: unified-search-app
+- **path_autocomplete**: Found in folders: graphrag/cli
+- **PATH_TO_OUTPUT**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **PDT**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **PERF**: Found in folders: root
+- **PERIOD**: Found in folders: graphrag/data_model
+- **PERSON**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence, tests/verbs
+- **PERSON_C**: Found in folders: tests/verbs
+- **PGP**: Found in folders: root
+- **PHP**: Found in folders: root
+- **PHRASE**: Found in folders: graphrag/index/workflows
+- **PIE**: Found in folders: root
+- **Pipeline**: Found in folders: graphrag/index/typing
+- **pipeline_end**: Found in folders: graphrag/callbacks
+- **pipeline_start**: Found in folders: graphrag/callbacks
+- **PipelineCache**: Found in folders: graphrag/cache
+- **PipelineFactory**: Found in folders: graphrag/index/workflows
+- **PipelineStorage**: Found in folders: graphrag/storage
+- **PLAZA**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **PMI**: Found in folders: graphrag/index/operations/build_noun_graph, graphrag/index/utils
+- **POK**: Found in folders: tests/fixtures/text/prompts
+- **POKRALLY**: Found in folders: root, tests/fixtures/text/prompts
+- **POS**: Found in folders: graphrag/config/models, graphrag/index/operations/build_noun_graph/np_extractors
+- **POST**: Found in folders: graphrag/data_model
+- **POT**: Found in folders: root, unified-search-app
+- **PRACTICES**: Found in folders: graphrag/prompts/index, tests/verbs
+- **PREP**: Found in folders: graphrag/data_model
+- **prep_text_units**: Found in folders: graphrag/index/operations/summarize_communities/text_unit_context
+- **prepare_azurite_data**: Found in folders: tests/smoke
+- **PrimerQueryProcessor**: Found in folders: graphrag/query/structured_search/drift_search
+- **PRISON**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **process_all_files**: Found in folders: root
+- **process_data_columns**: Found in folders: graphrag/index/input
+- **PRODUCT**: Found in folders: root
+- **progress**: Found in folders: graphrag/callbacks
+- **progress_iterable**: Found in folders: graphrag/logger
+- **progress_ticker**: Found in folders: graphrag/logger
+- **ProgressTicker**: Found in folders: graphrag/logger
+- **PROJECT**: Found in folders: examples_notebooks/community_contrib/neo4j, root
+- **prompt_tune**: Found in folders: graphrag/cli
+- **PROMPT_TUNING_MODEL_ID**: Found in folders: graphrag/api, graphrag/prompt_tune
+- **PRON**: Found in folders: graphrag/config
+- **PROPN**: Found in folders: graphrag/config, graphrag/index/operations/build_noun_graph/np_extractors, root
+- **PROVIDED**: Found in folders: root
+- **prune_graph**: Found in folders: graphrag/index/operations, graphrag/index/workflows
+- **PruneGraphConfig**: Found in folders: graphrag/config/models
+- **PTH**: Found in folders: root
+- **pull_field**: Found in folders: graphrag/index/operations/extract_covariates
+- **PURPOSE**: Found in folders: root
+- **PYI**: Found in folders: root
+- **pytest_addoption**: Found in folders: tests
+- **pytest_generate_tests**: Found in folders: tests/smoke
+- **PYTHONPATH**: Found in folders: root
+
+## Q
+
+- **QUERY**: Found in folders: graphrag/query/structured_search/basic_search, graphrag/query/structured_search/local_search
+- **QueryCallbacks**: Found in folders: graphrag/callbacks
+- **QueryState**: Found in folders: graphrag/query/structured_search/drift_search
+- **QueryVariable**: Found in folders: unified-search-app/app/state
+- **QUESTION**: Found in folders: graphrag/query/question_gen
+- **QUESTION_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/question_gen
+- **QUINTARA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+
+## R
+
+- **R_OK**: Found in folders: graphrag/cli
+- **RAG**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/cli, graphrag/query/structured_search/basic_search, root, unified-search-app/app, unified-search-app/app/ui
+- **RAI_TRANSPARENCY**: Found in folders: root
+- **RALLY**: Found in folders: tests/fixtures/text/prompts
+- **RANDOM**: Found in folders: graphrag/api, graphrag/cli, graphrag/prompt_tune, graphrag/prompt_tune/loader
+- **RandomWaitRetry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **RANGE**: Found in folders: graphrag/prompts/index
+- **rank_incomplete_actions**: Found in folders: graphrag/query/structured_search/drift_search
+- **RATE_QUERY**: Found in folders: graphrag/query/context_builder
+- **rate_relevancy**: Found in folders: graphrag/query/context_builder
+- **RateLimiter**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter
+- **RateLimiterFactory**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter
+- **RATING**: Found in folders: graphrag/data_model, graphrag/prompt_tune/template, graphrag/prompts/index, tests/fixtures/text/prompts
+- **read**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **read_communities**: Found in folders: graphrag/query/input/loaders
+- **read_community_reports**: Found in folders: graphrag/query/input/loaders
+- **read_covariates**: Found in folders: graphrag/query/input/loaders
+- **read_dotenv**: Found in folders: graphrag/config
+- **read_entities**: Found in folders: graphrag/query/input/loaders
+- **read_indexer_communities**: Found in folders: graphrag/query
+- **read_indexer_covariates**: Found in folders: graphrag/query
+- **read_indexer_entities**: Found in folders: graphrag/query
+- **read_indexer_relationships**: Found in folders: graphrag/query
+- **read_indexer_report_embeddings**: Found in folders: graphrag/query
+- **read_indexer_reports**: Found in folders: graphrag/query
+- **read_indexer_text_units**: Found in folders: graphrag/query
+- **read_key**: Found in folders: graphrag/config
+- **read_relationships**: Found in folders: graphrag/query/input/loaders
+- **read_settings**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **read_text_units**: Found in folders: graphrag/query/input/loaders
+- **README**: Found in folders: root, unified-search-app
+- **REAL**: Found in folders: graphrag/prompt_tune/prompt
+- **redact**: Found in folders: graphrag/utils
+- **redact_dict**: Found in folders: graphrag/utils
+- **REDACTED**: Found in folders: graphrag/utils
+- **REDUCE_SYSTEM_PROMPT**: Found in folders: graphrag/cli, graphrag/prompts/query, graphrag/query/structured_search/global_search
+- **reformat_context_data**: Found in folders: graphrag/utils
+- **RegexENNounPhraseExtractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **register**: Found in folders: graphrag/cache, graphrag/callbacks, graphrag/factory, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/workflows, graphrag/logger, graphrag/storage, graphrag/vector_stores
+- **register_all**: Found in folders: graphrag/index/workflows
+- **register_chat**: Found in folders: graphrag/language_model
+- **register_embedding**: Found in folders: graphrag/language_model
+- **register_pipeline**: Found in folders: graphrag/index/workflows
+- **relate_actions**: Found in folders: graphrag/query/structured_search/drift_search
+- **RELATED**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **RELATIONSHIP_IDS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **RELATIONSHIP_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **RELATIONSHIPS_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/operations, graphrag/index/update, tests/verbs
+- **remove**: Found in folders: graphrag/index/typing, graphrag/language_model/cache, graphrag/language_model/providers/fnllm
+- **remove_chat**: Found in folders: graphrag/language_model
+- **remove_embedding**: Found in folders: graphrag/language_model
+- **render_html_table**: Found in folders: unified-search-app/app/ui
+- **RepoBookGenerator**: Found in folders: root
+- **REPORT**: Found in folders: graphrag/data_model, graphrag/prompt_tune/template
+- **ReportingConfig**: Found in folders: graphrag/config/models
+- **ReportingType**: Found in folders: graphrag/config
+- **REPORTS**: Found in folders: graphrag/index/operations/summarize_communities/text_unit_context
+- **REPOSITORY**: Found in folders: root
+- **representing**: Found in folders: graphrag/logger
+- **reset_app**: Found in folders: unified-search-app/app/ui
+- **resolved_strategy**: Found in folders: graphrag/config/models
+- **RESPONSE**: Found in folders: graphrag/prompt_tune/prompt
+- **RET**: Found in folders: root
+- **retry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **Retry**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **RetryFactory**: Found in folders: graphrag/language_model/providers/litellm/services/retry
+- **RETURN**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **ROOT_AUTOCOMPLETE**: Found in folders: graphrag/cli
+- **ROWS**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **RPM**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter, tests/unit/litellm_services
+- **RRF**: Found in folders: graphrag/index/utils
+- **RSE**: Found in folders: root
+- **RSVP**: Found in folders: tests/fixtures/min-csv/input
+- **RUF**: Found in folders: root
+- **run**: Found in folders: graphrag/index/operations/embed_text/strategies, graphrag/index/operations/layout_graph, graphrag/index/typing
+- **RUN**: Found in folders: unified-search-app
+- **run_all_searches**: Found in folders: unified-search-app/app
+- **run_basic_search**: Found in folders: graphrag/cli, unified-search-app/app
+- **run_coroutine_sync**: Found in folders: graphrag/language_model/providers/fnllm
+- **run_drift_search**: Found in folders: graphrag/cli, unified-search-app/app
+- **run_extract_claims**: Found in folders: graphrag/index/operations/extract_covariates
+- **run_extract_graph**: Found in folders: graphrag/index/operations/extract_graph
+- **run_generate**: Found in folders: graphrag/index/operations/summarize_communities
+- **run_generate_questions**: Found in folders: unified-search-app/app
+- **run_global_search**: Found in folders: graphrag/cli, unified-search-app/app
+- **run_global_search_question_generation**: Found in folders: unified-search-app/app
+- **run_graph_intelligence**: Found in folders: graphrag/index/operations/extract_graph, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_descriptions
+- **run_local_search**: Found in folders: graphrag/cli, unified-search-app/app
+- **run_pipeline**: Found in folders: graphrag/index/run
+- **run_sentences**: Found in folders: graphrag/index/operations/chunk_text
+- **run_strategy**: Found in folders: graphrag/index/operations/chunk_text, graphrag/index/operations/extract_covariates, graphrag/index/operations/extract_graph
+- **run_streaming_search**: Found in folders: graphrag/cli
+- **run_summarize_descriptions**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **run_tokens**: Found in folders: graphrag/index/operations/chunk_text
+- **run_workflow**: Found in folders: graphrag/index/workflows
+- **run_workflow_1**: Found in folders: tests/verbs
+- **run_workflow_2**: Found in folders: tests/verbs
+
+## S
+
+- **sample_documents**: Found in folders: tests/integration/vector_stores
+- **sample_documents_categories**: Found in folders: tests/integration/vector_stores
+- **SAMUEL**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **save_intermediate_stats**: Found in folders: root
+- **scan_files**: Found in folders: root
+- **SCHEMA**: Found in folders: graphrag/data_model
+- **SCROOGE**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **search**: Found in folders: graphrag/query/structured_search, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, graphrag/query/structured_search/local_search
+- **search_by_id**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **SearchMethod**: Found in folders: graphrag/config
+- **SearchType**: Found in folders: unified-search-app/app/rag
+- **section**: Found in folders: graphrag/config
+- **SECTION**: Found in folders: graphrag/prompt_tune/prompt
+- **SECURITY**: Found in folders: root
+- **select**: Found in folders: graphrag/index/utils, graphrag/query/context_builder
+- **SELECT**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **self**: Found in folders: graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search
+- **serialize**: Found in folders: graphrag/query/structured_search/drift_search
+- **SessionVariable**: Found in folders: unified-search-app/app/state
+- **SessionVariables**: Found in folders: unified-search-app/app/state
+- **SET**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **set**: Found in folders: graphrag/cache, graphrag/language_model/cache, graphrag/language_model/providers/fnllm, graphrag/storage, tests/integration/cache, tests/integration/storage
+- **setUp**: Found in folders: tests/unit/indexing/cache
+- **setup_method**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **SEVERITY**: Found in folders: graphrag/prompts/index, tests/fixtures/text/prompts
+- **SHA**: Found in folders: root
+- **SHALL**: Found in folders: root
+- **SHELL**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **SHORT_ID**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context, graphrag/index/workflows
+- **SHORT_WORDS**: Found in folders: unified-search-app/app/ui
+- **show_graph**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **SIGHUP**: Found in folders: graphrag/cli
+- **SIGINT**: Found in folders: graphrag/cli
+- **SIM**: Found in folders: root
+- **similarity_search_by_text**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **similarity_search_by_vector**: Found in folders: graphrag/utils, graphrag/vector_stores, tests/integration/vector_stores, tests/unit/query/context_builder
+- **SIZE**: Found in folders: graphrag/data_model
+- **SLF**: Found in folders: root
+- **SLOT**: Found in folders: root
+- **SMITH**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **snapshot_graphml**: Found in folders: graphrag/index/operations
+- **SnapshotsConfig**: Found in folders: graphrag/config/models
+- **SOFTWARE**: Found in folders: root
+- **sort_context**: Found in folders: graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **sort_relationships_by_rank**: Found in folders: graphrag/query/input/retrieval
+- **SOURCES**: Found in folders: graphrag/index/operations/summarize_communities/text_unit_context, graphrag/prompts/index
+- **split_multiple_texts_on_tokens**: Found in folders: graphrag/index/text_splitting
+- **split_reports**: Found in folders: graphrag/query/structured_search/drift_search
+- **split_single_text_on_tokens**: Found in folders: graphrag/index/text_splitting
+- **split_text**: Found in folders: graphrag/index/text_splitting
+- **SPOTLIGHT**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **SQL**: Found in folders: root
+- **SSO**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **stable_largest_connected_component**: Found in folders: graphrag/index/utils
+- **START**: Found in folders: graphrag/prompts/index
+- **STARTSWITH**: Found in folders: graphrag/storage
+- **STATES**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **StaticRateLimiter**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter
+- **STEP**: Found in folders: root
+- **storage_has_table**: Found in folders: graphrag/utils
+- **StorageConfig**: Found in folders: graphrag/config/models
+- **StorageFactory**: Found in folders: graphrag/storage
+- **StorageType**: Found in folders: graphrag/config
+- **str**: Found in folders: graphrag/config
+- **STRATEGY**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **stream_search**: Found in folders: graphrag/query/structured_search, graphrag/query/structured_search/basic_search, graphrag/query/structured_search/drift_search, graphrag/query/structured_search/global_search, graphrag/query/structured_search/local_search
+- **string**: Found in folders: graphrag/logger
+- **SUB_COMMUNITY**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context
+- **summarize_communities**: Found in folders: graphrag/index/operations/summarize_communities
+- **summarize_descriptions**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **SUMMARIZE_PROMPT**: Found in folders: graphrag/cli, graphrag/index/operations/summarize_descriptions, graphrag/prompts/index
+- **SummarizeDescriptionsConfig**: Found in folders: graphrag/config/models
+- **SummarizeExtractor**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **SummarizeStrategyType**: Found in folders: graphrag/index/operations/summarize_descriptions
+- **SUMMARY**: Found in folders: graphrag/data_model, graphrag/prompt_tune/template, graphrag/prompts/index, root, tests/fixtures/text/prompts
+- **SUSPECTED**: Found in folders: graphrag/prompts/index
+- **SUZANNE**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **SyntacticNounPhraseExtractor**: Found in folders: graphrag/index/operations/build_noun_graph/np_extractors
+- **SYSTEM**: Found in folders: graphrag/query/context_builder
+
+## T
+
+- **TABLE**: Found in folders: graphrag/data_model
+- **TAZBAH**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **TCH**: Found in folders: root
+- **tearDown**: Found in folders: tests/unit/indexing/cache
+- **TECHGLOBAL**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+- **TEMP_DIR**: Found in folders: tests/unit/indexing/cache
+- **TEST_AZURE_AI_SEARCH_KEY**: Found in folders: tests/integration/vector_stores
+- **TEST_AZURE_AI_SEARCH_URL**: Found in folders: tests/integration/vector_stores
+- **test_basic_functionality**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_binning**: Found in folders: tests/unit/litellm_services
+- **test_cache_clear**: Found in folders: tests/unit/indexing/cache
+- **test_cache_has**: Found in folders: tests/unit/indexing/cache
+- **test_child**: Found in folders: tests/integration/storage
+- **test_child_cache**: Found in folders: tests/unit/indexing/cache
+- **test_chunk_text**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_clear**: Found in folders: tests/integration/storage, tests/integration/vector_stores
+- **test_conflicting_auth_type**: Found in folders: tests/unit/config
+- **test_conflicting_azure_api_key**: Found in folders: tests/unit/config
+- **test_create_azure_ai_search_vector_store**: Found in folders: tests/integration/vector_stores
+- **test_create_base_text_units**: Found in folders: tests/verbs
+- **test_create_base_text_units_metadata**: Found in folders: tests/verbs
+- **test_create_base_text_units_metadata_included_in_chunk**: Found in folders: tests/verbs
+- **test_create_blob_cache**: Found in folders: tests/integration/cache
+- **test_create_blob_logger**: Found in folders: tests/integration/logging
+- **test_create_blob_storage**: Found in folders: tests/integration/storage
+- **test_create_communities**: Found in folders: tests/verbs
+- **test_create_community_reports**: Found in folders: tests/verbs
+- **test_create_cosmosdb_cache**: Found in folders: tests/integration/cache
+- **test_create_cosmosdb_storage**: Found in folders: tests/integration/storage
+- **test_create_cosmosdb_vector_store**: Found in folders: tests/integration/vector_stores
+- **test_create_custom_chat_model**: Found in folders: tests/integration/language_model
+- **test_create_custom_embedding_llm**: Found in folders: tests/integration/language_model
+- **test_create_file_cache**: Found in folders: tests/integration/cache
+- **test_create_file_storage**: Found in folders: tests/integration/storage
+- **test_create_final_documents**: Found in folders: tests/verbs
+- **test_create_final_documents_with_metadata_column**: Found in folders: tests/verbs
+- **test_create_final_text_units**: Found in folders: tests/verbs
+- **test_create_index_name**: Found in folders: tests/unit/utils
+- **test_create_index_name_invalid_embedding_does_not_throw**: Found in folders: tests/unit/utils
+- **test_create_index_name_invalid_embedding_throws**: Found in folders: tests/unit/utils
+- **test_create_lancedb_vector_store**: Found in folders: tests/integration/vector_stores
+- **test_create_memory_cache**: Found in folders: tests/integration/cache
+- **test_create_memory_storage**: Found in folders: tests/integration/storage
+- **test_create_noop_cache**: Found in folders: tests/integration/cache
+- **test_create_unknown_cache**: Found in folders: tests/integration/cache
+- **test_create_unknown_logger**: Found in folders: tests/integration/logging
+- **test_create_unknown_storage**: Found in folders: tests/integration/storage
+- **test_create_unknown_vector_store**: Found in folders: tests/integration/vector_stores
+- **test_csv_loader_multiple_files**: Found in folders: tests/unit/indexing/input
+- **test_csv_loader_one_file**: Found in folders: tests/unit/indexing/input
+- **test_csv_loader_one_file_with_metadata**: Found in folders: tests/unit/indexing/input
+- **test_csv_loader_one_file_with_title**: Found in folders: tests/unit/indexing/input
+- **test_default_config**: Found in folders: tests/unit/config
+- **test_directed_graph_keeps_source_target_intact**: Found in folders: tests/unit/indexing/graph/utils
+- **test_directed_graph_run_twice_produces_same_graph**: Found in folders: tests/unit/indexing/graph/utils
+- **test_dotprefix**: Found in folders: tests/integration/storage
+- **test_empty_collection**: Found in folders: tests/integration/vector_stores
+- **test_empty_embedding**: Found in folders: tests/integration/vector_stores
+- **test_encode_basic**: Found in folders: tests/unit/utils
+- **test_enum_and_string_compatibility**: Found in folders: tests/integration/cache
+- **test_extract_covariates**: Found in folders: tests/verbs
+- **test_extract_graph**: Found in folders: tests/verbs
+- **test_extract_graph_nlp**: Found in folders: tests/verbs
+- **test_filter_search**: Found in folders: tests/integration/vector_stores
+- **test_finalize_graph**: Found in folders: tests/verbs
+- **test_finalize_graph_umap**: Found in folders: tests/verbs
+- **test_find**: Found in folders: tests/integration/storage
+- **test_fixture**: Found in folders: tests/smoke
+- **test_generate_text_embeddings**: Found in folders: tests/verbs
+- **test_get_cache_types**: Found in folders: tests/integration/cache
+- **test_get_creation_date**: Found in folders: tests/integration/storage
+- **test_get_encoding_fn_decode**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_get_encoding_fn_encode**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_get_entity_by_id**: Found in folders: tests/unit/query/input/retrieval
+- **test_get_entity_by_key**: Found in folders: tests/unit/query/input/retrieval
+- **test_get_logger_types**: Found in folders: tests/integration/logging
+- **test_get_num_total_array**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_get_num_total_default**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_get_set**: Found in folders: tests/unit/indexing/cache
+- **test_get_storage_types**: Found in folders: tests/integration/storage
+- **test_get_vector_store_types**: Found in folders: tests/integration/vector_stores
+- **test_init_loggers_custom_filename**: Found in folders: tests/integration/logging
+- **test_init_loggers_file_config**: Found in folders: tests/integration/logging
+- **test_init_loggers_file_verbose**: Found in folders: tests/integration/logging
+- **test_init_yaml**: Found in folders: tests/unit/indexing
+- **test_init_yaml_uncommented**: Found in folders: tests/unit/indexing
+- **test_is_supported_type**: Found in folders: tests/integration/cache, tests/integration/vector_stores
+- **test_json_loader_multiple_files**: Found in folders: tests/unit/indexing/input
+- **test_json_loader_one_file_multiple_objects**: Found in folders: tests/unit/indexing/input
+- **test_json_loader_one_file_one_object**: Found in folders: tests/unit/indexing/input
+- **test_json_loader_one_file_with_metadata**: Found in folders: tests/unit/indexing/input
+- **test_json_loader_one_file_with_title**: Found in folders: tests/unit/indexing/input
+- **test_load_config_missing_env_vars**: Found in folders: tests/unit/config
+- **test_load_config_with_cli_overrides**: Found in folders: tests/unit/config
+- **test_load_minimal_config**: Found in folders: tests/unit/config
+- **test_load_strategy_none**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_load_strategy_sentence**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_load_strategy_tokens**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_logger_hierarchy**: Found in folders: tests/integration/logging
+- **test_map_query_to_entities**: Found in folders: tests/unit/query/context_builder
+- **test_missing_azure_api_base**: Found in folders: tests/unit/config
+- **test_missing_azure_api_key**: Found in folders: tests/unit/config
+- **test_missing_azure_api_version**: Found in folders: tests/unit/config
+- **test_missing_openai_required_api_key**: Found in folders: tests/unit/config
+- **test_mixed_whitespace_handling**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_multiple_documents**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_non_string_input**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_noop_text_splitter**: Found in folders: tests/unit/indexing/text_splitting
+- **test_notebook**: Found in folders: tests/notebook
+- **test_num_tokens_empty_input**: Found in folders: tests/unit/utils
+- **test_pipeline_existing_state**: Found in folders: tests/verbs
+- **test_pipeline_state**: Found in folders: tests/verbs
+- **test_prune_graph**: Found in folders: tests/verbs
+- **test_rate_limiter_validation**: Found in folders: tests/unit/litellm_services
+- **test_register_and_create_custom_cache**: Found in folders: tests/integration/cache
+- **test_register_and_create_custom_logger**: Found in folders: tests/integration/logging
+- **test_register_and_create_custom_storage**: Found in folders: tests/integration/storage
+- **test_register_and_create_custom_vector_store**: Found in folders: tests/integration/vector_stores
+- **test_register_class_directly_works**: Found in folders: tests/integration/cache, tests/integration/storage, tests/integration/vector_stores
+- **test_retries**: Found in folders: tests/unit/litellm_services
+- **test_retries_async**: Found in folders: tests/unit/litellm_services
+- **test_rpm**: Found in folders: tests/unit/litellm_services
+- **test_rpm_and_tpm_with_rpm_as_limiting_factor**: Found in folders: tests/unit/litellm_services
+- **test_rpm_and_tpm_with_tpm_as_limiting_factor**: Found in folders: tests/unit/litellm_services
+- **test_rpm_threaded**: Found in folders: tests/unit/litellm_services
+- **test_run_extract_graph_multiple_documents_correct_edge_source_ids_mapped**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **test_run_extract_graph_multiple_documents_correct_edges_returned**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **test_run_extract_graph_multiple_documents_correct_entities_returned**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **test_run_extract_graph_multiple_documents_correct_entity_source_ids_mapped**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **test_run_extract_graph_single_document_correct_entities_returned**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **test_run_strategy_arr_str**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_run_strategy_arr_tuple**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_run_strategy_arr_tuple_same_doc**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_run_strategy_str**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **test_sort_context**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **test_sort_context_max_tokens**: Found in folders: tests/unit/indexing/graph/extractors/community_reports
+- **test_split_multiple_texts_on_tokens**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_single_text_on_tokens**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_single_text_on_tokens_no_overlap**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_text_large_input**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_text_str_bool**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_text_str_empty**: Found in folders: tests/unit/indexing/text_splitting
+- **test_split_text_str_int**: Found in folders: tests/unit/indexing/text_splitting
+- **test_standard_logging**: Found in folders: tests/integration/logging
+- **test_token_in_request_exceeds_tpm**: Found in folders: tests/unit/litellm_services
+- **test_token_text_splitter**: Found in folders: tests/unit/indexing/text_splitting
+- **test_tpm**: Found in folders: tests/unit/litellm_services
+- **test_tpm_threaded**: Found in folders: tests/unit/litellm_services
+- **test_txt_loader_multiple_files**: Found in folders: tests/unit/indexing/input
+- **test_txt_loader_one_file**: Found in folders: tests/unit/indexing/input
+- **test_txt_loader_one_file_with_metadata**: Found in folders: tests/unit/indexing/input
+- **test_undirected_graph_run_twice_produces_same_graph**: Found in folders: tests/unit/indexing/graph/utils
+- **test_vector_store_customization**: Found in folders: tests/integration/vector_stores
+- **test_vector_store_operations**: Found in folders: tests/integration/vector_stores
+- **TestAzureAISearchVectorStore**: Found in folders: tests/integration/vector_stores
+- **TestFilePipelineCache**: Found in folders: tests/unit/indexing/cache
+- **TestIndexer**: Found in folders: tests/smoke
+- **TestLanceDBVectorStore**: Found in folders: tests/integration/vector_stores
+- **TestRunChain**: Found in folders: tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence
+- **TestRunSentences**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **TestRunTokens**: Found in folders: tests/unit/indexing/operations/chunk_text
+- **TestStableLCC**: Found in folders: tests/unit/indexing/graph/utils
+- **TEXT**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **TEXT_UNIT_ID**: Found in folders: graphrag/index/operations/summarize_communities/text_unit_context
+- **TEXT_UNIT_IDS**: Found in folders: graphrag/data_model, graphrag/index/operations/summarize_communities/text_unit_context
+- **TEXT_UNIT_TABLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs
+- **TEXT_UNITS_FINAL_COLUMNS**: Found in folders: graphrag/data_model, graphrag/index/workflows, tests/verbs
+- **TextAnalyzerConfig**: Found in folders: graphrag/config/models
+- **TextEmbeddingConfig**: Found in folders: graphrag/config/models
+- **TextEmbedStrategyType**: Found in folders: graphrag/index/operations/embed_text
+- **TextSplitter**: Found in folders: graphrag/index/text_splitting
+- **that**: Found in folders: graphrag/logger, tests/integration/cache, tests/integration/logging, tests/integration/storage, tests/integration/vector_stores
+- **THE**: Found in folders: examples_notebooks/community_contrib/neo4j, root
+- **the**: Found in folders: unified-search-app
+- **THIS_SHOULD_NOT_BE_SET_WHEN_USING_MANAGED_IDENTITY**: Found in folders: tests/unit/config
+- **THREAT**: Found in folders: tests/fixtures/text/prompts
+- **TID**: Found in folders: root
+- **TiktokenTokenizer**: Found in folders: graphrag/tokenizer
+- **TIRUZIA**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index, root
+- **TITLE**: Found in folders: examples_notebooks/community_contrib/yfiles-jupyter-graphs, graphrag/data_model, graphrag/index/operations/summarize_communities/graph_context, graphrag/index/operations/summarize_communities/text_unit_context, graphrag/index/workflows, graphrag/prompt_tune/template, graphrag/prompts/index, graphrag/query, graphrag/query/context_builder, tests/fixtures/text/prompts, tests/unit/query/context_builder
+- **to**: Found in folders: graphrag/api, graphrag/config/models, graphrag/index/update, graphrag/query/context_builder, unified-search-app/app/rag, unified-search-app/app/state
+- **to_community_report_dataframe**: Found in folders: graphrag/query/input/retrieval
+- **to_covariate_dataframe**: Found in folders: graphrag/query/input/retrieval
+- **to_dict**: Found in folders: graphrag/query/input/loaders
+- **to_entity_dataframe**: Found in folders: graphrag/query/input/retrieval
+- **to_float**: Found in folders: graphrag/query/input/loaders
+- **to_int**: Found in folders: graphrag/query/input/loaders
+- **to_list**: Found in folders: graphrag/query/input/loaders
+- **to_optional_dict**: Found in folders: graphrag/query/input/loaders
+- **to_optional_float**: Found in folders: graphrag/query/input/loaders
+- **to_optional_int**: Found in folders: graphrag/query/input/loaders
+- **to_optional_list**: Found in folders: graphrag/query/input/loaders
+- **to_optional_str**: Found in folders: graphrag/query/input/loaders
+- **to_pandas**: Found in folders: graphrag/index/operations/layout_graph
+- **to_qa_turns**: Found in folders: graphrag/query/context_builder
+- **to_relationship_dataframe**: Found in folders: graphrag/query/input/retrieval
+- **to_str**: Found in folders: graphrag/query/input/loaders
+- **to_text_unit_dataframe**: Found in folders: graphrag/query/input/retrieval
+- **TODO**: Found in folders: graphrag/api, graphrag/config/models, graphrag/index/operations/build_noun_graph/np_extractors, graphrag/index/operations/extract_graph, graphrag/index/operations/layout_graph, graphrag/index/operations/summarize_descriptions, graphrag/language_model/providers/litellm, graphrag/query, graphrag/query/context_builder, graphrag/storage, graphrag/vector_stores, root, tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence, tests/verbs
+- **TokenChunkerOptions**: Found in folders: graphrag/index/text_splitting
+- **Tokenizer**: Found in folders: graphrag/tokenizer
+- **TokenTextSplitter**: Found in folders: graphrag/index/text_splitting
+- **TOML**: Found in folders: root
+- **TOP**: Found in folders: graphrag/prompt_tune, graphrag/prompt_tune/loader, graphrag/vector_stores
+- **TORT**: Found in folders: root
+- **TPM**: Found in folders: graphrag/language_model/providers/litellm/services/rate_limiter, tests/unit/litellm_services
+- **TRANSACTIONS**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **transform_series**: Found in folders: graphrag/index/utils
+- **TRIBUNE**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **TRUE**: Found in folders: graphrag/prompts/index, tests/verbs
+- **truncate**: Found in folders: graphrag/utils
+- **TRY**: Found in folders: root
+- **try_parse_json_object**: Found in folders: graphrag/query/llm
+- **Type**: Found in folders: .github, .github/ISSUE_TEMPLATE, .github/workflows, .semversioner, .vscode, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions, examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data, root, tests/fixtures/azure, tests/fixtures/min-csv, tests/fixtures/text, tests/unit/config/fixtures/minimal_config, tests/unit/config/fixtures/minimal_config_missing_env_var, tests/unit/indexing/input/data/multiple-jsons, tests/unit/indexing/input/data/one-json-multiple-objects, tests/unit/indexing/input/data/one-json-one-object, tests/verbs/data, unified-search-app, unified-search-app/images
+- **TYPE**: Found in folders: graphrag/data_model, graphrag/index/workflows
+- **type**: Found in folders: graphrag/vector_stores
+- **TYPE_CHECKING**: Found in folders: graphrag/cache, graphrag/cli, graphrag/index/operations, graphrag/language_model, graphrag/language_model/protocol, graphrag/language_model/providers/fnllm, graphrag/language_model/providers/litellm, graphrag/language_model/providers/litellm/request_wrappers, graphrag/logger, graphrag/storage, graphrag/vector_stores, unified-search-app/app
+- **TYPES**: Found in folders: graphrag/prompt_tune/prompt
+
+## U
+
+- **UMAP**: Found in folders: graphrag/config, graphrag/config/models, graphrag/index/operations/layout_graph
+- **UmapConfig**: Found in folders: graphrag/config/models
+- **uncomment_line**: Found in folders: tests/unit/indexing
+- **union**: Found in folders: graphrag/index/utils
+- **UNITED**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **UNITY**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **UNTYPED_ENTITY_RELATIONSHIPS_GENERATION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/prompt
+- **UNTYPED_EXAMPLE_EXTRACTION_TEMPLATE**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **UNTYPED_GRAPH_EXTRACTION_PROMPT**: Found in folders: graphrag/prompt_tune/generator, graphrag/prompt_tune/template
+- **UNWIND**: Found in folders: examples_notebooks/community_contrib/neo4j
+- **update_basic_rag**: Found in folders: unified-search-app/app/ui
+- **update_cli**: Found in folders: graphrag/cli
+- **update_context_data**: Found in folders: graphrag/utils
+- **update_dataset**: Found in folders: unified-search-app/app/ui
+- **update_document_metadata**: Found in folders: tests/verbs
+- **update_drift_search**: Found in folders: unified-search-app/app/ui
+- **update_global_search**: Found in folders: unified-search-app/app/ui
+- **update_local_search**: Found in folders: unified-search-app/app/ui
+- **UPPER_CASE**: Found in folders: root
+- **URI**: Found in folders: examples_notebooks/community_contrib/neo4j, graphrag/config/models
+- **URL**: Found in folders: graphrag/config/models, graphrag/storage, root, unified-search-app/app/state
+- **USE**: Found in folders: root
+- **use**: Found in folders: graphrag/config
+- **USER**: Found in folders: graphrag/query/context_builder
+- **UUID**: Found in folders: graphrag/index/utils, graphrag/query/input/retrieval, root
+
+## V
+
+- **VALID**: Found in folders: graphrag/language_model/providers/fnllm
+- **VALID_IDENTIFIER_REGEX**: Found in folders: graphrag/config/models
+- **validate_base_dir**: Found in folders: graphrag/config/models
+- **validate_blob_container_name**: Found in folders: graphrag/storage
+- **validate_config_names**: Found in folders: graphrag/index
+- **value**: Found in folders: unified-search-app/app/state
+- **vector_store**: Found in folders: tests/integration/vector_stores
+- **vector_store_custom**: Found in folders: tests/integration/vector_stores
+- **VectorStoreConfig**: Found in folders: graphrag/config/models
+- **VectorStoreFactory**: Found in folders: graphrag/vector_stores
+- **VectorStoreSchemaConfig**: Found in folders: graphrag/config/models
+- **VectorStoreType**: Found in folders: graphrag/config
+- **VERDANT**: Found in folders: graphrag/prompt_tune/template, graphrag/prompts/index
+- **VERY**: Found in folders: graphrag/prompt_tune/prompt
+- **VISION**: Found in folders: graphrag/prompt_tune/prompt, graphrag/prompts/index
+
+## W
+
+- **W_OK**: Found in folders: graphrag/cli
+- **WARNING**: Found in folders: graphrag/api, graphrag/logger, unified-search-app/app, unified-search-app/app/knowledge_loader, unified-search-app/app/knowledge_loader/data_sources
+- **WARRANTIES**: Found in folders: root
+- **WARRANTY**: Found in folders: root
+- **we**: Found in folders: root
+- **WEEK**: Found in folders: graphrag/prompt_tune/prompt
+- **WELL_KNOWN_AZURITE_CONNECTION_STRING**: Found in folders: tests/smoke
+- **WELL_KNOWN_BLOB_STORAGE_KEY**: Found in folders: tests/integration/cache, tests/integration/logging, tests/integration/storage
+- **WELL_KNOWN_COSMOS_CONNECTION_STRING**: Found in folders: tests/integration/cache, tests/integration/logging, tests/integration/storage, tests/integration/vector_stores
+- **WHERE**: Found in folders: graphrag/storage, graphrag/vector_stores
+- **where_column_equals**: Found in folders: graphrag/index/utils
+- **WHETHER**: Found in folders: root
+- **wildcard_match**: Found in folders: graphrag/cli
+- **WITH**: Found in folders: examples_notebooks/community_contrib/neo4j, root
+- **with**: Found in folders: graphrag/query/structured_search/drift_search
+- **with_cache**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **with_logging**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **with_rate_limiter**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **with_retries**: Found in folders: graphrag/language_model/providers/litellm/request_wrappers
+- **WITHOUT**: Found in folders: root
+- **WORKDIR**: Found in folders: unified-search-app
+- **workflow_end**: Found in folders: graphrag/callbacks
+- **workflow_start**: Found in folders: graphrag/callbacks
+- **WorkflowCallbacks**: Found in folders: graphrag/callbacks
+- **WorkflowCallbacksManager**: Found in folders: graphrag/callbacks
+- **wrapper**: Found in folders: tests/smoke
+- **write**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+- **write_table_to_storage**: Found in folders: graphrag/utils
+- **WriteMode**: Found in folders: unified-search-app/app/knowledge_loader/data_sources
+
+## X
+
+- **XML**: Found in folders: root
+
+## Y
+
+- **YAML**: Found in folders: root
+- **YTT**: Found in folders: root
+- **YYYY**: Found in folders: graphrag/prompts/index
+
+
+---
+
+**Total Keywords**: 1651
+
+*Generated by Repository Book Generator*
